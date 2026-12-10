@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this repository, dataset, or technical report in your research, please cite it as below."
+title: "Teleion Labs 2026 Technical Reports and AI Safety Monograph Archive"
+type: dataset
+version: "2026.12"
+date-released: "2026-12-10"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/Amarel-Taylor-Scott/ai-safety-papers-and-monographs-2026"
+url: "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/"
+authors:
+  - family-names: "Amarel"
+    given-names: "Taylor"
+    affiliation: "Teleion Labs Incorporated"
+    email: "taylor@teleionlabs.com"
+abstract: "Open reading room and SHA-256-verified archive of five two-column STIXGeneral arXiv-style technical reports (TR 2026-01 through TR 2026-05) and 19 reproducible AI safety and benchmark monographs."
+keywords:
+  - technical-reports
+  - arxiv
+  - ai-safety
+  - ai-benchmarks
+  - pacer-moe
+  - entity-resolution
+preferred-citation:
+  type: report
+  title: "Deterministic Cognitive Execution Graphs: Atomic Reasoning Steps, Blocking Checklist Gates, and Six-Supervisor Quorum Governance"
+  authors:
+    - family-names: "Amarel"
+      given-names: "Taylor"
+      affiliation: "Teleion Labs Incorporated"
+  institution:
+    name: "Teleion Labs Incorporated"
+  year: 2026
+  month: 12
+  url: "https://benchmarks.teleionlabs.com/Deterministic_Cognitive_Execution_Graphs_2026.pdf"
