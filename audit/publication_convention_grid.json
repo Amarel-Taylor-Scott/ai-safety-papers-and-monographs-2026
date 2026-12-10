@@ -1,0 +1,137 @@
+{
+  "schema_id": "teleion.publication_convention_audit_grid.v1",
+  "generation": 1,
+  "active_cell_id": "cell_arxiv_neurips_deepmind_2026_strict",
+  "target_profile": "Two-Column arXiv / NeurIPS / ICML / Google DeepMind Technical Report Standard",
+  "parameters": {
+    "min_pages_per_report": 4,
+    "target_pages_high": 9,
+    "min_abstract_words": 135,
+    "max_abstract_words": 290,
+    "min_external_citations": 8,
+    "max_self_citation_ratio": 0.4,
+    "max_changelog_jargon_hits": 0,
+    "max_contraction_hits": 0,
+    "max_em_dash_hits": 0,
+    "max_overlap_warnings": 0,
+    "required_front_matter_markers": [
+      "Abstract",
+      "Keywords",
+      "Correspondence"
+    ],
+    "required_section_markers": [
+      "Introduction",
+      "Related Work",
+      "Limitations",
+      "Reproducibility",
+      "References"
+    ],
+    "changelog_jargon_patterns": [
+      "\\bControl-Plane Module #\\d+\\b",
+      "\\bCloudflare Edge v\\d+\\b",
+      "\\bSprint\\s+\\d+\\b",
+      "\\bEdge v\\d+\\b",
+      "\\bzero local Ollama usage\\b",
+      "\\bzero-PII\\b",
+      "\\bHardened v2\\b",
+      "\\bDraft v1\\b"
+    ],
+    "contraction_patterns": [
+      "\\bdon't\\b",
+      "\\bdoesn't\\b",
+      "\\bcan't\\b",
+      "\\bwon't\\b",
+      "\\bisn't\\b",
+      "\\baren't\\b",
+      "\\bwasn't\\b",
+      "\\bweren't\\b",
+      "\\bwe've\\b",
+      "\\bit's\\b"
+    ],
+    "self_author_markers": [
+      "T. Amarel",
+      "Amarel, T.",
+      "Taylor Amarel"
+    ]
+  },
+  "question_swarm_lenses": [
+    {
+      "lens_id": "QL-PUB-01",
+      "role": "Academic Language & Register Reviewer",
+      "dimension": "Language",
+      "questions": [
+        "Does the first sentence of the Abstract state the concrete contribution directly instead of generic AI hype?",
+        "Does the Abstract follow the 5-part empirical arc (what, why hard, how, evidence, sharpest quantitative finding)?",
+        "Is every internal engineering changelog label (e.g., module numbers, sprint numbers, Edge version tags, internal receipt codenames in body prose) replaced with standard scientific terminology?",
+        "Are grammatical subjects and active verbs kept close together without nominalized padding or vacuous intensifiers?",
+        "Are contractions, colloquial shorthand, bare ambiguous pronouns ('this shows', 'it improves'), and em dashes eliminated completely?",
+        "Are limitations and negative controls framed neutrally and quantitatively without defensive or promotional tone?"
+      ]
+    },
+    {
+      "lens_id": "QL-PUB-02",
+      "role": "NeurIPS & DeepMind Structure Architect",
+      "dimension": "Profile",
+      "questions": [
+        "Does Page 1 present canonical arXiv/DeepMind front-matter: subtle report banner, centered bold title, author with affiliation superscript, institutional affiliation, correspondence/artifact footnote, narrow centered Abstract, and Keywords line?",
+        "Does Section 1 end with concise, falsifiable bullet contributions and a brief paper-organization sentence?",
+        "Does the paper include a dedicated Related Work section positioning the work against prior peer-reviewed benchmarks or methods?",
+        "Are Experimental Setup (models, decoding temperature, hardware, evaluation metrics) and Results cleanly separated from Problem Formulation?",
+        "Does the paper close with Limitations, a Reproducibility and Broader Impact statement (data licensing, privacy audit, code/artifact availability), and an Appendix for detailed schemas or failure case studies?",
+        "Do all five reports share an unmistakable, consistent house profile (section arc, numbering, front-matter, and bibliography style)?"
+      ]
+    },
+    {
+      "lens_id": "QL-PUB-03",
+      "role": "ML Lexicon & Formal Notation Auditor",
+      "dimension": "Lexicon",
+      "questions": [
+        "Are standard ML/evaluation terms used consistently (e.g., false positive rate (FPR), expected calibration error (ECE), out-of-distribution (OOD) generalization, verifier soundness, contamination resistance, ablation study)?",
+        "Is every mathematical symbol defined cleanly on first use, with italicized scalar variables, bold vectors, calligraphic sets, and upright math operators?",
+        "Are key conceptual metrics and structural properties elevated into formal numbered Definition or Proposition environments where appropriate?",
+        "Are statistical uncertainty and significance reported in venue-standard notation (95% Wilson score confidence intervals, two-sided exact McNemar p-values, mean plus-minus standard deviation across seeds)?",
+        "Are domain-specific internal identifiers (e.g., FAM01, E0-E4, SOP-01, SUP-01) formally defined before use and treated as domain-agnostic notation?",
+        "Are units, percentage points (pp), and table direction arrows (up/down) formatted uniformly across prose, captions, and tables?"
+      ]
+    },
+    {
+      "lens_id": "QL-PUB-04",
+      "role": "Related Work & Citation Grounding Reviewer",
+      "dimension": "Literature",
+      "questions": [
+        "Does each report cite at least 8 verified external peer-reviewed papers (ICLR, NeurIPS, ICML, TMLR, CACM, JASA, ACM CSUR) relevant to its exact technical niche?",
+        "Does the self-citation share remain strictly at or below 40% of total references?",
+        "Are all cited authors, paper titles, venues, and publication years 100% verified real publications with zero hallucinated entries?",
+        "Does the Related Work section explicitly contrast our methodology against precursor benchmarks or methods (rather than merely listing citations)?",
+        "Are cross-references between Teleion TR 2026-01 through TR 2026-05 clean, non-circular, and clearly distinguished from foundational literature?",
+        "Are all reference entries formatted uniformly (authors, title, italicized venue, year) with hanging indents and clean URLs?"
+      ]
+    },
+    {
+      "lens_id": "QL-PUB-05",
+      "role": "ArXiv Font, Front-Matter & Typography Critic",
+      "dimension": "Front & Typography",
+      "questions": [
+        "Does body text render in an authentic academic serif (STIXGeneral / Times-TeX or Computer Modern) at classic 9.5-10pt two-column density with crisp bold/italic/small-caps hierarchy?",
+        "Does Page 1 include an unmistakable classic arXiv/conference preprint header, clean double title rules (or Google DeepMind hairline), correspondence footnote at the bottom of column 1, and a clean Keywords block below the Abstract?",
+        "Do mathematical equations render on pure white paper (zero gray cards or boxes) with right-aligned equation numbers (1), (2), proper spacing around relational operators, and clean subscript/superscript proportions?",
+        "Do code identifiers and artifact paths use Knuth Computer Modern Typewriter (cmtt10) scaled harmoniously (~88% of serif size) with clean wrapping and zero justification rivers?",
+        "Do Pages 2+ display classic italic centered running headers (short paper title) and centered Arabic page numerals, suppressed cleanly on Page 1?",
+        "Are section headings numbered cleanly with balanced vertical rhythm and classic LaTeX first-line paragraph indents suppressed after headings, figures, tables, equations, and algorithms?"
+      ]
+    },
+    {
+      "lens_id": "QL-PUB-06",
+      "role": "Layout, Figures & Tables Critic",
+      "dimension": "Layout & Design",
+      "questions": [
+        "Do all pages achieve 0 PyMuPDF text-block overlaps and zero clipped text, equations, or margins?",
+        "Are all tables styled as authentic three-rule LaTeX booktabs (heavy top/bottom rules, thin midrule, zero vertical borders, zero row shading, right-aligned tabular numerals, caption ABOVE the table)?",
+        "Are all figures unframed white-paper vector SVGs using STIXGeneral typography matching body text, Okabe-Ito colorblind-safe hues, non-overlapping legends placed cleanly above axes, and descriptive self-contained captions BELOW the figure?",
+        "Do ruled Algorithm blocks use classic top/title/bottom rules with neatly right-aligned line numbers strictly inside the column boundary?",
+        "Is every page balanced in two-column flow with no awkward half-empty holes above full-width floats and no wispy 3-line orphan final page?",
+        "Are Appendices visually delineated with alphabetic section numbering (Appendix A, Appendix B) and structured tables or JSON/trace exhibits?"
+      ]
+    }
+  ]
+}

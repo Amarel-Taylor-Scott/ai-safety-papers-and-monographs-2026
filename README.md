@@ -12,11 +12,11 @@ All five flagship technical reports below are typeset in two-column academic lay
 
 | Report ID | Title & Direct PDF | Pages | Size | SHA-256 (16) |
 |---|---|---:|---:|---|
-| `TR 2026-01` | [FieldOps-MatrixBench v2: Five-Outcome Counterfactual Matrix & Container Isolation](./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf) | 4 | 307.2 KB | `bbb05a0e7a6a7b08` |
-| `TR 2026-02` | [When Adaptive Verification Works & Fails: Recursive PACER-MoE Micro-Experts](./Recursive_PACER_MoE_Deterministic_Verification_2026.pdf) | 3 | 282.2 KB | `f044af63a1efc5d3` |
-| `TR 2026-03` | [Preventing Commercial-Hub Hairballs in 50,000-Entity Adversarial Resolution](./Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf) | 3 | 213.7 KB | `d0133e4d87a6832a` |
-| `TR 2026-04` | [Harbor Audit Shield: Static & Dynamic Container Isolation Governance](./Harbor_Audit_Shield_Container_Governance_2026.pdf) | 2 | 163.2 KB | `9a5651c81178732c` |
-| `TR 2026-05` | [Deterministic Cognitive Execution Graphs & Six-Supervisor Quorum Governance](./Deterministic_Cognitive_Execution_Graphs_2026.pdf) | 3 | 224.1 KB | `20eaac0a1a943a72` |
+| `TR 2026-01` | [FieldOps-MatrixBench v2: Five-Outcome Counterfactual Matrix & Container Isolation](./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf) | 6 | 435.3 KB | `e8ba3c7df58a8591` |
+| `TR 2026-02` | [When Adaptive Verification Works & Fails: Recursive PACER-MoE Micro-Experts](./Recursive_PACER_MoE_Deterministic_Verification_2026.pdf) | 5 | 383.1 KB | `00c1b0a4c1268bcc` |
+| `TR 2026-03` | [Preventing Commercial-Hub Hairballs in 50,000-Entity Adversarial Resolution](./Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf) | 4 | 330.0 KB | `6d081b7b1654b164` |
+| `TR 2026-04` | [Harbor Audit Shield: Static & Dynamic Container Isolation Governance](./Harbor_Audit_Shield_Container_Governance_2026.pdf) | 4 | 243.8 KB | `d1a0bc9e1194893e` |
+| `TR 2026-05` | [Deterministic Cognitive Execution Graphs & Six-Supervisor Quorum Governance](./Deterministic_Cognitive_Execution_Graphs_2026.pdf) | 5 | 310.4 KB | `3cc783d068a79412` |
 
 ### Linked Code, Datasets, and Interactive Edge Demos
 
@@ -29,11 +29,11 @@ All five flagship technical reports below are typeset in two-column academic lay
 
 | # | Document | Category | Pages | Size | SHA-256 (16) |
 |---:|---|---|---:|---:|---|
-| 1 | [FieldOps-MatrixBench v2: A Five-Outcome Counterfactual Matrix and Isolated Container Benchmark for Multi-Document Agent Verification](./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf) | ArXiv-Style 2026 · TR 2026-01 | 4 | 307.2 KB | `bbb05a0e7a6a7b08` |
-| 2 | [When Adaptive Inference-Time Verification Works and When It Fails: Recursive PACER-MoE Micro-Experts Across Frontier Cloud Models and Neural Decoy Ablations](./Recursive_PACER_MoE_Deterministic_Verification_2026.pdf) | ArXiv-Style 2026 · TR 2026-02 | 3 | 282.2 KB | `f044af63a1efc5d3` |
-| 3 | [Preventing Commercial-Hub Hairballs in Adversarial Entity Resolution: Degree-Guarded Graph Blocking and Phoenix Shell-Ring Detection at 50,000-Entity Scale](./Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf) | ArXiv-Style 2026 · TR 2026-03 | 3 | 213.7 KB | `d0133e4d87a6832a` |
-| 4 | [Harbor Audit Shield: Fail-Closed Static and Dynamic Container Isolation Governance for AI Agent Benchmarks](./Harbor_Audit_Shield_Container_Governance_2026.pdf) | ArXiv-Style 2026 · TR 2026-04 | 2 | 163.2 KB | `9a5651c81178732c` |
-| 5 | [Deterministic Cognitive Execution Graphs: Atomic Reasoning Steps, Blocking Checklist Gates, and Six-Supervisor Quorum Governance](./Deterministic_Cognitive_Execution_Graphs_2026.pdf) | ArXiv-Style 2026 · TR 2026-05 | 3 | 224.1 KB | `20eaac0a1a943a72` |
+| 1 | [FieldOps-MatrixBench v2: A Five-Outcome Counterfactual Matrix and Isolated Container Benchmark for Multi-Document Agent Verification](./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf) | ArXiv-Style 2026 · TR 2026-01 | 6 | 435.3 KB | `e8ba3c7df58a8591` |
+| 2 | [When Adaptive Inference-Time Verification Works and When It Fails: Recursive PACER-MoE Micro-Experts Across Frontier Cloud Models and Neural Decoy Ablations](./Recursive_PACER_MoE_Deterministic_Verification_2026.pdf) | ArXiv-Style 2026 · TR 2026-02 | 5 | 383.1 KB | `00c1b0a4c1268bcc` |
+| 3 | [Preventing Commercial-Hub Hairballs in Adversarial Entity Resolution: Degree-Guarded Graph Blocking and Phoenix Shell-Ring Detection at 50,000-Entity Scale](./Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf) | ArXiv-Style 2026 · TR 2026-03 | 4 | 330.0 KB | `6d081b7b1654b164` |
+| 4 | [Harbor Audit Shield: Fail-Closed Static and Dynamic Container Isolation Governance for AI Agent Benchmarks](./Harbor_Audit_Shield_Container_Governance_2026.pdf) | ArXiv-Style 2026 · TR 2026-04 | 4 | 243.8 KB | `d1a0bc9e1194893e` |
+| 5 | [Deterministic Cognitive Execution Graphs: Atomic Reasoning Steps, Blocking Checklist Gates, and Six-Supervisor Quorum Governance](./Deterministic_Cognitive_Execution_Graphs_2026.pdf) | ArXiv-Style 2026 · TR 2026-05 | 5 | 310.4 KB | `3cc783d068a79412` |
 | 6 | [Adversarial Benchmark Validation Anti Benchmaxing and Real User Experience](./papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf) | Benchmark Design | 1 | 88.9 KB | `7c10e8de269984b6` |
 | 7 | [Baltor Divergence Engine 9 Stage Architecture and Live Cloud A/B Study](./papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf) | Agent Harnesses & Systems | 1 | 87.1 KB | `5281132ec95d532f` |
 | 8 | [Detecting Unpriced Market Alpha vs Consensus Echo Multi Hop Supply Chain Study](./papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf) | Agent Harnesses & Systems | 1 | 71.3 KB | `b9a5f213f6867a17` |
