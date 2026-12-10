@@ -26,13 +26,15 @@
     a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     .site-header { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 40; }
     .header-inner { max-width: 1180px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; }
-    .brand { display: flex; align-items: baseline; gap: 10px; text-decoration: none; color: var(--ink); }
+    code { overflow-wrap: anywhere; }
+    .brand { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; text-decoration: none; color: var(--ink); }
     .brand-title { font-family: var(--serif); font-weight: 700; font-size: 1.06rem; letter-spacing: -0.015em; }
     .brand-tag { font-family: var(--mono); font-size: 0.72rem; color: var(--pass-ink); background: var(--pass-bg); border-radius: 4px; padding: 2px 7px; font-weight: 600; }
     .top-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; font-size: 0.85rem; }
     .top-nav a { text-decoration: none; color: var(--muted); font-weight: 500; display: inline-block; padding: 4px 2px; min-height: 28px; }
     .top-nav a:hover { color: var(--ink); }
-    .top-nav a.nav-pill { color: var(--accent); border: 1px solid var(--border); background: var(--bg); padding: 4px 10px; border-radius: 6px; font-weight: 600; }
+    .top-nav a.nav-pill { color: var(--accent); border: 1px solid var(--border); background: var(--bg); padding: 4px 10px; border-radius: 6px; font-weight: 600; transition: background-color 150ms var(--ease), border-color 150ms var(--ease); }
+    .top-nav a.nav-pill:hover { background: var(--subtle); border-color: var(--accent); color: var(--ink); }
     main { max-width: 1180px; margin: 0 auto; padding: 32px 24px 64px; }
     .hero { padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 24px; }
     .kicker { font-family: var(--mono); font-size: 0.74rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); margin: 0 0 10px; }
@@ -57,7 +59,7 @@
     .filter-btn { font-family: var(--sans); font-size: 0.84rem; font-weight: 600; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--border); background: var(--bg); color: var(--muted); cursor: pointer; min-height: 32px; transition: background-color 150ms var(--ease), color 150ms var(--ease); }
     .filter-btn[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--surface); }
     .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--border); border-radius: 7px; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; text-align: left; }
+    table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 0.86rem; text-align: left; }
     th { background: var(--subtle); color: var(--muted); font-family: var(--mono); font-size: 0.72rem; font-weight: 600; text-transform: uppercase; padding: 9px 10px; border-bottom: 1px solid var(--border); }
     td { padding: 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
     tr:last-child td { border-bottom: none; }
@@ -76,12 +78,18 @@
     .footer-inner { max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
     .footer-links { display: flex; flex-wrap: wrap; gap: 14px; }
     .footer-links a { display: inline-block; padding: 3px 0; min-height: 26px; }
+    .release-bar { background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 15px 18px; margin-bottom: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; min-width: 0; }
+    .release-bar-text { margin: 0; font-size: 0.86rem; color: var(--muted); }
+    .release-bar-text strong { color: var(--ink); }
+    .release-links { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 0.84rem; font-weight: 600; }
+    .release-links a { display: inline-block; padding: 3px 0; min-height: 26px; overflow-wrap: anywhere; }
     @media (max-width: 900px) {
       .featured-grid { grid-template-columns: minmax(0, 1fr); }
       .span-3, .span-2 { grid-column: span 1; }
     }
     @media (max-width: 640px) {
       .site-header { position: static; }
+      .header-inner { padding: 10px 16px; }
       main { padding: 20px 16px 48px; }
       section.panel { padding: 16px; }
     }
@@ -94,7 +102,7 @@
     <div class="header-inner">
       <a class="brand" href="#main">
         <span class="brand-title">Teleion Labs Technical Reports</span>
-        <span class="brand-tag">19 PDFs · 2-Col ArXiv Style</span>
+        <span class="brand-tag">v2026.12 · 19 PDFs · 12 Refs/TR</span>
       </a>
       <nav class="top-nav" aria-label="Primary navigation">
         <a href="#featured">Flagship Series</a>
@@ -108,10 +116,10 @@
 
   <main id="main">
     <section class="hero">
-      <p class="kicker">Taylor Amarel · Teleion Labs Incorporated · Open Research Reading Room</p>
+      <p class="kicker">Taylor Amarel · Teleion Labs Incorporated · Release v2026.12 · Verified December 10, 2026</p>
       <h1>2026 two-column arXiv-style technical reports and reproducible monographs</h1>
       <p class="lead">
-        Five publication-grade two-column technical reports typeset in STIXGeneral serif with formal equations, Okabe-Ito vector figures, booktabs tables, ruled algorithms, Wilson 95% confidence intervals, exact McNemar's tests, and SHA-256 empirical receipts across Harbor benchmarks, PACER-MoE verification, 50K entity resolution, container governance, and deterministic cognitive execution graphs.
+        Five publication-grade two-column technical reports (100.0/100 alignment score, 9/9 binary gates, 12 external peer-reviewed citations per report) typeset in STIXGeneral serif with formal equations, Okabe-Ito vector figures, booktabs tables, ruled algorithms, Wilson 95% confidence intervals, exact McNemar's tests, and SHA-256 empirical receipts across Harbor benchmarks, PACER-MoE verification, 50K entity resolution, container governance, and deterministic cognitive execution graphs.
       </p>
       <div class="cta-row">
         <a class="btn btn-primary" href="./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf">TR 2026-01: MatrixBench v2</a>
@@ -126,44 +134,58 @@
     <section id="featured" class="featured-grid" aria-label="Flagship 2026 arXiv-style technical reports">
       <article class="feat-card span-3">
         <div>
-          <span class="tag tag-pass">TR 2026-01 · 6 Pages · 2-Col ArXiv</span>
-          <h2>FieldOps-MatrixBench v2: Five-Outcome Counterfactual Matrix &amp; Container Isolation</h2>
-          <p>Quantifies the 86.7 pp surface-verdict illusion across 90 live cloud runs (13.3%-20.0% strict pass), documents 6/6 offline Docker 29.10.1 isolation probes, and details mechanical TF-IDF anti-overfitting (87.45% to 25.35% OOD).</p>
+          <span class="tag tag-pass">TR 2026-01 · 6 Pages · 12 External Citations</span>
+          <h2>FieldOps-MatrixBench v2: A Five-Outcome Counterfactual Matrix and Isolated Container Benchmark for Multi-Document Agent Verification</h2>
+          <p>Quantifies the 86.7 pp surface-verdict illusion across 90 live cloud runs (13.3% to 20.0% strict pass), documents 6/6 offline Docker 29.10.1 isolation probes, and details mechanical TF-IDF anti-overfitting (87.45% to 25.35% OOD).</p>
         </div>
         <a href="./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf">Read TR 2026-01 PDF (438 KB)</a>
       </article>
       <article class="feat-card span-3">
         <div>
-          <span class="tag tag-pass">TR 2026-02 · 5 Pages · 2-Col ArXiv</span>
-          <h2>When Adaptive Verification Works &amp; Fails: Recursive PACER-MoE Micro-Experts</h2>
+          <span class="tag tag-pass">TR 2026-02 · 5 Pages · 12 External Citations</span>
+          <h2>When Inference-Time Verification Works and Fails: Recursive PACER-MoE with Deterministic Micro-Experts</h2>
           <p>Reports +6.7 to +70.0 pp strict lifts across five frozen 2026 cloud models (exact McNemar p &lt; 0.0001 on four models) alongside two controlled negative experiments (-1.51 pp tabular and 10-seed Tesla T4 decoy collapse).</p>
         </div>
         <a href="./Recursive_PACER_MoE_Deterministic_Verification_2026.pdf">Read TR 2026-02 PDF (386 KB)</a>
       </article>
       <article class="feat-card span-2">
         <div>
-          <span class="tag tag-pass">TR 2026-03 · 5 Pages · 2-Col ArXiv</span>
-          <h2>Preventing Commercial-Hub Hairballs in 50,000-Entity Adversarial Resolution</h2>
+          <span class="tag tag-pass">TR 2026-03 · 5 Pages · 12 External Citations</span>
+          <h2>Degree-Guarded Graph Blocking for Adversarial Entity Resolution: Preventing Commercial-Hub Hairballs</h2>
           <p>Formalizes quadratic hub blowup (2,258,100 naive pairs, 0.13% precision, 175 hairballs) and proves degree-guarded two-factor graph blocking reaches 100.00% precision, recall, and F1 with 0 hairballs in 6.25 seconds.</p>
         </div>
         <a href="./Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf">Read TR 2026-03 PDF (335 KB)</a>
       </article>
       <article class="feat-card span-2">
         <div>
-          <span class="tag tag-pass">TR 2026-04 · 4 Pages · 2-Col ArXiv</span>
-          <h2>Harbor Audit Shield: Static &amp; Dynamic Container Isolation Governance</h2>
+          <span class="tag tag-pass">TR 2026-04 · 4 Pages · 12 External Citations</span>
+          <h2>Harbor Audit Shield: Fail-Closed Static and Dynamic Container Isolation Governance for AI Agent Benchmarks</h2>
           <p>Zero-dependency MIT policy-grid linter and live Docker 29.10.1 adversarial prober blocking credential leaks, grader tampering, web lookup, and sealed holdout leaks (30/30 CI pass, 6/6 live Docker compliance, mean 2.06 s/task).</p>
         </div>
         <a href="./Harbor_Audit_Shield_Container_Governance_2026.pdf">Read TR 2026-04 PDF (246 KB)</a>
       </article>
       <article class="feat-card span-2">
         <div>
-          <span class="tag tag-pass">TR 2026-05 · 5 Pages · 2-Col ArXiv</span>
-          <h2>Deterministic Cognitive Execution Graphs &amp; Six-Supervisor Quorum Governance</h2>
-          <p>Compiles workflows into a 160-node, 302-edge DAG across 12 atomic cognitive steps, 10 SOP templates, 60 blocking gates, 8 diagnostic question lenses, and 6 supervisors (4 unilateral vetoes), backed by 12,000 open zero-PII records and live Edge v55 API.</p>
+          <span class="tag tag-pass">TR 2026-05 · 5 Pages · 12 External Citations</span>
+          <h2>Deterministic Cognitive Execution Graphs: Atomic Reasoning Steps, Blocking Checklist Gates, and Six-Supervisor Quorum Governance</h2>
+          <p>Compiles workflows into a 160-node, 302-edge Directed Acyclic Graph (DAG) across 12 atomic cognitive steps, 10 Standard Operating Procedure (SOP) templates, 60 blocking gates, 8 diagnostic question lenses, and 6 supervisors (4 unilateral vetoes), backed by 12,000 open zero-PII records and live Edge v55 API.</p>
         </div>
         <a href="./Deterministic_Cognitive_Execution_Graphs_2026.pdf">Read TR 2026-05 PDF (313 KB)</a>
       </article>
+    </section>
+
+    <section class="release-bar" aria-label="Semantic GitHub Releases and live verification links">
+      <p class="release-bar-text">
+        <strong>Verified Semantic Releases &amp; Open Artifacts:</strong>
+        60 external peer-reviewed citations across TR 2026-01 through TR 2026-05, paired with 101,896 open zero-PII Parquet rows and live Cloudflare Edge v55 studios.
+      </p>
+      <div class="release-links">
+        <a href="https://github.com/Amarel-Taylor-Scott/ai-safety-papers-and-monographs-2026/releases/tag/v2026.12">Papers v2026.12</a>
+        <a href="https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor/releases/tag/v2.0.0">MatrixBench v2.0.0</a>
+        <a href="https://github.com/Amarel-Taylor-Scott/harbor-audit-shield/releases/tag/v0.1.0">Audit Shield v0.1.0</a>
+        <a href="https://www.kaggle.com/datasets/taylorsamarel/fieldops-matrixbench-v2-open-datasets">101K Kaggle Dataset (v2.0.0)</a>
+        <a href="https://app.teleionlabs.com/procedures-graph">Live Edge v55 Studio</a>
+      </div>
     </section>
 
     <section id="archive" class="panel">
@@ -344,7 +366,7 @@
       <tr data-cat="harnesses">
         <td class="mono">#18</td>
         <td>
-          <a href="./papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf">With and Without Baltor Cloud Cloud Evaluations and TAEDRI</a>
+          <a href="./papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf">With and Without Baltor Cloud Evaluations and TAEDRI</a>
           <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf</code></div>
         </td>
         <td class="num">93.2 KB</td>
@@ -367,7 +389,7 @@
     <section id="citation" class="panel">
       <div class="copy-row">
         <h2 style="margin:0;">BibTeX citations (Teleion Labs 2026 Technical Report Series)</h2>
-        <button type="button" class="btn" id="copy-bib">Copy BibTeX</button>
+        <button type="button" class="btn" id="copy-bib" aria-live="polite">Copy BibTeX</button>
       </div>
       <pre class="code-block" id="bib-code">@techreport{amarel2026matrixbench,
   author      = {Taylor Amarel},
