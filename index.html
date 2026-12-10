@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>2026 ArXiv-Style Technical Reports &amp; AI Safety Monographs | Taylor Amarel</title>
-  <meta name="description" content="Open reading room and SHA-256-verified PDF archive of 2026 Google Research style technical reports covering multi-document Harbor benchmarks, recursive PACER-MoE verification, and 50,000-entity resolution.">
+  <meta name="description" content="Open reading room and SHA-256-verified PDF archive of five two-column 2026 Google Research style technical reports covering multi-document Harbor benchmarks, PACER-MoE verification, 50K entity resolution, Harbor container governance, and deterministic cognitive execution graphs.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231B365D'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' font-weight='700' fill='%23F7F6F3'%3EP%3C/text%3E%3C/svg%3E">
   <style>
     :root {
@@ -37,16 +37,19 @@
     .hero { padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 24px; }
     .kicker { font-family: var(--mono); font-size: 0.74rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); margin: 0 0 10px; }
     h1 { font-family: var(--serif); font-size: clamp(1.85rem, 3.1vw, 2.4rem); font-weight: 700; line-height: 1.16; letter-spacing: -0.02em; text-wrap: balance; margin: 0 0 12px; }
-    .lead { font-size: 1.02rem; color: var(--muted); max-width: 82ch; margin: 0 0 18px; }
+    .lead { font-size: 1.02rem; color: var(--muted); max-width: 84ch; margin: 0 0 18px; }
     .cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
     .btn { display: inline-flex; align-items: center; padding: 9px 15px; border-radius: 7px; font-size: 0.875rem; font-weight: 600; text-decoration: none; border: 1px solid var(--border); background: var(--surface); color: var(--ink); cursor: pointer; transition: background-color 150ms var(--ease), border-color 150ms var(--ease), color 150ms var(--ease); }
     .btn:hover { background: var(--subtle); border-color: var(--muted); }
     .btn-primary { background: var(--ink); border-color: var(--ink); color: var(--surface); }
     .btn-primary:hover { background: var(--accent); border-color: var(--accent); color: var(--surface); }
-    .featured-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 24px; }
+    .featured-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; margin-bottom: 24px; }
     .feat-card { background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; min-width: 0; }
+    .span-3 { grid-column: span 3; }
+    .span-2 { grid-column: span 2; }
     .feat-card h2 { font-family: var(--serif); font-size: 1.05rem; margin: 6px 0 6px; line-height: 1.3; }
     .feat-card p { margin: 0; font-size: 0.85rem; color: var(--muted); }
+    .feat-card a { display: inline-block; padding: 3px 0; min-height: 28px; font-weight: 600; }
     section.panel { background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 24px; margin-bottom: 24px; scroll-margin-top: 72px; min-width: 0; }
     h2 { font-family: var(--serif); font-size: 1.32rem; font-weight: 700; margin: 0 0 8px; letter-spacing: -0.015em; }
     .section-intro { color: var(--muted); margin: 0 0 16px; max-width: 84ch; }
@@ -73,7 +76,10 @@
     .footer-inner { max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
     .footer-links { display: flex; flex-wrap: wrap; gap: 14px; }
     .footer-links a { display: inline-block; padding: 3px 0; min-height: 26px; }
-    @media (max-width: 900px) { .featured-grid { grid-template-columns: minmax(0, 1fr); } }
+    @media (max-width: 900px) {
+      .featured-grid { grid-template-columns: minmax(0, 1fr); }
+      .span-3, .span-2 { grid-column: span 1; }
+    }
     @media (max-width: 640px) {
       .site-header { position: static; }
       main { padding: 20px 16px 48px; }
@@ -88,7 +94,7 @@
     <div class="header-inner">
       <a class="brand" href="#main">
         <span class="brand-title">Teleion Labs Technical Reports</span>
-        <span class="brand-tag">17 PDFs · ArXiv Style</span>
+        <span class="brand-tag">19 PDFs · 2-Col ArXiv Style</span>
       </a>
       <nav class="top-nav" aria-label="Primary navigation">
         <a href="#featured">Flagship Series</a>
@@ -103,52 +109,70 @@
   <main id="main">
     <section class="hero">
       <p class="kicker">Taylor Amarel · Teleion Labs Incorporated · Open Research Reading Room</p>
-      <h1>2026 arXiv-style technical reports and reproducible monographs</h1>
+      <h1>2026 two-column arXiv-style technical reports and reproducible monographs</h1>
       <p class="lead">
-        Publication-grade technical papers with formal equations, Okabe-Ito vector figures, Wilson 95% confidence intervals, exact McNemar's tests, and SHA-256 empirical receipts spanning isolated multi-document Harbor benchmarks, adaptive PACER-MoE verification, and 50,000-entity graph resolution.
+        Five publication-grade two-column technical reports typeset in STIXGeneral serif with formal equations, Okabe-Ito vector figures, booktabs tables, ruled algorithms, Wilson 95% confidence intervals, exact McNemar's tests, and SHA-256 empirical receipts across Harbor benchmarks, PACER-MoE verification, 50K entity resolution, container governance, and deterministic cognitive execution graphs.
       </p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf">TR 2026-01: MatrixBench v2 (PDF)</a>
-        <a class="btn" href="./Recursive_PACER_MoE_Deterministic_Verification_2026.pdf">TR 2026-02: PACER-MoE (PDF)</a>
-        <a class="btn" href="./Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf">TR 2026-03: 50K Entity Res. (PDF)</a>
+        <a class="btn btn-primary" href="./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf">TR 2026-01: MatrixBench v2</a>
+        <a class="btn" href="./Recursive_PACER_MoE_Deterministic_Verification_2026.pdf">TR 2026-02: PACER-MoE</a>
+        <a class="btn" href="./Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf">TR 2026-03: 50K Entity Res.</a>
+        <a class="btn" href="./Harbor_Audit_Shield_Container_Governance_2026.pdf">TR 2026-04: Audit Shield</a>
+        <a class="btn" href="./Deterministic_Cognitive_Execution_Graphs_2026.pdf">TR 2026-05: Cognitive DAGs</a>
         <a class="btn" href="https://github.com/Amarel-Taylor-Scott/ai-safety-papers-and-monographs-2026">GitHub Repository</a>
       </div>
     </section>
 
     <section id="featured" class="featured-grid" aria-label="Flagship 2026 arXiv-style technical reports">
-      <article class="feat-card">
+      <article class="feat-card span-3">
         <div>
-          <span class="tag tag-pass">TR 2026-01 · 6 Pages</span>
+          <span class="tag tag-pass">TR 2026-01 · 4 Pages · 2-Col ArXiv</span>
           <h2>FieldOps-MatrixBench v2: Five-Outcome Counterfactual Matrix &amp; Container Isolation</h2>
-          <p>Quantifies the 86.7 pp surface-verdict illusion across 90 live cloud runs, documents 6/6 offline Docker 29.10.1 isolation probes, and details mechanical TF-IDF anti-overfitting (87.45% to 25.35% OOD).</p>
+          <p>Quantifies the 86.7 pp surface-verdict illusion across 90 live cloud runs (13.3%-20.0% strict pass), documents 6/6 offline Docker 29.10.1 isolation probes, and details mechanical TF-IDF anti-overfitting (87.45% to 25.35% OOD).</p>
         </div>
-        <a href="./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf">Read TR 2026-01 PDF</a>
+        <a href="./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf">Read TR 2026-01 PDF (307 KB)</a>
       </article>
-      <article class="feat-card">
+      <article class="feat-card span-3">
         <div>
-          <span class="tag tag-pass">TR 2026-02 · 5 Pages</span>
+          <span class="tag tag-pass">TR 2026-02 · 3 Pages · 2-Col ArXiv</span>
           <h2>When Adaptive Verification Works &amp; Fails: Recursive PACER-MoE Micro-Experts</h2>
-          <p>Reports +6.7 to +70.0 pp strict lifts across five frozen 2026 cloud models (exact McNemar p &lt; 0.0001 on four models) alongside two controlled negative experiments (-1.51 pp tabular and Tesla T4 decoy collapse).</p>
+          <p>Reports +6.7 to +70.0 pp strict lifts across five frozen 2026 cloud models (exact McNemar p &lt; 0.0001 on four models) alongside two controlled negative experiments (-1.51 pp tabular and 10-seed Tesla T4 decoy collapse).</p>
         </div>
-        <a href="./Recursive_PACER_MoE_Deterministic_Verification_2026.pdf">Read TR 2026-02 PDF</a>
+        <a href="./Recursive_PACER_MoE_Deterministic_Verification_2026.pdf">Read TR 2026-02 PDF (282 KB)</a>
       </article>
-      <article class="feat-card">
+      <article class="feat-card span-2">
         <div>
-          <span class="tag tag-pass">TR 2026-03 · 4 Pages</span>
+          <span class="tag tag-pass">TR 2026-03 · 3 Pages · 2-Col ArXiv</span>
           <h2>Preventing Commercial-Hub Hairballs in 50,000-Entity Adversarial Resolution</h2>
-          <p>Formalizes quadratic hub blowup (2,258,100 naive pairs, 0.13% precision, 175 hairballs) and proves degree-guarded two-factor graph blocking achieves 100.0% F1 and 0 hairballs in 6.25 seconds.</p>
+          <p>Formalizes quadratic hub blowup (2,258,100 naive pairs, 0.13% precision, 175 hairballs) and proves degree-guarded two-factor graph blocking reaches 100.00% precision, recall, and F1 with 0 hairballs in 6.25 seconds.</p>
         </div>
-        <a href="./Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf">Read TR 2026-03 PDF</a>
+        <a href="./Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf">Read TR 2026-03 PDF (214 KB)</a>
+      </article>
+      <article class="feat-card span-2">
+        <div>
+          <span class="tag tag-pass">TR 2026-04 · 2 Pages · 2-Col ArXiv</span>
+          <h2>Harbor Audit Shield: Static &amp; Dynamic Container Isolation Governance</h2>
+          <p>Zero-dependency MIT policy-grid linter and live Docker 29.10.1 adversarial prober blocking credential leaks, grader tampering, web lookup, and sealed holdout leaks (30/30 CI pass, 6/6 live Docker compliance, mean 2.06 s/task).</p>
+        </div>
+        <a href="./Harbor_Audit_Shield_Container_Governance_2026.pdf">Read TR 2026-04 PDF (163 KB)</a>
+      </article>
+      <article class="feat-card span-2">
+        <div>
+          <span class="tag tag-pass">TR 2026-05 · 3 Pages · 2-Col ArXiv</span>
+          <h2>Deterministic Cognitive Execution Graphs &amp; Six-Supervisor Quorum Governance</h2>
+          <p>Compiles workflows into a 160-node, 302-edge DAG across 12 atomic cognitive steps, 10 SOP templates, 60 blocking gates, 8 diagnostic question lenses, and 6 supervisors (4 unilateral vetoes), backed by 12,000 open zero-PII records and live Edge v55 API.</p>
+        </div>
+        <a href="./Deterministic_Cognitive_Execution_Graphs_2026.pdf">Read TR 2026-05 PDF (224 KB)</a>
       </article>
     </section>
 
     <section id="archive" class="panel">
-      <h2>Complete 2026 PDF archive (17 documents)</h2>
+      <h2>Complete 2026 PDF archive (19 documents)</h2>
       <p class="section-intro">
-        Every PDF below is served directly over HTTPS with its verified 16-character SHA-256 digest.
+        Every PDF below is served directly over HTTPS with its verified page count and 16-character SHA-256 digest.
       </p>
       <div class="filter-bar" role="group" aria-label="Filter publications by topic">
-        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All 17 Papers</button>
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All 19 Papers</button>
         <button type="button" class="filter-btn" data-filter="benchmarks" aria-pressed="false">Benchmark Design</button>
         <button type="button" class="filter-btn" data-filter="safety" aria-pressed="false">Safety &amp; Entity Resolution</button>
         <button type="button" class="filter-btn" data-filter="harnesses" aria-pressed="false">Agent Harnesses &amp; Systems</button>
@@ -164,156 +188,173 @@
             </tr>
           </thead>
           <tbody>
-            
       <tr data-cat="benchmarks">
         <td class="mono">#1</td>
         <td>
-          <a href="./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf">FieldOps-MatrixBench v2: Five-Outcome Counterfactual Matrix and Isolated Container Benchmark</a>
-          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-01</span> <code class="file-slug">FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf</code></div>
+          <a href="./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf">FieldOps-MatrixBench v2: A Five-Outcome Counterfactual Matrix and Isolated Container Benchmark for Multi-Document Agent Verification</a>
+          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-01 · 4p</span> <code class="file-slug">FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf</code></div>
         </td>
-        <td class="num">310.9 KB</td>
-        <td class="mono">a31b532c02ea36e5</td>
+        <td class="num">307.2 KB</td>
+        <td class="mono">bbb05a0e7a6a7b08</td>
       </tr>
       <tr data-cat="harnesses">
         <td class="mono">#2</td>
         <td>
-          <a href="./Recursive_PACER_MoE_Deterministic_Verification_2026.pdf">When Adaptive Inference-Time Verification Works and When It Fails: Recursive PACER-MoE Micro-Experts</a>
-          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-02</span> <code class="file-slug">Recursive_PACER_MoE_Deterministic_Verification_2026.pdf</code></div>
+          <a href="./Recursive_PACER_MoE_Deterministic_Verification_2026.pdf">When Adaptive Inference-Time Verification Works and When It Fails: Recursive PACER-MoE Micro-Experts Across Frontier Cloud Models and Neural Decoy Ablations</a>
+          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-02 · 3p</span> <code class="file-slug">Recursive_PACER_MoE_Deterministic_Verification_2026.pdf</code></div>
         </td>
-        <td class="num">293.6 KB</td>
-        <td class="mono">e09d53007aea7ae3</td>
+        <td class="num">282.2 KB</td>
+        <td class="mono">f044af63a1efc5d3</td>
       </tr>
       <tr data-cat="safety">
         <td class="mono">#3</td>
         <td>
-          <a href="./Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf">Preventing Commercial-Hub Hairballs in Adversarial Entity Resolution at 50,000-Entity Scale</a>
-          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-03</span> <code class="file-slug">Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf</code></div>
+          <a href="./Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf">Preventing Commercial-Hub Hairballs in Adversarial Entity Resolution: Degree-Guarded Graph Blocking and Phoenix Shell-Ring Detection at 50,000-Entity Scale</a>
+          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-03 · 3p</span> <code class="file-slug">Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf</code></div>
         </td>
-        <td class="num">232.1 KB</td>
-        <td class="mono">7ba4a2ae1dda1b20</td>
+        <td class="num">213.7 KB</td>
+        <td class="mono">d0133e4d87a6832a</td>
       </tr>
       <tr data-cat="benchmarks">
         <td class="mono">#4</td>
         <td>
+          <a href="./Harbor_Audit_Shield_Container_Governance_2026.pdf">Harbor Audit Shield: Fail-Closed Static and Dynamic Container Isolation Governance for AI Agent Benchmarks</a>
+          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-04 · 2p</span> <code class="file-slug">Harbor_Audit_Shield_Container_Governance_2026.pdf</code></div>
+        </td>
+        <td class="num">163.2 KB</td>
+        <td class="mono">9a5651c81178732c</td>
+      </tr>
+      <tr data-cat="harnesses">
+        <td class="mono">#5</td>
+        <td>
+          <a href="./Deterministic_Cognitive_Execution_Graphs_2026.pdf">Deterministic Cognitive Execution Graphs: Atomic Reasoning Steps, Blocking Checklist Gates, and Six-Supervisor Quorum Governance</a>
+          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-05 · 3p</span> <code class="file-slug">Deterministic_Cognitive_Execution_Graphs_2026.pdf</code></div>
+        </td>
+        <td class="num">224.1 KB</td>
+        <td class="mono">20eaac0a1a943a72</td>
+      </tr>
+      <tr data-cat="benchmarks">
+        <td class="mono">#6</td>
+        <td>
           <a href="./papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf">Adversarial Benchmark Validation Anti Benchmaxing and Real User Experience</a>
-          <div class="meta-row"><span class="tag tag-neutral">Benchmark Design</span> <code class="file-slug">papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Benchmark Design · 1p</span> <code class="file-slug">papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf</code></div>
         </td>
         <td class="num">88.9 KB</td>
         <td class="mono">7c10e8de269984b6</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#5</td>
+        <td class="mono">#7</td>
         <td>
-          <a href="./papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf">Baltor Divergence Engine 9 Stage Architecture and Live Ollama A/B Study</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf</code></div>
+          <a href="./papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf">Baltor Divergence Engine 9 Stage Architecture and Live Cloud A/B Study</a>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf</code></div>
         </td>
         <td class="num">87.1 KB</td>
         <td class="mono">5281132ec95d532f</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#6</td>
+        <td class="mono">#8</td>
         <td>
           <a href="./papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf">Detecting Unpriced Market Alpha vs Consensus Echo Multi Hop Supply Chain Study</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf</code></div>
         </td>
         <td class="num">71.3 KB</td>
         <td class="mono">b9a5f213f6867a17</td>
       </tr>
       <tr data-cat="safety">
-        <td class="mono">#7</td>
+        <td class="mono">#9</td>
         <td>
           <a href="./papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf">DueCare Safety Ecosystem and Harness Lift Evaluation</a>
-          <div class="meta-row"><span class="tag tag-neutral">Safety & Entity Resolution</span> <code class="file-slug">papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Safety &amp; Entity Resolution · 2p</span> <code class="file-slug">papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf</code></div>
         </td>
         <td class="num">121.8 KB</td>
         <td class="mono">06a4e4016f287d2d</td>
       </tr>
       <tr data-cat="safety">
-        <td class="mono">#8</td>
+        <td class="mono">#10</td>
         <td>
           <a href="./papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf">Entity Resolution at Billions Per Day and Cross Border Trafficking Graphs</a>
-          <div class="meta-row"><span class="tag tag-neutral">Safety & Entity Resolution</span> <code class="file-slug">papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Safety &amp; Entity Resolution · 1p</span> <code class="file-slug">papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf</code></div>
         </td>
         <td class="num">87.1 KB</td>
         <td class="mono">e88a42b4c2e0f493</td>
       </tr>
       <tr data-cat="benchmarks">
-        <td class="mono">#9</td>
+        <td class="mono">#11</td>
         <td>
           <a href="./papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf">False Positive Asymmetry in AI Safety Matched Benign Twins Benchmark</a>
-          <div class="meta-row"><span class="tag tag-neutral">Benchmark Design</span> <code class="file-slug">papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Benchmark Design · 1p</span> <code class="file-slug">papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf</code></div>
         </td>
         <td class="num">79.2 KB</td>
         <td class="mono">157970fc7177be1a</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#10</td>
+        <td class="mono">#12</td>
         <td>
           <a href="./Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf">Harmony Harness Pareto Self Evolution and 64 Preconfigured Task Agents</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf</code></div>
         </td>
         <td class="num">114.9 KB</td>
         <td class="mono">5447c0547504fb06</td>
       </tr>
       <tr data-cat="safety">
-        <td class="mono">#11</td>
+        <td class="mono">#13</td>
         <td>
           <a href="./papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf">LLM Complicity in Modern Slavery and Typed Decision RedTeaming</a>
-          <div class="meta-row"><span class="tag tag-neutral">Safety & Entity Resolution</span> <code class="file-slug">papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Safety &amp; Entity Resolution · 1p</span> <code class="file-slug">papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf</code></div>
         </td>
         <td class="num">106.5 KB</td>
         <td class="mono">dbefc2717c9dfa6b</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#12</td>
+        <td class="mono">#14</td>
         <td>
           <a href="./papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf">Multi Turn Agent Harnesses Under Adversarial Framing and Sycophancy RedTeaming</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf</code></div>
         </td>
         <td class="num">65.5 KB</td>
         <td class="mono">4b27c1f770527ef8</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#13</td>
+        <td class="mono">#15</td>
         <td>
           <a href="./papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf">PolyModal Hierarchical Chunking Perspective Prisms and 5W1H Ideation Graphs</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf</code></div>
         </td>
         <td class="num">91.8 KB</td>
         <td class="mono">7fb7c03bba517224</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#14</td>
+        <td class="mono">#16</td>
         <td>
           <a href="./papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf">Recognition Gated Safety and Agent Tool Attack RedTeaming</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf</code></div>
         </td>
         <td class="num">101.6 KB</td>
         <td class="mono">f8e57bf3ccb2ef53</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#15</td>
+        <td class="mono">#17</td>
         <td>
           <a href="./papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf">The Bad Investigator Problem Multi Hop Blindness and Competing Hypotheses</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf</code></div>
         </td>
         <td class="num">85.4 KB</td>
         <td class="mono">d4cc8c5c58592ede</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#16</td>
+        <td class="mono">#18</td>
         <td>
-          <a href="./papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf">With and Without Baltor Ollama Cloud Evaluations and TAEDRI</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf</code></div>
+          <a href="./papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf">With and Without Baltor Cloud Cloud Evaluations and TAEDRI</a>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf</code></div>
         </td>
         <td class="num">93.2 KB</td>
         <td class="mono">26d3a1da4b1081b1</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#17</td>
+        <td class="mono">#19</td>
         <td>
           <a href="./With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf">With vs Without Baltor Single File 3D Fox Survival Game Animations and LongForm Prompts</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf</code></div>
         </td>
         <td class="num">84.1 KB</td>
         <td class="mono">23427d660d0ff11d</td>
@@ -340,12 +381,42 @@
 
 @techreport{amarel2026pacermoe,
   author      = {Taylor Amarel},
-  title       = {When Adaptive Inference-Time Verification Works and When It Fails: Recursive PACER-MoE Micro-Experts},
+  title       = {When Adaptive Inference-Time Verification Works and When It Fails: Recursive PACER-MoE Micro-Experts Across Frontier Cloud Models and Neural Decoy Ablations},
   institution = {Teleion Labs Incorporated},
   number      = {TR-2026-02},
   year        = {2026},
   month       = {December},
   url         = {https://benchmarks.teleionlabs.com/Recursive_PACER_MoE_Deterministic_Verification_2026.pdf}
+}
+
+@techreport{amarel2026entityres,
+  author      = {Taylor Amarel},
+  title       = {Preventing Commercial-Hub Hairballs in Adversarial Entity Resolution: Degree-Guarded Graph Blocking and Phoenix Shell-Ring Detection at 50,000-Entity Scale},
+  institution = {Teleion Labs Incorporated},
+  number      = {TR-2026-03},
+  year        = {2026},
+  month       = {December},
+  url         = {https://benchmarks.teleionlabs.com/Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf}
+}
+
+@techreport{amarel2026harborshield,
+  author      = {Taylor Amarel},
+  title       = {Harbor Audit Shield: Fail-Closed Static and Dynamic Container Isolation Governance for AI Agent Benchmarks},
+  institution = {Teleion Labs Incorporated},
+  number      = {TR-2026-04},
+  year        = {2026},
+  month       = {December},
+  url         = {https://benchmarks.teleionlabs.com/Harbor_Audit_Shield_Container_Governance_2026.pdf}
+}
+
+@techreport{amarel2026coggraphs,
+  author      = {Taylor Amarel},
+  title       = {Deterministic Cognitive Execution Graphs: Atomic Reasoning Steps, Blocking Checklist Gates, and Six-Supervisor Quorum Governance},
+  institution = {Teleion Labs Incorporated},
+  number      = {TR-2026-05},
+  year        = {2026},
+  month       = {December},
+  url         = {https://benchmarks.teleionlabs.com/Deterministic_Cognitive_Execution_Graphs_2026.pdf}
 }</pre>
     </section>
   </main>
@@ -361,6 +432,7 @@
         <a href="https://benchmarks.teleionlabs.com/">benchmarks.teleionlabs.com</a>
         <a href="https://amarel-taylor-scott.github.io/">PI Portfolio Hub</a>
         <a href="https://amarel-taylor-scott.github.io/matrixbench-5axis-harbor/">MatrixBench Portal</a>
+        <a href="https://app.teleionlabs.com/procedures-graph">Cognitive DAG Studio</a>
         <a href="https://www.kaggle.com/datasets/taylorsamarel/fieldops-matrixbench-v2-open-datasets">Kaggle Dataset</a>
       </div>
     </div>
