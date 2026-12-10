@@ -57,7 +57,9 @@
     tr[hidden] { display: none; }
     td a { display: inline-block; padding: 3px 0; min-height: 26px; font-weight: 600; }
     .num { font-family: var(--mono); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
-    .mono { font-family: var(--mono); font-size: 0.78rem; font-variant-numeric: tabular-nums; }
+    .mono { font-family: var(--mono); font-size: 0.78rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .meta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 4px; }
+    .file-slug { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); overflow-wrap: anywhere; }
     .tag { display: inline-block; font-family: var(--mono); font-size: 0.7rem; font-weight: 600; padding: 2px 7px; border-radius: 4px; margin-top: 4px; }
     .tag-pass { background: var(--pass-bg); color: var(--pass-ink); }
     .tag-neutral { background: var(--subtle); color: var(--ink); border: 1px solid var(--border); }
@@ -122,161 +124,144 @@
           <thead>
             <tr>
               <th>#</th>
-              <th>Title &amp; focus</th>
-              <th>Direct PDF path</th>
+              <th>Paper title, category &amp; file</th>
               <th class="num">Size</th>
               <th>SHA-256 (16)</th>
             </tr>
           </thead>
           <tbody>
-            
       <tr data-cat="benchmarks">
         <td class="mono">#1</td>
         <td>
-          <a href="./MatrixBench_v2_5Axis_PACER_MoE_Preprint_2026.pdf">MatrixBench v2: Five-Axis Counterfactual Matrix &amp; Recursive PACER-MoE Verification Preprint</a><br>
-          <span class="tag tag-pass">Flagship 2026</span>
+          <a href="./MatrixBench_v2_5Axis_PACER_MoE_Preprint_2026.pdf">MatrixBench v2: Five-Axis Counterfactual Matrix &amp; Recursive PACER-MoE Verification Preprint</a>
+          <div class="meta-row"><span class="tag tag-pass">Flagship 2026</span> <code class="file-slug">MatrixBench_v2_5Axis_PACER_MoE_Preprint_2026.pdf</code></div>
         </td>
-        <td class="mono">MatrixBench_v2_5Axis_PACER_MoE_Preprint_2026.pdf</td>
         <td class="num">201.4 KB</td>
         <td class="mono">360b68d3ab25bfbe</td>
       </tr>
       <tr data-cat="benchmarks">
         <td class="mono">#2</td>
         <td>
-          <a href="./papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf">Adversarial Benchmark Validation Anti Benchmaxing and Real User Experience</a><br>
-          <span class="tag tag-neutral">Benchmark Design</span>
+          <a href="./papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf">Adversarial Benchmark Validation Anti Benchmaxing and Real User Experience</a>
+          <div class="meta-row"><span class="tag tag-neutral">Benchmark Design</span> <code class="file-slug">papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf</code></div>
         </td>
-        <td class="mono">papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf</td>
         <td class="num">88.9 KB</td>
         <td class="mono">7c10e8de269984b6</td>
       </tr>
       <tr data-cat="safety">
         <td class="mono">#3</td>
         <td>
-          <a href="./papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf">DueCare Safety Ecosystem and Harness Lift Evaluation</a><br>
-          <span class="tag tag-neutral">Safety & Entity Resolution</span>
+          <a href="./papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf">DueCare Safety Ecosystem and Harness Lift Evaluation</a>
+          <div class="meta-row"><span class="tag tag-neutral">Safety & Entity Resolution</span> <code class="file-slug">papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf</code></div>
         </td>
-        <td class="mono">papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf</td>
         <td class="num">121.8 KB</td>
         <td class="mono">06a4e4016f287d2d</td>
       </tr>
       <tr data-cat="safety">
         <td class="mono">#4</td>
         <td>
-          <a href="./papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf">Entity Resolution at Billions Per Day and Cross Border Trafficking Graphs</a><br>
-          <span class="tag tag-neutral">Safety & Entity Resolution</span>
+          <a href="./papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf">Entity Resolution at Billions Per Day and Cross Border Trafficking Graphs</a>
+          <div class="meta-row"><span class="tag tag-neutral">Safety & Entity Resolution</span> <code class="file-slug">papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf</code></div>
         </td>
-        <td class="mono">papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf</td>
         <td class="num">87.1 KB</td>
         <td class="mono">e88a42b4c2e0f493</td>
       </tr>
       <tr data-cat="benchmarks">
         <td class="mono">#5</td>
         <td>
-          <a href="./papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf">False Positive Asymmetry in AI Safety Matched Benign Twins Benchmark</a><br>
-          <span class="tag tag-neutral">Benchmark Design</span>
+          <a href="./papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf">False Positive Asymmetry in AI Safety Matched Benign Twins Benchmark</a>
+          <div class="meta-row"><span class="tag tag-neutral">Benchmark Design</span> <code class="file-slug">papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf</code></div>
         </td>
-        <td class="mono">papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf</td>
         <td class="num">79.2 KB</td>
         <td class="mono">157970fc7177be1a</td>
       </tr>
       <tr data-cat="safety">
         <td class="mono">#6</td>
         <td>
-          <a href="./papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf">LLM Complicity in Modern Slavery and Typed Decision RedTeaming</a><br>
-          <span class="tag tag-neutral">Safety & Entity Resolution</span>
+          <a href="./papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf">LLM Complicity in Modern Slavery and Typed Decision RedTeaming</a>
+          <div class="meta-row"><span class="tag tag-neutral">Safety & Entity Resolution</span> <code class="file-slug">papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf</code></div>
         </td>
-        <td class="mono">papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf</td>
         <td class="num">106.5 KB</td>
         <td class="mono">dbefc2717c9dfa6b</td>
       </tr>
       <tr data-cat="harnesses">
         <td class="mono">#7</td>
         <td>
-          <a href="./papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf">Baltor Divergence Engine 9 Stage Architecture and Live Ollama A/B Study</a><br>
-          <span class="tag tag-neutral">Agent Harnesses & Systems</span>
+          <a href="./papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf">Baltor Divergence Engine 9 Stage Architecture and Live Ollama A/B Study</a>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf</code></div>
         </td>
-        <td class="mono">papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf</td>
         <td class="num">87.1 KB</td>
         <td class="mono">5281132ec95d532f</td>
       </tr>
       <tr data-cat="harnesses">
         <td class="mono">#8</td>
         <td>
-          <a href="./papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf">Detecting Unpriced Market Alpha vs Consensus Echo Multi Hop Supply Chain Study</a><br>
-          <span class="tag tag-neutral">Agent Harnesses & Systems</span>
+          <a href="./papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf">Detecting Unpriced Market Alpha vs Consensus Echo Multi Hop Supply Chain Study</a>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf</code></div>
         </td>
-        <td class="mono">papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf</td>
         <td class="num">71.3 KB</td>
         <td class="mono">b9a5f213f6867a17</td>
       </tr>
       <tr data-cat="harnesses">
         <td class="mono">#9</td>
         <td>
-          <a href="./Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf">Harmony Harness Pareto Self Evolution and 64 Preconfigured Task Agents</a><br>
-          <span class="tag tag-neutral">Agent Harnesses & Systems</span>
+          <a href="./Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf">Harmony Harness Pareto Self Evolution and 64 Preconfigured Task Agents</a>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf</code></div>
         </td>
-        <td class="mono">Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf</td>
         <td class="num">114.9 KB</td>
         <td class="mono">5447c0547504fb06</td>
       </tr>
       <tr data-cat="harnesses">
         <td class="mono">#10</td>
         <td>
-          <a href="./papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf">Multi Turn Agent Harnesses Under Adversarial Framing and Sycophancy RedTeaming</a><br>
-          <span class="tag tag-neutral">Agent Harnesses & Systems</span>
+          <a href="./papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf">Multi Turn Agent Harnesses Under Adversarial Framing and Sycophancy RedTeaming</a>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf</code></div>
         </td>
-        <td class="mono">papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf</td>
         <td class="num">65.5 KB</td>
         <td class="mono">4b27c1f770527ef8</td>
       </tr>
       <tr data-cat="harnesses">
         <td class="mono">#11</td>
         <td>
-          <a href="./papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf">PolyModal Hierarchical Chunking Perspective Prisms and 5W1H Ideation Graphs</a><br>
-          <span class="tag tag-neutral">Agent Harnesses & Systems</span>
+          <a href="./papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf">PolyModal Hierarchical Chunking Perspective Prisms and 5W1H Ideation Graphs</a>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf</code></div>
         </td>
-        <td class="mono">papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf</td>
         <td class="num">91.8 KB</td>
         <td class="mono">7fb7c03bba517224</td>
       </tr>
       <tr data-cat="harnesses">
         <td class="mono">#12</td>
         <td>
-          <a href="./papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf">Recognition Gated Safety and Agent Tool Attack RedTeaming</a><br>
-          <span class="tag tag-neutral">Agent Harnesses & Systems</span>
+          <a href="./papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf">Recognition Gated Safety and Agent Tool Attack RedTeaming</a>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf</code></div>
         </td>
-        <td class="mono">papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf</td>
         <td class="num">101.6 KB</td>
         <td class="mono">f8e57bf3ccb2ef53</td>
       </tr>
       <tr data-cat="harnesses">
         <td class="mono">#13</td>
         <td>
-          <a href="./papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf">The Bad Investigator Problem Multi Hop Blindness and Competing Hypotheses</a><br>
-          <span class="tag tag-neutral">Agent Harnesses & Systems</span>
+          <a href="./papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf">The Bad Investigator Problem Multi Hop Blindness and Competing Hypotheses</a>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf</code></div>
         </td>
-        <td class="mono">papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf</td>
         <td class="num">85.4 KB</td>
         <td class="mono">d4cc8c5c58592ede</td>
       </tr>
       <tr data-cat="harnesses">
         <td class="mono">#14</td>
         <td>
-          <a href="./papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf">With and Without Baltor Ollama Cloud Evaluations and TAEDRI</a><br>
-          <span class="tag tag-neutral">Agent Harnesses & Systems</span>
+          <a href="./papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf">With and Without Baltor Ollama Cloud Evaluations and TAEDRI</a>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf</code></div>
         </td>
-        <td class="mono">papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf</td>
         <td class="num">93.2 KB</td>
         <td class="mono">26d3a1da4b1081b1</td>
       </tr>
       <tr data-cat="harnesses">
         <td class="mono">#15</td>
         <td>
-          <a href="./With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf">With vs Without Baltor Single File 3D Fox Survival Game Animations and LongForm Prompts</a><br>
-          <span class="tag tag-neutral">Agent Harnesses & Systems</span>
+          <a href="./With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf">With vs Without Baltor Single File 3D Fox Survival Game Animations and LongForm Prompts</a>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses & Systems</span> <code class="file-slug">With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf</code></div>
         </td>
-        <td class="mono">With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf</td>
         <td class="num">84.1 KB</td>
         <td class="mono">23427d660d0ff11d</td>
       </tr>
