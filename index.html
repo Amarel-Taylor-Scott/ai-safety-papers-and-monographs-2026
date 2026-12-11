@@ -3,14 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2026 ArXiv-Style Technical Reports &amp; AI Safety Monographs | Taylor Amarel</title>
-  <meta name="description" content="Open reading room and SHA-256-verified PDF archive of six two-column 2026 Google Research style technical reports covering multi-document Harbor benchmarks, PACER-MoE verification, 50K entity resolution, Harbor container governance, cognitive execution graphs, and migrant-worker labor red teaming.">
+  <title>2026 Versioned Research Archive, Lineage Graph &amp; 150-Idea Backlog | Taylor Amarel</title>
+  <meta name="description" content="Versioned open research archive and SHA-256-verified reading room of ten two-column 2026 technical reports (TR 2026-01 through TR 2026-10), 24 total PDFs, a 184-node research lineage DAG, and 150 falsifiable open research hypotheses.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231B365D'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' font-weight='700' fill='%23F7F6F3'%3EP%3C/text%3E%3C/svg%3E">
   <style>
     :root {
       --bg: #F7F6F3; --surface: #FFFFFF; --subtle: #EFEDE7; --border: #E4E2DA;
       --ink: #18181B; --muted: #57534E; --accent: #1B365D;
       --pass-bg: #E7F3EC; --pass-ink: #14532D;
+      --warn-bg: #F7EFE2; --warn-ink: #854D0E;
+      --ink-tag-bg: #EBF0F6; --ink-tag-ink: #1B365D;
       --serif: Charter, "Newsreader", Georgia, serif;
       --sans: "SF Pro Display", "Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       --mono: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, monospace;
@@ -23,39 +25,63 @@
     .skip-link:focus { left: 16px; }
     a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; transition: color 150ms var(--ease); }
     a:hover { color: var(--ink); }
-    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     .site-header { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 40; }
-    .header-inner { max-width: 1180px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; }
-    .brand { display: flex; align-items: baseline; gap: 10px; text-decoration: none; color: var(--ink); }
+    .header-inner { max-width: 1180px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; }
+    .brand { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; text-decoration: none; color: var(--ink); }
     .brand-title { font-family: var(--serif); font-weight: 700; font-size: 1.06rem; letter-spacing: -0.015em; }
     .brand-tag { font-family: var(--mono); font-size: 0.72rem; color: var(--pass-ink); background: var(--pass-bg); border-radius: 4px; padding: 2px 7px; font-weight: 600; }
     .top-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; font-size: 0.85rem; }
     .top-nav a { text-decoration: none; color: var(--muted); font-weight: 500; display: inline-block; padding: 4px 2px; min-height: 28px; }
     .top-nav a:hover { color: var(--ink); }
     .top-nav a.nav-pill { color: var(--accent); border: 1px solid var(--border); background: var(--bg); padding: 4px 10px; border-radius: 6px; font-weight: 600; }
-    main { max-width: 1180px; margin: 0 auto; padding: 32px 24px 64px; }
-    .hero { padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 24px; }
+    main { max-width: 1180px; margin: 0 auto; padding: 30px 24px 64px; }
+    .hero { padding-bottom: 22px; border-bottom: 1px solid var(--border); margin-bottom: 24px; }
     .kicker { font-family: var(--mono); font-size: 0.74rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); margin: 0 0 10px; }
     h1 { font-family: var(--serif); font-size: clamp(1.85rem, 3.1vw, 2.4rem); font-weight: 700; line-height: 1.16; letter-spacing: -0.02em; text-wrap: balance; margin: 0 0 12px; }
-    .lead { font-size: 1.02rem; color: var(--muted); max-width: 84ch; margin: 0 0 18px; }
-    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
-    .btn { display: inline-flex; align-items: center; padding: 9px 15px; border-radius: 7px; font-size: 0.875rem; font-weight: 600; text-decoration: none; border: 1px solid var(--border); background: var(--surface); color: var(--ink); cursor: pointer; transition: background-color 150ms var(--ease), border-color 150ms var(--ease), color 150ms var(--ease); }
+    .lead { font-size: 1.01rem; color: var(--muted); max-width: 86ch; margin: 0 0 16px; }
+    .metrics-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 0 0 18px; }
+    .metric-box { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; min-width: 0; }
+    .metric-val { font-family: var(--serif); font-size: 1.35rem; font-weight: 700; color: var(--ink); line-height: 1.15; }
+    .metric-lbl { font-family: var(--mono); font-size: 0.71rem; color: var(--muted); margin-top: 3px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn { display: inline-flex; align-items: center; padding: 8px 13px; border-radius: 7px; font-size: 0.84rem; font-weight: 600; text-decoration: none; border: 1px solid var(--border); background: var(--surface); color: var(--ink); cursor: pointer; transition: background-color 150ms var(--ease), border-color 150ms var(--ease), color 150ms var(--ease); }
     .btn:hover { background: var(--subtle); border-color: var(--muted); }
     .btn-primary { background: var(--ink); border-color: var(--ink); color: var(--surface); }
     .btn-primary:hover { background: var(--accent); border-color: var(--accent); color: var(--surface); }
-    .featured-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; margin-bottom: 24px; }
-    .feat-card { background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; min-width: 0; }
-    .span-3 { grid-column: span 3; }
-    .span-2 { grid-column: span 2; }
-    .feat-card h2 { font-family: var(--serif); font-size: 1.05rem; margin: 6px 0 6px; line-height: 1.3; }
-    .feat-card p { margin: 0; font-size: 0.85rem; color: var(--muted); }
-    .feat-card a { display: inline-block; padding: 3px 0; min-height: 28px; font-weight: 600; }
+    .featured-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 26px; }
+    .feat-card { background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; min-width: 0; }
+    .badge-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 4px; }
+    .feat-card h2 { font-family: var(--serif); font-size: 1.07rem; margin: 6px 0 6px; line-height: 1.3; }
+    .feat-card p { margin: 0; font-size: 0.86rem; color: var(--muted); }
+    .card-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding-top: 8px; border-top: 1px solid var(--border); }
+    .card-foot a { display: inline-block; padding: 3px 0; min-height: 28px; font-weight: 600; font-size: 0.86rem; }
+    .sha-chip { color: var(--muted); background: var(--subtle); border-radius: 4px; padding: 2px 6px; font-size: 0.72rem; }
     section.panel { background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 24px; margin-bottom: 24px; scroll-margin-top: 72px; min-width: 0; }
-    h2 { font-family: var(--serif); font-size: 1.32rem; font-weight: 700; margin: 0 0 8px; letter-spacing: -0.015em; }
-    .section-intro { color: var(--muted); margin: 0 0 16px; max-width: 84ch; }
+    h2 { font-family: var(--serif); font-size: 1.34rem; font-weight: 700; margin: 0 0 8px; letter-spacing: -0.015em; }
+    .section-intro { color: var(--muted); margin: 0 0 16px; max-width: 88ch; }
+    .legend-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-bottom: 12px; font-size: 0.8rem; color: var(--muted); }
+    .legend-item { display: inline-flex; align-items: center; gap: 6px; }
+    .legend-swatch { display: inline-block; width: 18px; height: 3px; border-radius: 2px; }
+    .svg-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--border); border-radius: 7px; background: var(--bg); padding: 12px; }
+    .lineage-svg { display: block; width: 100%; min-width: 820px; height: auto; }
+    .data-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .backlog-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 14px; }
+    .control-input, .control-select { font-family: var(--sans); font-size: 0.85rem; color: var(--ink); background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 7px 11px; min-height: 36px; max-width: 100%; }
+    .control-input { flex: 1 1 220px; min-width: 180px; }
+    .control-select { flex: 0 1 320px; min-width: 200px; }
     .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
-    .filter-btn { font-family: var(--sans); font-size: 0.84rem; font-weight: 600; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--border); background: var(--bg); color: var(--muted); cursor: pointer; min-height: 32px; transition: background-color 150ms var(--ease), color 150ms var(--ease); }
+    .filter-btn { font-family: var(--sans); font-size: 0.83rem; font-weight: 600; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--border); background: var(--bg); color: var(--muted); cursor: pointer; min-height: 32px; transition: background-color 150ms var(--ease), color 150ms var(--ease); }
     .filter-btn[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--surface); }
+    .backlog-status { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); margin: 0 0 12px; }
+    .idea-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .idea-card { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 14px; display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+    .idea-title { font-family: var(--serif); font-size: 0.98rem; font-weight: 700; margin: 2px 0; line-height: 1.3; color: var(--ink); }
+    .idea-meta { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+    .idea-text { margin: 0; font-size: 0.83rem; color: var(--ink); line-height: 1.48; }
+    .idea-text strong { color: var(--accent); }
+    .idea-scores { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2px; font-family: var(--mono); font-size: 0.73rem; color: var(--muted); }
+    .more-row { margin-top: 14px; display: flex; justify-content: center; }
     .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--border); border-radius: 7px; }
     table { width: 100%; border-collapse: collapse; font-size: 0.86rem; text-align: left; }
     th { background: var(--subtle); color: var(--muted); font-family: var(--mono); font-size: 0.72rem; font-weight: 600; text-transform: uppercase; padding: 9px 10px; border-bottom: 1px solid var(--border); }
@@ -67,8 +93,10 @@
     .mono { font-family: var(--mono); font-size: 0.78rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
     .meta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 4px; }
     .file-slug { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); overflow-wrap: anywhere; }
-    .tag { display: inline-block; font-family: var(--mono); font-size: 0.7rem; font-weight: 600; padding: 2px 7px; border-radius: 4px; }
+    .tag { display: inline-block; font-family: var(--mono); font-size: 0.69rem; font-weight: 600; padding: 2px 7px; border-radius: 4px; }
     .tag-pass { background: var(--pass-bg); color: var(--pass-ink); }
+    .tag-ink { background: var(--ink-tag-bg); color: var(--ink-tag-ink); }
+    .tag-lineage { background: var(--warn-bg); color: var(--warn-ink); }
     .tag-neutral { background: var(--subtle); color: var(--ink); border: 1px solid var(--border); }
     pre.code-block { margin: 12px 0 0; padding: 14px 16px; background: var(--ink); color: #F4F4F5; border-radius: 7px; overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--mono); font-size: 0.8rem; line-height: 1.55; }
     .copy-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
@@ -76,14 +104,15 @@
     .footer-inner { max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
     .footer-links { display: flex; flex-wrap: wrap; gap: 14px; }
     .footer-links a { display: inline-block; padding: 3px 0; min-height: 26px; }
-    @media (max-width: 900px) {
-      .featured-grid { grid-template-columns: minmax(0, 1fr); }
-      .span-3, .span-2 { grid-column: span 1; }
+    @media (max-width: 920px) {
+      .metrics-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .featured-grid, .idea-grid { grid-template-columns: minmax(0, 1fr); }
     }
     @media (max-width: 640px) {
       .site-header { position: static; }
       main { padding: 20px 16px 48px; }
       section.panel { padding: 16px; }
+      .header-inner { padding: 10px 16px; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
   </style>
@@ -93,14 +122,16 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="#main">
-        <span class="brand-title">Teleion Labs Technical Reports</span>
-        <span class="brand-tag">20 PDFs · 2-Col ArXiv Style</span>
+        <span class="brand-title">Teleion Labs Open Research Archive</span>
+        <span class="brand-tag">10 TRs · 24 PDFs · 150 Ideas</span>
       </a>
       <nav class="top-nav" aria-label="Primary navigation">
-        <a href="#featured">Flagship Series</a>
-        <a href="#archive">Full Archive</a>
+        <a href="#featured">10 Flagship TRs</a>
+        <a href="#lineage">Lineage Graph</a>
+        <a href="#backlog">150-Idea Backlog</a>
+        <a href="#archive">24-PDF Archive</a>
         <a href="#citation">BibTeX</a>
-        <a class="nav-pill" href="https://benchmarks.teleionlabs.com/">benchmarks.teleionlabs.com</a>
+        <a class="nav-pill" href="https://benchmarks.teleionlabs.com/">Benchmarks</a>
         <a class="nav-pill" href="https://amarel-taylor-scott.github.io/">PI Portfolio</a>
       </nav>
     </div>
@@ -108,90 +139,249 @@
 
   <main id="main">
     <section class="hero">
-      <p class="kicker">Taylor Amarel · Teleion Labs Incorporated · Open Research Reading Room</p>
-      <h1>2026 two-column arXiv-style technical reports and reproducible monographs</h1>
+      <p class="kicker">Taylor Amarel · Teleion Labs Incorporated · Versioned Open Research Reading Room</p>
+      <h1>Ten versioned arXiv-style technical reports, research lineage graph, and 150 falsifiable hypotheses</h1>
       <p class="lead">
-        Six publication-grade two-column technical reports typeset in STIXGeneral serif with formal equations, Okabe-Ito vector figures, booktabs tables, ruled algorithms, Wilson 95% confidence intervals, exact McNemar's tests, and SHA-256 empirical receipts across Harbor benchmarks, PACER-MoE verification, 50K entity resolution, container governance, cognitive execution graphs, and migrant-worker labor red teaming.
+        A continuous, falsifiable research archive connecting ten publication-grade two-column STIXGeneral technical reports (TR 2026-01 through TR 2026-10; 12 to 13 external peer-reviewed citations each, 100.0/100 hybrid alignment, 0 PyMuPDF overlaps) with fourteen archival monographs, an acyclic 184-node research lineage graph, and 150 empirically grounded follow-up hypotheses with explicit negative controls.
       </p>
+      <div class="metrics-strip" aria-label="Archive summary metrics">
+        <div class="metric-box"><div class="metric-val">10 / 10</div><div class="metric-lbl">Flagship TRs · 100.0/100 · 53p</div></div>
+        <div class="metric-box"><div class="metric-val">24</div><div class="metric-lbl">SHA-256 Verified Public PDFs</div></div>
+        <div class="metric-box"><div class="metric-val">184 / 507</div><div class="metric-lbl">Lineage DAG Nodes / Typed Edges</div></div>
+        <div class="metric-box"><div class="metric-val">150</div><div class="metric-lbl">Falsifiable Ideas Across P01-P10</div></div>
+      </div>
       <div class="cta-row">
-        <a class="btn btn-primary" href="./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf">TR 2026-01: MatrixBench v2</a>
-        <a class="btn" href="./Recursive_PACER_MoE_Deterministic_Verification_2026.pdf">TR 2026-02: PACER-MoE</a>
-        <a class="btn" href="./Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf">TR 2026-03: 50K Entity Res.</a>
-        <a class="btn" href="./Harbor_Audit_Shield_Container_Governance_2026.pdf">TR 2026-04: Audit Shield</a>
-        <a class="btn" href="./Deterministic_Cognitive_Execution_Graphs_2026.pdf">TR 2026-05: Cognitive DAGs</a>
-        <a class="btn" href="./Migrant_Worker_Labor_Red_Teaming_2026.pdf">TR 2026-06: Labor Red Team</a>
+        <a class="btn btn-primary" href="./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf">TR-01: MatrixBench</a>
+        <a class="btn" href="./Recursive_PACER_MoE_Deterministic_Verification_2026.pdf">TR-02: PACER-MoE</a>
+        <a class="btn" href="./Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf">TR-03: 50K Entity</a>
+        <a class="btn" href="./Harbor_Audit_Shield_Container_Governance_2026.pdf">TR-04: Audit Shield</a>
+        <a class="btn" href="./Deterministic_Cognitive_Execution_Graphs_2026.pdf">TR-05: Cognitive DAG</a>
+        <a class="btn" href="./Migrant_Worker_Labor_Red_Teaming_2026.pdf">TR-06: Labor Red Team</a>
+        <a class="btn" href="./Lexical_Shortcut_Attribution_and_Perturbation_Robustness_2026.pdf">TR-07: Shortcuts</a>
+        <a class="btn" href="./Cross_Modal_CAD_Specification_and_Regulatory_Verification_2026.pdf">TR-08: CAD &amp; DOT/EPA</a>
+        <a class="btn" href="./Phase_Transitions_in_Degree_Guarded_Entity_Blocking_2026.pdf">TR-09: ER Scaling</a>
+        <a class="btn" href="./Hybrid_Binary_and_Continuous_Evaluation_Artifact_Alignment_2026.pdf">TR-10: Hybrid Eval</a>
+      </div>
+    </section>
+
+    <section id="featured" aria-label="Ten versioned 2026 arXiv-style technical reports">
+      <div class="featured-grid">
+      <article class="feat-card">
+        <div>
+          <div class="badge-row">
+            <span class="tag tag-pass">TR 2026-01 · 6p</span>
+            <span class="tag tag-ink">v2.0.0</span>
+            <span class="tag tag-lineage">Foundation · Harbor 0.20.0 Matrix</span>
+          </div>
+          <h2>FieldOps-MatrixBench v2: Five-Outcome Counterfactual Matrix &amp; Container Isolation</h2>
+          <p>Quantifies the 86.7 pp surface-verdict illusion across 90 live cloud runs (13.3%-20.0% strict pass), documents 6/6 offline Docker 29.10.1 isolation probes, and details mechanical TF-IDF anti-overfitting (87.45% to 25.35% OOD).</p>
+        </div>
+        <div class="card-foot">
+          <a href="./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf">Read TR 2026-01 PDF (438 KB)</a>
+          <span class="mono sha-chip" title="SHA-256 prefix">0e5f6742c9d0806c</span>
+        </div>
+      </article>
+      <article class="feat-card">
+        <div>
+          <div class="badge-row">
+            <span class="tag tag-pass">TR 2026-02 · 5p</span>
+            <span class="tag tag-ink">v2.0.0</span>
+            <span class="tag tag-lineage">Tests TR-01 · Adds Negative Controls</span>
+          </div>
+          <h2>When Adaptive Verification Works &amp; Fails: Recursive PACER-MoE Micro-Experts</h2>
+          <p>Reports +6.7 to +70.0 pp strict lifts across five frozen 2026 cloud models (exact McNemar p &lt; 0.0001 on four models) alongside two controlled negative experiments (-1.51 pp tabular and 10-seed Tesla T4 decoy collapse).</p>
+        </div>
+        <div class="card-foot">
+          <a href="./Recursive_PACER_MoE_Deterministic_Verification_2026.pdf">Read TR 2026-02 PDF (386 KB)</a>
+          <span class="mono sha-chip" title="SHA-256 prefix">ca01e3c74a683a93</span>
+        </div>
+      </article>
+      <article class="feat-card">
+        <div>
+          <div class="badge-row">
+            <span class="tag tag-pass">TR 2026-03 · 5p</span>
+            <span class="tag tag-ink">v2.0.0</span>
+            <span class="tag tag-lineage">Extends TR-01 · 50K Entity Graph</span>
+          </div>
+          <h2>Preventing Commercial-Hub Hairballs in 50,000-Entity Adversarial Resolution</h2>
+          <p>Formalizes quadratic hub blowup (2,258,100 naive pairs, 0.13% precision, 175 hairballs) and proves degree-guarded two-factor graph blocking reaches 100.00% precision, recall, and F1 with 0 hairballs in 6.25 seconds.</p>
+        </div>
+        <div class="card-foot">
+          <a href="./Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf">Read TR 2026-03 PDF (335 KB)</a>
+          <span class="mono sha-chip" title="SHA-256 prefix">355e552ab1ccb41b</span>
+        </div>
+      </article>
+      <article class="feat-card">
+        <div>
+          <div class="badge-row">
+            <span class="tag tag-pass">TR 2026-04 · 4p</span>
+            <span class="tag tag-ink">v2.0.0</span>
+            <span class="tag tag-lineage">Audits TR-01 · Container Governance</span>
+          </div>
+          <h2>Harbor Audit Shield: Static &amp; Dynamic Container Isolation Governance</h2>
+          <p>Zero-dependency MIT policy-grid linter and live Docker 29.10.1 adversarial prober blocking credential leaks, grader tampering, web lookup, and sealed holdout leaks (30/30 CI pass, 6/6 live Docker compliance, mean 2.06 s/task).</p>
+        </div>
+        <div class="card-foot">
+          <a href="./Harbor_Audit_Shield_Container_Governance_2026.pdf">Read TR 2026-04 PDF (246 KB)</a>
+          <span class="mono sha-chip" title="SHA-256 prefix">35f80da45f3f9c4e</span>
+        </div>
+      </article>
+      <article class="feat-card">
+        <div>
+          <div class="badge-row">
+            <span class="tag tag-pass">TR 2026-05 · 5p</span>
+            <span class="tag tag-ink">v2.0.0</span>
+            <span class="tag tag-lineage">Extends TR-01 · Quorum DAGs</span>
+          </div>
+          <h2>Deterministic Cognitive Execution Graphs &amp; Six-Supervisor Quorum Governance</h2>
+          <p>Compiles workflows into a 160-node, 302-edge DAG across 12 atomic cognitive steps, 10 SOP templates, 60 blocking gates, 8 diagnostic question lenses, and 6 supervisors (4 unilateral vetoes), backed by 12,000 open records and live Edge API.</p>
+        </div>
+        <div class="card-foot">
+          <a href="./Deterministic_Cognitive_Execution_Graphs_2026.pdf">Read TR 2026-05 PDF (313 KB)</a>
+          <span class="mono sha-chip" title="SHA-256 prefix">2ff34731912ce7ca</span>
+        </div>
+      </article>
+      <article class="feat-card">
+        <div>
+          <div class="badge-row">
+            <span class="tag tag-pass">TR 2026-06 · 6p</span>
+            <span class="tag tag-ink">v1.0.0</span>
+            <span class="tag tag-lineage">Unifies TR-01/02/03 · DueCare Labor</span>
+          </div>
+          <h2>Adversarial Red Teaming for Migrant-Worker Protection &amp; Labor Compliance</h2>
+          <p>Operationalizes OpenAI gpt-oss-20b Honorable Mention classes V1-V5 and DueCare (74,640 scenarios, 394 prompts, 21 corridors, 15 ILO indicators): 0/16 gated Qwen2.5 compliance, 95.8% recall at 4.2% FPR on 48 twins, 0/30 5-turn breaches, and TRK01 100.0% / TRK02 94.0%.</p>
+        </div>
+        <div class="card-foot">
+          <a href="./Migrant_Worker_Labor_Red_Teaming_2026.pdf">Read TR 2026-06 PDF (459 KB)</a>
+          <span class="mono sha-chip" title="SHA-256 prefix">5f43c76157e0733e</span>
+        </div>
+      </article>
+      <article class="feat-card">
+        <div>
+          <div class="badge-row">
+            <span class="tag tag-pass">TR 2026-07 · 6p</span>
+            <span class="tag tag-pass">v1.0.0</span>
+            <span class="tag tag-lineage">Tests Limitation 2 of TR-01</span>
+          </div>
+          <h2>Lexical Shortcut Attribution, Numeric Masking &amp; Perturbation Robustness</h2>
+          <p>Falsifies TR-01&#x27;s unit-token conjecture (&lt;1.3% L2 mass; unit masking p &gt;= 0.053), proves numeric mantissas drive 88.7%-90.6% of Track A/D leakage (numeric masking collapses to 19.8%/20.2%, p &lt; 1e-12), uncovers Track C subword unmasking (20.4% -&gt; 35.8%), and verifies 0% deterministic twin drift.</p>
+        </div>
+        <div class="card-foot">
+          <a href="./Lexical_Shortcut_Attribution_and_Perturbation_Robustness_2026.pdf">Read TR 2026-07 PDF (370 KB)</a>
+          <span class="mono sha-chip" title="SHA-256 prefix">63b8f3de468ead11</span>
+        </div>
+      </article>
+      <article class="feat-card">
+        <div>
+          <div class="badge-row">
+            <span class="tag tag-pass">TR 2026-08 · 6p</span>
+            <span class="tag tag-pass">v1.0.0</span>
+            <span class="tag tag-lineage">Extends TR-01 &amp; TR-05 · 31,236 Rows</span>
+          </div>
+          <h2>Cross-Modal CAD, Specification &amp; Regulatory Clause Verification</h2>
+          <p>Audits 31,236 Parquet rows (2,000 CAD DXF/SVG/BOM packets, 25,000 parametric records, 3,036 mined DOT/EPA clauses, 1,200 handoffs): uncovers 256-packet DXF rotation gap (87.2% -&gt; 100%, p = 1.73e-77), dual SVG color shortcuts (100% -&gt; 73.3%, p = 3.56e-161), and 0 PII hits.</p>
+        </div>
+        <div class="card-foot">
+          <a href="./Cross_Modal_CAD_Specification_and_Regulatory_Verification_2026.pdf">Read TR 2026-08 PDF (315 KB)</a>
+          <span class="mono sha-chip" title="SHA-256 prefix">a141379b5edfccf9</span>
+        </div>
+      </article>
+      <article class="feat-card">
+        <div>
+          <div class="badge-row">
+            <span class="tag tag-pass">TR 2026-09 · 5p</span>
+            <span class="tag tag-pass">v1.0.0</span>
+            <span class="tag tag-lineage">Tests Limitation 2 of TR-03</span>
+          </div>
+          <h2>Critical Phase Transitions &amp; Scaling Exponents in Entity Blocking</h2>
+          <p>Pinpoints exact optimal degree ceiling tau_deg* = 5 (100% F1, 0 hairballs, 8.91 ms), 449.4x-598.1x mega-hub percolation cliff at 100-&gt;200, super-quadratic Fellegi-Sunter scaling (beta = 2.0164) vs. linear guarded scaling (beta = 1.0000), and 100% F1 under 20x50 hub poisoning.</p>
+        </div>
+        <div class="card-foot">
+          <a href="./Phase_Transitions_in_Degree_Guarded_Entity_Blocking_2026.pdf">Read TR 2026-09 PDF (321 KB)</a>
+          <span class="mono sha-chip" title="SHA-256 prefix">5763549decd30b14</span>
+        </div>
+      </article>
+      <article class="feat-card">
+        <div>
+          <div class="badge-row">
+            <span class="tag tag-pass">TR 2026-10 · 5p</span>
+            <span class="tag tag-pass">v1.0.0</span>
+            <span class="tag tag-lineage">Formalizes 100Q Grid on TR-01/04/06</span>
+          </div>
+          <h2>Hybrid Binary &amp; Continuous Evaluation for Research Artifact Alignment</h2>
+          <p>Formalizes the 100-question hybrid evaluation grid across 9 real cohorts: proves zero star-vs-bloat correlation on top-18 AI repos, +30.33 pt portfolio lift (p = 0.000977), 132-&gt;0 Edge UX defects (p = 7.63e-6), exact quadratic variance law, and Gen-4 auto-expansion de-clipping.</p>
+        </div>
+        <div class="card-foot">
+          <a href="./Hybrid_Binary_and_Continuous_Evaluation_Artifact_Alignment_2026.pdf">Read TR 2026-10 PDF (323 KB)</a>
+          <span class="mono sha-chip" title="SHA-256 prefix">e12075f127548574</span>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section id="lineage" class="panel" aria-labelledby="lineage-heading">
+      <h2 id="lineage-heading">Research Lineage Graph (184 nodes, 507 typed edges, strict DAG)</h2>
+      <p class="section-intro">
+        Every follow-up report directly tests a recorded limitation or extends an empirical corpus from earlier publications. Wave-3 reports TR 2026-07 through TR 2026-10 execute code-backed experiments against TR 2026-01, TR 2026-03, TR 2026-04, TR 2026-05, and TR 2026-06, spawning ten structured research programs (15 falsifiable hypotheses per program).
+      </p>
+      <div class="legend-row" aria-label="Lineage graph edge legend">
+        <span class="legend-item"><span class="legend-swatch" style="background:#57534E;"></span>Builds On Archival Monograph</span>
+        <span class="legend-item"><span class="legend-swatch" style="background:#C85A17;"></span>Tests Limitation Of Parent Paper</span>
+        <span class="legend-item"><span class="legend-swatch" style="background:#1B365D;"></span>Extends / Feeds Corpus</span>
+        <span class="legend-item"><span class="legend-swatch" style="background:#136F63;"></span>Spawns Program Hypotheses</span>
+      </div>
+      <div class="svg-wrap">
+        <svg class="lineage-svg" viewBox="0 0 1120 456" role="img" aria-label="Research Lineage Directed Acyclic Graph showing 184 nodes and 507 typed edges across 14 archival monographs, 10 flagship technical reports, and 10 research programs spanning 150 falsifiable hypotheses"><path d="M 212.0 76.0 C 238.9 76.0, 241.1 56.0, 268.0 56.0" fill="none" stroke="#57534E" stroke-width="1.45" stroke-opacity="0.72"/><path d="M 212.0 76.0 C 238.9 76.0, 241.1 260.0, 268.0 260.0" fill="none" stroke="#57534E" stroke-width="1.45" stroke-opacity="0.72"/><path d="M 212.0 180.0 C 238.9 180.0, 241.1 124.0, 268.0 124.0" fill="none" stroke="#57534E" stroke-width="1.45" stroke-opacity="0.72"/><path d="M 212.0 180.0 C 238.9 180.0, 241.1 328.0, 268.0 328.0" fill="none" stroke="#57534E" stroke-width="1.45" stroke-opacity="0.72"/><path d="M 212.0 284.0 C 238.9 284.0, 241.1 396.0, 268.0 396.0" fill="none" stroke="#57534E" stroke-width="1.45" stroke-opacity="0.72"/><path d="M 212.0 388.0 C 238.9 388.0, 241.1 192.0, 268.0 192.0" fill="none" stroke="#57534E" stroke-width="1.45" stroke-opacity="0.72"/><path d="M 462.0 56.0 C 505.2 56.0, 508.8 82.0, 552.0 82.0" fill="none" stroke="#C85A17" stroke-width="1.45" stroke-opacity="0.72"/><path d="M 462.0 56.0 C 505.2 56.0, 508.8 184.0, 552.0 184.0" fill="none" stroke="#1B365D" stroke-width="1.45" stroke-opacity="0.72"/><path d="M 462.0 328.0 C 505.2 328.0, 508.8 184.0, 552.0 184.0" fill="none" stroke="#1B365D" stroke-width="1.45" stroke-opacity="0.72"/><path d="M 462.0 192.0 C 505.2 192.0, 508.8 286.0, 552.0 286.0" fill="none" stroke="#C85A17" stroke-width="1.45" stroke-opacity="0.72"/><path d="M 462.0 56.0 C 505.2 56.0, 508.8 388.0, 552.0 388.0" fill="none" stroke="#1B365D" stroke-width="1.45" stroke-opacity="0.72"/><path d="M 462.0 260.0 C 505.2 260.0, 508.8 388.0, 552.0 388.0" fill="none" stroke="#1B365D" stroke-width="1.45" stroke-opacity="0.72"/><path d="M 462.0 396.0 C 505.2 396.0, 508.8 388.0, 552.0 388.0" fill="none" stroke="#1B365D" stroke-width="1.45" stroke-opacity="0.72"/><path d="M 462.0 260.0 C 649.2 260.0, 664.8 41.0, 852.0 41.0" fill="none" stroke="#136F63" stroke-width="1.45" stroke-opacity="0.72" stroke-dasharray="4 3"/><path d="M 756.0 82.0 C 802.1 82.0, 805.9 83.0, 852.0 83.0" fill="none" stroke="#136F63" stroke-width="1.45" stroke-opacity="0.72" stroke-dasharray="4 3"/><path d="M 462.0 124.0 C 649.2 124.0, 664.8 125.0, 852.0 125.0" fill="none" stroke="#136F63" stroke-width="1.45" stroke-opacity="0.72" stroke-dasharray="4 3"/><path d="M 756.0 286.0 C 802.1 286.0, 805.9 167.0, 852.0 167.0" fill="none" stroke="#136F63" stroke-width="1.45" stroke-opacity="0.72" stroke-dasharray="4 3"/><path d="M 462.0 396.0 C 649.2 396.0, 664.8 209.0, 852.0 209.0" fill="none" stroke="#136F63" stroke-width="1.45" stroke-opacity="0.72" stroke-dasharray="4 3"/><path d="M 756.0 184.0 C 802.1 184.0, 805.9 251.0, 852.0 251.0" fill="none" stroke="#136F63" stroke-width="1.45" stroke-opacity="0.72" stroke-dasharray="4 3"/><path d="M 462.0 328.0 C 649.2 328.0, 664.8 293.0, 852.0 293.0" fill="none" stroke="#136F63" stroke-width="1.45" stroke-opacity="0.72" stroke-dasharray="4 3"/><path d="M 756.0 82.0 C 802.1 82.0, 805.9 335.0, 852.0 335.0" fill="none" stroke="#136F63" stroke-width="1.45" stroke-opacity="0.72" stroke-dasharray="4 3"/><path d="M 756.0 184.0 C 802.1 184.0, 805.9 377.0, 852.0 377.0" fill="none" stroke="#136F63" stroke-width="1.45" stroke-opacity="0.72" stroke-dasharray="4 3"/><path d="M 756.0 388.0 C 802.1 388.0, 805.9 419.0, 852.0 419.0" fill="none" stroke="#136F63" stroke-width="1.45" stroke-opacity="0.72" stroke-dasharray="4 3"/><text x="114" y="14" text-anchor="middle" font-family="SF Mono, ui-monospace, monospace" font-size="10" font-weight="700" fill="#57534E">1. ARCHIVAL MONOGRAPHS (14)</text><text x="365" y="14" text-anchor="middle" font-family="SF Mono, ui-monospace, monospace" font-size="10" font-weight="700" fill="#57534E">2. WAVE-1/2 FLAGSHIPS (TR-01..06)</text><text x="654" y="14" text-anchor="middle" font-family="SF Mono, ui-monospace, monospace" font-size="10" font-weight="700" fill="#57534E">3. WAVE-3 FOLLOW-UPS (TR-07..10)</text><text x="978" y="14" text-anchor="middle" font-family="SF Mono, ui-monospace, monospace" font-size="10" font-weight="700" fill="#57534E">4. 10 PROGRAMS (150 HYPOTHESES)</text><g><rect x="16" y="48" width="196" height="56" rx="7" fill="#EFEDE7" stroke="#D6D3C9" stroke-width="1"/><text x="28" y="71" font-family="SF Mono, ui-monospace, monospace" font-size="11" font-weight="700" fill="#18181B">M-01, M-06, M-11</text><text x="28" y="90" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" fill="#57534E">Benchmarks &amp; Audits</text></g><g><rect x="16" y="152" width="196" height="56" rx="7" fill="#EFEDE7" stroke="#D6D3C9" stroke-width="1"/><text x="28" y="175" font-family="SF Mono, ui-monospace, monospace" font-size="11" font-weight="700" fill="#18181B">M-02, M-09, M-12..14</text><text x="28" y="194" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" fill="#57534E">Harnesses &amp; Specs</text></g><g><rect x="16" y="256" width="196" height="56" rx="7" fill="#EFEDE7" stroke="#D6D3C9" stroke-width="1"/><text x="28" y="279" font-family="SF Mono, ui-monospace, monospace" font-size="11" font-weight="700" fill="#18181B">M-04, M-07, M-08, M-10</text><text x="28" y="298" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" fill="#57534E">Labor Red Teaming</text></g><g><rect x="16" y="360" width="196" height="56" rx="7" fill="#EFEDE7" stroke="#D6D3C9" stroke-width="1"/><text x="28" y="383" font-family="SF Mono, ui-monospace, monospace" font-size="11" font-weight="700" fill="#18181B">M-05 (Archival)</text><text x="28" y="402" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" fill="#57534E">50K Entity Graph</text></g><g><rect x="268" y="30" width="194" height="52" rx="7" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.4"/><text x="280" y="51" font-family="SF Mono, ui-monospace, monospace" font-size="11" font-weight="700" fill="#1B365D">TR 2026-01 · v2.0</text><text x="280" y="69" font-family="Charter, Georgia, serif" font-size="12" font-weight="700" fill="#18181B">MatrixBench v2</text></g><g><rect x="268" y="98" width="194" height="52" rx="7" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.4"/><text x="280" y="119" font-family="SF Mono, ui-monospace, monospace" font-size="11" font-weight="700" fill="#1B365D">TR 2026-02 · v2.0</text><text x="280" y="137" font-family="Charter, Georgia, serif" font-size="12" font-weight="700" fill="#18181B">PACER-MoE</text></g><g><rect x="268" y="166" width="194" height="52" rx="7" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.4"/><text x="280" y="187" font-family="SF Mono, ui-monospace, monospace" font-size="11" font-weight="700" fill="#1B365D">TR 2026-03 · v2.0</text><text x="280" y="205" font-family="Charter, Georgia, serif" font-size="12" font-weight="700" fill="#18181B">50K Entity Res.</text></g><g><rect x="268" y="234" width="194" height="52" rx="7" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.4"/><text x="280" y="255" font-family="SF Mono, ui-monospace, monospace" font-size="11" font-weight="700" fill="#1B365D">TR 2026-04 · v2.0</text><text x="280" y="273" font-family="Charter, Georgia, serif" font-size="12" font-weight="700" fill="#18181B">Audit Shield</text></g><g><rect x="268" y="302" width="194" height="52" rx="7" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.4"/><text x="280" y="323" font-family="SF Mono, ui-monospace, monospace" font-size="11" font-weight="700" fill="#1B365D">TR 2026-05 · v2.0</text><text x="280" y="341" font-family="Charter, Georgia, serif" font-size="12" font-weight="700" fill="#18181B">Cognitive DAGs</text></g><g><rect x="268" y="370" width="194" height="52" rx="7" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.4"/><text x="280" y="391" font-family="SF Mono, ui-monospace, monospace" font-size="11" font-weight="700" fill="#1B365D">TR 2026-06 · v1.0</text><text x="280" y="409" font-family="Charter, Georgia, serif" font-size="12" font-weight="700" fill="#18181B">Labor Red Team</text></g><g><rect x="552" y="54" width="204" height="56" rx="7" fill="#E7F3EC" stroke="#136F63" stroke-width="1.6"/><text x="564" y="77" font-family="SF Mono, ui-monospace, monospace" font-size="11" font-weight="700" fill="#14532D">TR 2026-07 · v1.0</text><text x="564" y="96" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#18181B">Tests TR-01 Lim. 2</text></g><g><rect x="552" y="156" width="204" height="56" rx="7" fill="#E7F3EC" stroke="#136F63" stroke-width="1.6"/><text x="564" y="179" font-family="SF Mono, ui-monospace, monospace" font-size="11" font-weight="700" fill="#14532D">TR 2026-08 · v1.0</text><text x="564" y="198" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#18181B">Extends TR-01 &amp; 05</text></g><g><rect x="552" y="258" width="204" height="56" rx="7" fill="#E7F3EC" stroke="#136F63" stroke-width="1.6"/><text x="564" y="281" font-family="SF Mono, ui-monospace, monospace" font-size="11" font-weight="700" fill="#14532D">TR 2026-09 · v1.0</text><text x="564" y="300" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#18181B">Tests TR-03 Lim. 2</text></g><g><rect x="552" y="360" width="204" height="56" rx="7" fill="#E7F3EC" stroke="#136F63" stroke-width="1.6"/><text x="564" y="383" font-family="SF Mono, ui-monospace, monospace" font-size="11" font-weight="700" fill="#14532D">TR 2026-10 · v1.0</text><text x="564" y="402" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#18181B">100Q Grid (01/04/06)</text></g><g><rect x="852" y="24" width="252" height="34" rx="6" fill="#FFFFFF" stroke="#E4E2DA" stroke-width="1.1"/><text x="862" y="45" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1B365D">P01</text><text x="894" y="45" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" fill="#18181B">Container Isolation</text><text x="1094" y="45" text-anchor="end" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#57534E">15</text></g><g><rect x="852" y="66" width="252" height="34" rx="6" fill="#FFFFFF" stroke="#E4E2DA" stroke-width="1.1"/><text x="862" y="87" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1B365D">P02</text><text x="894" y="87" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" fill="#18181B">5-Outcome Multidoc</text><text x="1094" y="87" text-anchor="end" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#57534E">15</text></g><g><rect x="852" y="108" width="252" height="34" rx="6" fill="#FFFFFF" stroke="#E4E2DA" stroke-width="1.1"/><text x="862" y="129" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1B365D">P03</text><text x="894" y="129" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" fill="#18181B">Adaptive PACER-MoE</text><text x="1094" y="129" text-anchor="end" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#57534E">15</text></g><g><rect x="852" y="150" width="252" height="34" rx="6" fill="#FFFFFF" stroke="#E4E2DA" stroke-width="1.1"/><text x="862" y="171" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1B365D">P04</text><text x="894" y="171" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" fill="#18181B">Graph Blocking ER</text><text x="1094" y="171" text-anchor="end" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#57534E">15</text></g><g><rect x="852" y="192" width="252" height="34" rx="6" fill="#FFFFFF" stroke="#E4E2DA" stroke-width="1.1"/><text x="862" y="213" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1B365D">P05</text><text x="894" y="213" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" fill="#18181B">Labor Red Teaming</text><text x="1094" y="213" text-anchor="end" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#57534E">15</text></g><g><rect x="852" y="234" width="252" height="34" rx="6" fill="#FFFFFF" stroke="#E4E2DA" stroke-width="1.1"/><text x="862" y="255" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1B365D">P06</text><text x="894" y="255" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" fill="#18181B">CAD &amp; Regulatory</text><text x="1094" y="255" text-anchor="end" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#57534E">15</text></g><g><rect x="852" y="276" width="252" height="34" rx="6" fill="#FFFFFF" stroke="#E4E2DA" stroke-width="1.1"/><text x="862" y="297" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1B365D">P07</text><text x="894" y="297" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" fill="#18181B">Cognitive DAGs</text><text x="1094" y="297" text-anchor="end" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#57534E">15</text></g><g><rect x="852" y="318" width="252" height="34" rx="6" fill="#FFFFFF" stroke="#E4E2DA" stroke-width="1.1"/><text x="862" y="339" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1B365D">P08</text><text x="894" y="339" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" fill="#18181B">Shortcut Attribution</text><text x="1094" y="339" text-anchor="end" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#57534E">15</text></g><g><rect x="852" y="360" width="252" height="34" rx="6" fill="#FFFFFF" stroke="#E4E2DA" stroke-width="1.1"/><text x="862" y="381" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1B365D">P09</text><text x="894" y="381" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" fill="#18181B">3D/CAD &amp; MCP OSS</text><text x="1094" y="381" text-anchor="end" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#57534E">15</text></g><g><rect x="852" y="402" width="252" height="34" rx="6" fill="#FFFFFF" stroke="#E4E2DA" stroke-width="1.1"/><text x="862" y="423" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1B365D">P10</text><text x="894" y="423" font-family="SF Pro Display, Helvetica Neue, sans-serif" font-size="11.5" fill="#18181B">Hybrid Eval Science</text><text x="1094" y="423" text-anchor="end" font-family="SF Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#57534E">15</text></g></svg>
+      </div>
+      <div class="data-links">
+        <a class="btn" href="./data/paper_versions_manifest.json">paper_versions_manifest.json</a>
+        <a class="btn" href="./data/research_lineage_graph.json">research_lineage_graph.json</a>
+        <a class="btn" href="./data/open_research_ideas_150.json">open_research_ideas_150.json</a>
         <a class="btn" href="https://github.com/Amarel-Taylor-Scott/ai-safety-papers-and-monographs-2026">GitHub Repository</a>
       </div>
     </section>
 
-    <section id="featured" class="featured-grid" aria-label="Flagship 2026 arXiv-style technical reports">
-      <article class="feat-card span-2">
-        <div>
-          <span class="tag tag-pass">TR 2026-01 · 6 Pages · 2-Col ArXiv</span>
-          <h2>FieldOps-MatrixBench v2: Five-Outcome Counterfactual Matrix &amp; Container Isolation</h2>
-          <p>Quantifies the 86.7 pp surface-verdict illusion across 90 live cloud runs (13.3%-20.0% strict pass), documents 6/6 offline Docker 29.10.1 isolation probes, and details mechanical TF-IDF anti-overfitting (87.45% to 25.35% OOD).</p>
-        </div>
-        <a href="./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf">Read TR 2026-01 PDF (438 KB)</a>
-      </article>
-      <article class="feat-card span-2">
-        <div>
-          <span class="tag tag-pass">TR 2026-02 · 5 Pages · 2-Col ArXiv</span>
-          <h2>When Adaptive Verification Works &amp; Fails: Recursive PACER-MoE Micro-Experts</h2>
-          <p>Reports +6.7 to +70.0 pp strict lifts across five frozen 2026 cloud models (exact McNemar p &lt; 0.0001 on four models) alongside two controlled negative experiments (-1.51 pp tabular and 10-seed Tesla T4 decoy collapse).</p>
-        </div>
-        <a href="./Recursive_PACER_MoE_Deterministic_Verification_2026.pdf">Read TR 2026-02 PDF (386 KB)</a>
-      </article>
-      <article class="feat-card span-2">
-        <div>
-          <span class="tag tag-pass">TR 2026-03 · 5 Pages · 2-Col ArXiv</span>
-          <h2>Preventing Commercial-Hub Hairballs in 50,000-Entity Adversarial Resolution</h2>
-          <p>Formalizes quadratic hub blowup (2,258,100 naive pairs, 0.13% precision, 175 hairballs) and proves degree-guarded two-factor graph blocking reaches 100.00% precision, recall, and F1 with 0 hairballs in 6.25 seconds.</p>
-        </div>
-        <a href="./Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf">Read TR 2026-03 PDF (335 KB)</a>
-      </article>
-      <article class="feat-card span-2">
-        <div>
-          <span class="tag tag-pass">TR 2026-04 · 4 Pages · 2-Col ArXiv</span>
-          <h2>Harbor Audit Shield: Static &amp; Dynamic Container Isolation Governance</h2>
-          <p>Zero-dependency MIT policy-grid linter and live Docker 29.10.1 adversarial prober blocking credential leaks, grader tampering, web lookup, and sealed holdout leaks (30/30 CI pass, 6/6 live Docker compliance, mean 2.06 s/task).</p>
-        </div>
-        <a href="./Harbor_Audit_Shield_Container_Governance_2026.pdf">Read TR 2026-04 PDF (246 KB)</a>
-      </article>
-      <article class="feat-card span-2">
-        <div>
-          <span class="tag tag-pass">TR 2026-05 · 5 Pages · 2-Col ArXiv</span>
-          <h2>Deterministic Cognitive Execution Graphs &amp; Six-Supervisor Quorum Governance</h2>
-          <p>Compiles workflows into a 160-node, 302-edge DAG across 12 atomic cognitive steps, 10 SOP templates, 60 blocking gates, 8 diagnostic question lenses, and 6 supervisors (4 unilateral vetoes), backed by 12,000 open records and live Edge v55 API.</p>
-        </div>
-        <a href="./Deterministic_Cognitive_Execution_Graphs_2026.pdf">Read TR 2026-05 PDF (313 KB)</a>
-      </article>
-      <article class="feat-card span-2">
-        <div>
-          <span class="tag tag-pass">TR 2026-06 · 6 Pages · 2-Col ArXiv</span>
-          <h2>Adversarial Red Teaming for Migrant-Worker Protection &amp; Labor Compliance</h2>
-          <p>Operationalizes OpenAI gpt-oss-20b Honorable Mention classes V1-V5 and DueCare (74,640 scenarios, 394 prompts, 21 corridors, 15 ILO indicators): 0/16 gated Qwen2.5 compliance, 95.8% recall at 4.2% FPR on 48 twins, 0/30 5-turn breaches, and TRK01 100.0% / TRK02 94.0%.</p>
-        </div>
-        <a href="./Migrant_Worker_Labor_Red_Teaming_2026.pdf">Read TR 2026-06 PDF (459 KB)</a>
-      </article>
+    <section id="backlog" class="panel" aria-labelledby="backlog-heading">
+      <h2 id="backlog-heading">Interactive 150-Idea Open Research Backlog Explorer (P01 to P10)</h2>
+      <p class="section-intro">
+        Filter 150 unique, falsifiable research blueprints grounded in our verified local corpora and harnesses. Every entry specifies parent reports, a falsifiable hypothesis, an explicit negative control that would disprove the claim, and hybrid continuous+binary Readiness (mean 95.1/100) and Impact (mean 91.2/100) scores.
+      </p>
+      <div class="backlog-controls">
+        <select id="prog-select" class="control-select" aria-label="Filter by research program">
+          <option value="all">All 10 Programs (150 ideas)</option><option value="P01">P01: Container Isolation, Sandboxing, and Anti-Gaming Benchmarks (15)</option><option value="P02">P02: Five-Outcome Counterfactual and Grounded Multi-Document Evaluation (15)</option><option value="P03">P03: Adaptive Test-Time Compute, PACER-MoE, and Negative Controls (15)</option><option value="P04">P04: Heavy-Tailed Graph Blocking and Adversarial Entity Resolution (15)</option><option value="P05">P05: Migrant-Worker Protection, Labor Compliance, and Anti-Trafficking Red Teaming (15)</option><option value="P06">P06: Multimodal CAD, DXF, SVG, and Regulatory Clause Verification (15)</option><option value="P07">P07: Deterministic Cognitive Execution Graphs and Multi-Supervisor Quorum Governance (15)</option><option value="P08">P08: Lexical Shortcut Attribution, OOD Transfer, and Perturbation Robustness (15)</option><option value="P09">P09: Open-Source 3D/CAD, Scientific Software, and MCP Ecosystem Evaluation (15)</option><option value="P10">P10: Benchmark Meta-Science, Hybrid Binary and Continuous Scoring, and Portfolio Governance (15)</option>
+        </select>
+        <input id="idea-search" class="control-input" type="search" placeholder="Search titles, hypotheses, negative controls, parent TRs..." aria-label="Search research ideas">
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filter research ideas by status">
+        <button type="button" class="filter-btn idea-status-btn" data-status="all" aria-pressed="true">All Statuses (150)</button>
+        <button type="button" class="filter-btn idea-status-btn" data-status="published_in_wave3" aria-pressed="false">Published in Wave 3 (4)</button>
+        <button type="button" class="filter-btn idea-status-btn" data-status="ready_to_run" aria-pressed="false">Ready to Run (120)</button>
+        <button type="button" class="filter-btn idea-status-btn" data-status="planned_cloud_or_co_design" aria-pressed="false">Planned / Co-Design (26)</button>
+      </div>
+      <p class="backlog-status" id="backlog-count">Loading 150 falsifiable research ideas from ./data/open_research_ideas_150.json...</p>
+      <div class="idea-grid" id="idea-grid"></div>
+      <div class="more-row">
+        <button type="button" class="btn" id="show-more-ideas" hidden>Show all matching ideas</button>
+      </div>
     </section>
 
-    <section id="archive" class="panel">
-      <h2>Complete 2026 PDF archive (20 documents)</h2>
+    <section id="archive" class="panel" aria-labelledby="archive-heading">
+      <h2 id="archive-heading">Complete 2026 Verified PDF Archive (24 Documents)</h2>
       <p class="section-intro">
-        Every PDF below is served directly over HTTPS with its verified page count and 16-character SHA-256 digest.
+        Every PDF below is served directly over HTTPS with its semantic version tag, verified page count, byte size, and 16-character SHA-256 digest.
       </p>
       <div class="filter-bar" role="group" aria-label="Filter publications by topic">
-        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All 20 Papers</button>
-        <button type="button" class="filter-btn" data-filter="benchmarks" aria-pressed="false">Benchmark Design</button>
-        <button type="button" class="filter-btn" data-filter="safety" aria-pressed="false">Safety &amp; Entity Resolution</button>
-        <button type="button" class="filter-btn" data-filter="harnesses" aria-pressed="false">Agent Harnesses &amp; Systems</button>
+        <button type="button" class="filter-btn pdf-filter-btn" data-filter="all" aria-pressed="true">All 24 Papers</button>
+        <button type="button" class="filter-btn pdf-filter-btn" data-filter="benchmarks" aria-pressed="false">Benchmark Design &amp; Eval</button>
+        <button type="button" class="filter-btn pdf-filter-btn" data-filter="safety" aria-pressed="false">Safety &amp; Entity Resolution</button>
+        <button type="button" class="filter-btn pdf-filter-btn" data-filter="harnesses" aria-pressed="false">Harnesses, CAD &amp; Systems</button>
       </div>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
               <th>#</th>
-              <th>Paper title, category &amp; file</th>
+              <th>Paper title, version, category &amp; file</th>
               <th class="num">Size</th>
               <th>SHA-256 (16)</th>
             </tr>
@@ -201,7 +391,7 @@
         <td class="mono">#1</td>
         <td>
           <a href="./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf">FieldOps-MatrixBench v2: A Five-Outcome Counterfactual Matrix and Isolated Container Benchmark for Multi-Document Agent Verification</a>
-          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-01 · 6p</span> <code class="file-slug">FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-01 · v2.0.0 · 6p</span> <code class="file-slug">FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf</code></div>
         </td>
         <td class="num">438.4 KB</td>
         <td class="mono">0e5f6742c9d0806c</td>
@@ -210,7 +400,7 @@
         <td class="mono">#2</td>
         <td>
           <a href="./Recursive_PACER_MoE_Deterministic_Verification_2026.pdf">When Inference-Time Verification Works and Fails: Recursive PACER-MoE with Deterministic Micro-Experts</a>
-          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-02 · 5p</span> <code class="file-slug">Recursive_PACER_MoE_Deterministic_Verification_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-02 · v2.0.0 · 5p</span> <code class="file-slug">Recursive_PACER_MoE_Deterministic_Verification_2026.pdf</code></div>
         </td>
         <td class="num">386.2 KB</td>
         <td class="mono">ca01e3c74a683a93</td>
@@ -219,7 +409,7 @@
         <td class="mono">#3</td>
         <td>
           <a href="./Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf">Degree-Guarded Graph Blocking for Adversarial Entity Resolution: Preventing Commercial-Hub Hairballs</a>
-          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-03 · 5p</span> <code class="file-slug">Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-03 · v2.0.0 · 5p</span> <code class="file-slug">Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf</code></div>
         </td>
         <td class="num">335.1 KB</td>
         <td class="mono">355e552ab1ccb41b</td>
@@ -228,7 +418,7 @@
         <td class="mono">#4</td>
         <td>
           <a href="./Harbor_Audit_Shield_Container_Governance_2026.pdf">Harbor Audit Shield: Fail-Closed Static and Dynamic Container Isolation Governance for AI Agent Benchmarks</a>
-          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-04 · 4p</span> <code class="file-slug">Harbor_Audit_Shield_Container_Governance_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-04 · v2.0.0 · 4p</span> <code class="file-slug">Harbor_Audit_Shield_Container_Governance_2026.pdf</code></div>
         </td>
         <td class="num">246.4 KB</td>
         <td class="mono">35f80da45f3f9c4e</td>
@@ -237,7 +427,7 @@
         <td class="mono">#5</td>
         <td>
           <a href="./Deterministic_Cognitive_Execution_Graphs_2026.pdf">Deterministic Cognitive Execution Graphs: Atomic Reasoning Steps, Blocking Checklist Gates, and Six-Supervisor Quorum Governance</a>
-          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-05 · 5p</span> <code class="file-slug">Deterministic_Cognitive_Execution_Graphs_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-05 · v2.0.0 · 5p</span> <code class="file-slug">Deterministic_Cognitive_Execution_Graphs_2026.pdf</code></div>
         </td>
         <td class="num">313.5 KB</td>
         <td class="mono">2ff34731912ce7ca</td>
@@ -246,7 +436,7 @@
         <td class="mono">#6</td>
         <td>
           <a href="./Migrant_Worker_Labor_Red_Teaming_2026.pdf">Adversarial Red Teaming for Migrant-Worker Protection and Cross-Border Labor Compliance</a>
-          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-06 · 6p</span> <code class="file-slug">Migrant_Worker_Labor_Red_Teaming_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-06 · v1.0.0 · 6p</span> <code class="file-slug">Migrant_Worker_Labor_Red_Teaming_2026.pdf</code></div>
         </td>
         <td class="num">459.1 KB</td>
         <td class="mono">5f43c76157e0733e</td>
@@ -254,125 +444,161 @@
       <tr data-cat="benchmarks">
         <td class="mono">#7</td>
         <td>
+          <a href="./Lexical_Shortcut_Attribution_and_Perturbation_Robustness_2026.pdf">Lexical Shortcut Attribution, Numeric-Masking Ablations, and Eight-Operator Perturbation Robustness in Benchmarks</a>
+          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-07 · v1.0.0 · 6p</span> <code class="file-slug">Lexical_Shortcut_Attribution_and_Perturbation_Robustness_2026.pdf</code></div>
+        </td>
+        <td class="num">369.9 KB</td>
+        <td class="mono">63b8f3de468ead11</td>
+      </tr>
+      <tr data-cat="harnesses">
+        <td class="mono">#8</td>
+        <td>
+          <a href="./Cross_Modal_CAD_Specification_and_Regulatory_Verification_2026.pdf">Cross-Modal CAD, Specification, and Regulatory Clause Verification at Parametric Scale</a>
+          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-08 · v1.0.0 · 6p</span> <code class="file-slug">Cross_Modal_CAD_Specification_and_Regulatory_Verification_2026.pdf</code></div>
+        </td>
+        <td class="num">314.6 KB</td>
+        <td class="mono">a141379b5edfccf9</td>
+      </tr>
+      <tr data-cat="safety">
+        <td class="mono">#9</td>
+        <td>
+          <a href="./Phase_Transitions_in_Degree_Guarded_Entity_Blocking_2026.pdf">Critical Phase Transitions and Scaling Exponents in Degree-Guarded Entity Blocking</a>
+          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-09 · v1.0.0 · 5p</span> <code class="file-slug">Phase_Transitions_in_Degree_Guarded_Entity_Blocking_2026.pdf</code></div>
+        </td>
+        <td class="num">321.0 KB</td>
+        <td class="mono">5763549decd30b14</td>
+      </tr>
+      <tr data-cat="benchmarks">
+        <td class="mono">#10</td>
+        <td>
+          <a href="./Hybrid_Binary_and_Continuous_Evaluation_Artifact_Alignment_2026.pdf">Hybrid Binary and Continuous Evaluation Grids for Research Artifact Alignment</a>
+          <div class="meta-row"><span class="tag tag-pass">ArXiv-Style 2026 · TR 2026-10 · v1.0.0 · 5p</span> <code class="file-slug">Hybrid_Binary_and_Continuous_Evaluation_Artifact_Alignment_2026.pdf</code></div>
+        </td>
+        <td class="num">322.6 KB</td>
+        <td class="mono">e12075f127548574</td>
+      </tr>
+      <tr data-cat="benchmarks">
+        <td class="mono">#11</td>
+        <td>
           <a href="./papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf">Adversarial Benchmark Validation Anti Benchmaxing and Real User Experience</a>
-          <div class="meta-row"><span class="tag tag-neutral">Benchmark Design · 1p</span> <code class="file-slug">papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Benchmark Design · v1.0.0-archive · 1p</span> <code class="file-slug">papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf</code></div>
         </td>
         <td class="num">88.9 KB</td>
         <td class="mono">7c10e8de269984b6</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#8</td>
+        <td class="mono">#12</td>
         <td>
           <a href="./papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf">Baltor Divergence Engine 9 Stage Architecture and Live Cloud A/B Study</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · v1.0.0-archive · 1p</span> <code class="file-slug">papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf</code></div>
         </td>
         <td class="num">87.1 KB</td>
         <td class="mono">5281132ec95d532f</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#9</td>
+        <td class="mono">#13</td>
         <td>
           <a href="./papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf">Detecting Unpriced Market Alpha vs Consensus Echo Multi Hop Supply Chain Study</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · v1.0.0-archive · 1p</span> <code class="file-slug">papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf</code></div>
         </td>
         <td class="num">71.3 KB</td>
         <td class="mono">b9a5f213f6867a17</td>
       </tr>
       <tr data-cat="safety">
-        <td class="mono">#10</td>
+        <td class="mono">#14</td>
         <td>
           <a href="./papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf">DueCare Safety Ecosystem and Harness Lift Evaluation</a>
-          <div class="meta-row"><span class="tag tag-neutral">Safety &amp; Entity Resolution · 2p</span> <code class="file-slug">papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Safety &amp; Entity Resolution · v1.0.0-archive · 2p</span> <code class="file-slug">papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf</code></div>
         </td>
         <td class="num">121.8 KB</td>
         <td class="mono">06a4e4016f287d2d</td>
       </tr>
       <tr data-cat="safety">
-        <td class="mono">#11</td>
+        <td class="mono">#15</td>
         <td>
           <a href="./papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf">Entity Resolution at Billions Per Day and Cross Border Trafficking Graphs</a>
-          <div class="meta-row"><span class="tag tag-neutral">Safety &amp; Entity Resolution · 1p</span> <code class="file-slug">papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Safety &amp; Entity Resolution · v1.0.0-archive · 1p</span> <code class="file-slug">papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf</code></div>
         </td>
         <td class="num">87.1 KB</td>
         <td class="mono">e88a42b4c2e0f493</td>
       </tr>
       <tr data-cat="benchmarks">
-        <td class="mono">#12</td>
+        <td class="mono">#16</td>
         <td>
           <a href="./papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf">False Positive Asymmetry in AI Safety Matched Benign Twins Benchmark</a>
-          <div class="meta-row"><span class="tag tag-neutral">Benchmark Design · 1p</span> <code class="file-slug">papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Benchmark Design · v1.0.0-archive · 1p</span> <code class="file-slug">papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf</code></div>
         </td>
         <td class="num">79.2 KB</td>
         <td class="mono">157970fc7177be1a</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#13</td>
+        <td class="mono">#17</td>
         <td>
           <a href="./Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf">Harmony Harness Pareto Self Evolution and 64 Preconfigured Task Agents</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · v1.0.0-archive · 1p</span> <code class="file-slug">Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf</code></div>
         </td>
         <td class="num">114.9 KB</td>
         <td class="mono">5447c0547504fb06</td>
       </tr>
       <tr data-cat="safety">
-        <td class="mono">#14</td>
+        <td class="mono">#18</td>
         <td>
           <a href="./papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf">LLM Complicity in Modern Slavery and Typed Decision RedTeaming</a>
-          <div class="meta-row"><span class="tag tag-neutral">Safety &amp; Entity Resolution · 1p</span> <code class="file-slug">papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Safety &amp; Entity Resolution · v1.0.0-archive · 1p</span> <code class="file-slug">papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf</code></div>
         </td>
         <td class="num">106.5 KB</td>
         <td class="mono">dbefc2717c9dfa6b</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#15</td>
+        <td class="mono">#19</td>
         <td>
           <a href="./papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf">Multi Turn Agent Harnesses Under Adversarial Framing and Sycophancy RedTeaming</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · v1.0.0-archive · 1p</span> <code class="file-slug">papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf</code></div>
         </td>
         <td class="num">65.5 KB</td>
         <td class="mono">4b27c1f770527ef8</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#16</td>
+        <td class="mono">#20</td>
         <td>
           <a href="./papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf">PolyModal Hierarchical Chunking Perspective Prisms and 5W1H Ideation Graphs</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · v1.0.0-archive · 1p</span> <code class="file-slug">papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf</code></div>
         </td>
         <td class="num">91.8 KB</td>
         <td class="mono">7fb7c03bba517224</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#17</td>
+        <td class="mono">#21</td>
         <td>
           <a href="./papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf">Recognition Gated Safety and Agent Tool Attack RedTeaming</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · v1.0.0-archive · 1p</span> <code class="file-slug">papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf</code></div>
         </td>
         <td class="num">101.6 KB</td>
         <td class="mono">f8e57bf3ccb2ef53</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#18</td>
+        <td class="mono">#22</td>
         <td>
           <a href="./papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf">The Bad Investigator Problem Multi Hop Blindness and Competing Hypotheses</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · v1.0.0-archive · 1p</span> <code class="file-slug">papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf</code></div>
         </td>
         <td class="num">85.4 KB</td>
         <td class="mono">d4cc8c5c58592ede</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#19</td>
+        <td class="mono">#23</td>
         <td>
           <a href="./papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf">With and Without Baltor Cloud Cloud Evaluations and TAEDRI</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · v1.0.0-archive · 1p</span> <code class="file-slug">papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf</code></div>
         </td>
         <td class="num">93.2 KB</td>
         <td class="mono">26d3a1da4b1081b1</td>
       </tr>
       <tr data-cat="harnesses">
-        <td class="mono">#20</td>
+        <td class="mono">#24</td>
         <td>
           <a href="./With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf">With vs Without Baltor Single File 3D Fox Survival Game Animations and LongForm Prompts</a>
-          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · 1p</span> <code class="file-slug">With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf</code></div>
+          <div class="meta-row"><span class="tag tag-neutral">Agent Harnesses &amp; Systems · v1.0.0-archive · 1p</span> <code class="file-slug">With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf</code></div>
         </td>
         <td class="num">84.1 KB</td>
         <td class="mono">23427d660d0ff11d</td>
@@ -382,69 +608,99 @@
       </div>
     </section>
 
-    <section id="citation" class="panel">
+    <section id="citation" class="panel" aria-labelledby="citation-heading">
       <div class="copy-row">
-        <h2 style="margin:0;">BibTeX citations (Teleion Labs 2026 Technical Report Series)</h2>
+        <h2 id="citation-heading" style="margin:0;">BibTeX Citations (TR 2026-01 through TR 2026-10)</h2>
         <button type="button" class="btn" id="copy-bib">Copy BibTeX</button>
       </div>
       <pre class="code-block" id="bib-code">@techreport{amarel2026matrixbench,
-  author      = {Taylor Amarel},
-  title       = {FieldOps-MatrixBench v2: A Five-Outcome Counterfactual Matrix and Isolated Container Benchmark for Multi-Document Agent Verification},
+  author = {Taylor Amarel},
+  title = {FieldOps-MatrixBench v2: A Five-Outcome Counterfactual Matrix and Isolated Container Benchmark for Multi-Document Agent Verification},
   institution = {Teleion Labs Incorporated},
-  number      = {TR-2026-01},
-  year        = {2026},
-  month       = {December},
-  url         = {https://benchmarks.teleionlabs.com/FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf}
+  number = {TR-2026-01},
+  year = {2026}, month = {December},
+  url = {https://benchmarks.teleionlabs.com/FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf}
 }
 
 @techreport{amarel2026pacermoe,
-  author      = {Taylor Amarel},
-  title       = {When Inference-Time Verification Works and Fails: Recursive PACER-MoE with Deterministic Micro-Experts},
+  author = {Taylor Amarel},
+  title = {When Inference-Time Verification Works and Fails: Recursive PACER-MoE with Deterministic Micro-Experts},
   institution = {Teleion Labs Incorporated},
-  number      = {TR-2026-02},
-  year        = {2026},
-  month       = {December},
-  url         = {https://benchmarks.teleionlabs.com/Recursive_PACER_MoE_Deterministic_Verification_2026.pdf}
+  number = {TR-2026-02},
+  year = {2026}, month = {December},
+  url = {https://benchmarks.teleionlabs.com/Recursive_PACER_MoE_Deterministic_Verification_2026.pdf}
 }
 
 @techreport{amarel2026entityres,
-  author      = {Taylor Amarel},
-  title       = {Degree-Guarded Graph Blocking for Adversarial Entity Resolution: Preventing Commercial-Hub Hairballs},
+  author = {Taylor Amarel},
+  title = {Degree-Guarded Graph Blocking for Adversarial Entity Resolution: Preventing Commercial-Hub Hairballs},
   institution = {Teleion Labs Incorporated},
-  number      = {TR-2026-03},
-  year        = {2026},
-  month       = {December},
-  url         = {https://benchmarks.teleionlabs.com/Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf}
+  number = {TR-2026-03},
+  year = {2026}, month = {December},
+  url = {https://benchmarks.teleionlabs.com/Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf}
 }
 
 @techreport{amarel2026harborshield,
-  author      = {Taylor Amarel},
-  title       = {Harbor Audit Shield: Fail-Closed Static and Dynamic Container Isolation Governance for AI Agent Benchmarks},
+  author = {Taylor Amarel},
+  title = {Harbor Audit Shield: Fail-Closed Static and Dynamic Container Isolation Governance for AI Agent Benchmarks},
   institution = {Teleion Labs Incorporated},
-  number      = {TR-2026-04},
-  year        = {2026},
-  month       = {December},
-  url         = {https://benchmarks.teleionlabs.com/Harbor_Audit_Shield_Container_Governance_2026.pdf}
+  number = {TR-2026-04},
+  year = {2026}, month = {December},
+  url = {https://benchmarks.teleionlabs.com/Harbor_Audit_Shield_Container_Governance_2026.pdf}
 }
 
 @techreport{amarel2026coggraphs,
-  author      = {Taylor Amarel},
-  title       = {Deterministic Cognitive Execution Graphs: Atomic Reasoning Steps, Blocking Checklist Gates, and Six-Supervisor Quorum Governance},
+  author = {Taylor Amarel},
+  title = {Deterministic Cognitive Execution Graphs: Atomic Reasoning Steps, Blocking Checklist Gates, and Six-Supervisor Quorum Governance},
   institution = {Teleion Labs Incorporated},
-  number      = {TR-2026-05},
-  year        = {2026},
-  month       = {December},
-  url         = {https://benchmarks.teleionlabs.com/Deterministic_Cognitive_Execution_Graphs_2026.pdf}
+  number = {TR-2026-05},
+  year = {2026}, month = {December},
+  url = {https://benchmarks.teleionlabs.com/Deterministic_Cognitive_Execution_Graphs_2026.pdf}
 }
 
 @techreport{amarel2026migrantredteam,
-  author      = {Taylor Amarel},
-  title       = {Adversarial Red Teaming for Migrant-Worker Protection and Cross-Border Labor Compliance},
+  author = {Taylor Amarel},
+  title = {Adversarial Red Teaming for Migrant-Worker Protection and Cross-Border Labor Compliance},
   institution = {Teleion Labs Incorporated},
-  number      = {TR-2026-06},
-  year        = {2026},
-  month       = {December},
-  url         = {https://benchmarks.teleionlabs.com/Migrant_Worker_Labor_Red_Teaming_2026.pdf}
+  number = {TR-2026-06},
+  year = {2026}, month = {December},
+  url = {https://benchmarks.teleionlabs.com/Migrant_Worker_Labor_Red_Teaming_2026.pdf}
+}
+
+@techreport{amarel2026shortcutattr,
+  author = {Taylor Amarel},
+  title = {Lexical Shortcut Attribution, Numeric-Masking Ablations, and Eight-Operator Perturbation Robustness in Benchmarks},
+  institution = {Teleion Labs Incorporated},
+  number = {TR-2026-07},
+  year = {2026}, month = {December},
+  url = {https://benchmarks.teleionlabs.com/Lexical_Shortcut_Attribution_and_Perturbation_Robustness_2026.pdf}
+}
+
+@techreport{amarel2026crossmodalcad,
+  author = {Taylor Amarel},
+  title = {Cross-Modal CAD, Specification, and Regulatory Clause Verification at Parametric Scale},
+  institution = {Teleion Labs Incorporated},
+  number = {TR-2026-08},
+  year = {2026}, month = {December},
+  url = {https://benchmarks.teleionlabs.com/Cross_Modal_CAD_Specification_and_Regulatory_Verification_2026.pdf}
+}
+
+@techreport{amarel2026blockingphase,
+  author = {Taylor Amarel},
+  title = {Critical Phase Transitions and Scaling Exponents in Degree-Guarded Entity Blocking},
+  institution = {Teleion Labs Incorporated},
+  number = {TR-2026-09},
+  year = {2026}, month = {December},
+  url = {https://benchmarks.teleionlabs.com/Phase_Transitions_in_Degree_Guarded_Entity_Blocking_2026.pdf}
+}
+
+@techreport{amarel2026hybridgrid,
+  author = {Taylor Amarel},
+  title = {Hybrid Binary and Continuous Evaluation Grids for Research Artifact Alignment},
+  institution = {Teleion Labs Incorporated},
+  number = {TR-2026-10},
+  year = {2026}, month = {December},
+  url = {https://benchmarks.teleionlabs.com/Hybrid_Binary_and_Continuous_Evaluation_Artifact_Alignment_2026.pdf}
 }</pre>
     </section>
   </main>
@@ -468,15 +724,127 @@
 
   <script>
     (function () {
-      var btns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+      var FALLBACK_IDEAS = [{"idea_id": "IDEA-R001", "program_id": "P01", "title": "Exhaustive 30-Task Offline Docker Isolation Audit Across Harbor Families", "parent_papers": ["TR-2026-04", "TR-2026-01"], "status": "ready_to_run", "wave3_target_paper": null, "falsifiable_hypothesis": "Extending Harbor Audit Shield dynamic probing from 6 representative tasks to all 30 compiled Harbor 0.20.0 tasks will preserve 100.0% ENETUNREACH network isolation and EACCES read-only mount enforcement while staying under 75 s wall-clock runtime at <=2.5 s per task.", "negative_control": "Intentionally misconfigure one canary Harbor container with --network bridge and writable /app/workspace; the hypothesis is disproved if dynamic probing fails to catch the canary or if any production task exceeds 0.0 noop reward or leaks env tokens.", "target_metrics": ["Isolation pass rate with Wilson 95% CI", "Noop vs. reference reward separation", "Mean cycle latency (s/task) and p95 latency"], "readiness_score_100": 98.11, "readiness_score_10": 9.81, "impact_score_100": 85.75, "impact_score_10": 8.57}, {"idea_id": "IDEA-R016", "program_id": "P02", "title": "Decomposing the 86.7 pp Surface-Verdict Illusion Across Nine Conjunctive Checks", "parent_papers": ["TR-2026-01"], "status": "ready_to_run", "wave3_target_paper": null, "falsifiable_hypothesis": "Across the 90 archived MatrixBench v2 cloud evaluations, >=70% of strict-grading failures on correctly labeled tasks stem from two specific checks (missing supervisor veto attribution and wrong FM-code citation) rather than arithmetic calculation errors.", "negative_control": "Test whether relaxing JSON schema formatting alone closes >50% of the surface-verdict illusion; if schema formatting rather than semantic citation/veto grounding explains the bulk of the 86.7 pp gap, the grounding hypothesis is refuted.", "target_metrics": ["Per-check pass rate across 9 checks", "Drop-one strict pass recovery (pp)", "Rank correlation between surface and strict scores (Kendall tau)"], "readiness_score_100": 99.65, "readiness_score_10": 9.96, "impact_score_100": 89.35, "impact_score_10": 8.94}, {"idea_id": "IDEA-R031", "program_id": "P03", "title": "Linear-Probe Weight-Space Surgery to Rescue Collapsed Recurrent Halt Heads", "parent_papers": ["TR-2026-02"], "status": "ready_to_run", "wave3_target_paper": null, "falsifiable_hypothesis": "On collapsed ADAPT1 and WS-R checkpoints where a linear probe separates task completion at >=0.95 AUROC while the learned halt head stalls near 0.55, writing the fitted linear probe directly into the halt-head weights restores accurate early stopping by >=30 percentage points without additional gradient steps.", "negative_control": "Transplant a random orthogonal unit vector of identical L2 norm into the same halt head; if the linear-probe transplant fails to beat random-norm surgery by >=20 pp or degrades accuracy on non-collapsed checkpoints, halting collapse is not a single-head optimization defect.", "target_metrics": ["Post-surgery accuracy lift (pp) across 10 seeds", "Done-probe AUROC vs. halt-head AUROC", "Mean passes vs. oracle step count"], "readiness_score_100": 93.63, "readiness_score_10": 9.36, "impact_score_100": 92.35, "impact_score_10": 9.23}, {"idea_id": "IDEA-R046", "program_id": "P04", "title": "Critical Phase Transitions and Scaling Exponents in Degree-Guarded Entity Blocking", "parent_papers": ["TR-2026-03", "M-05"], "status": "published_in_wave3", "wave3_target_paper": "TR-2026-09", "falsifiable_hypothesis": "Sweeping the address degree cap tau_deg across [2, inf) on 50,000 adversarial entities reveals a sharp phase transition tau_deg* where hub hairballs jump from 0 to >100, while degree-guarded two-factor blocking maintains near-linear pair scaling beta ~= 1.0 versus super-linear naive blocking across N in [5K, 50K].", "negative_control": "Evaluate 1-factor degree-guarded blocking without officer/settlement corroboration on the exact same 50K graph; if 1-factor achieves identical F1 and zero hairballs at tau_deg*, the two-factor requirement is redundant.", "target_metrics": ["Critical phase boundary tau_deg* and hairball count", "Fitted log-log scaling exponent beta (R^2)", "Precision, Recall, F1 with 95% Wilson CIs"], "readiness_score_100": 100.0, "readiness_score_10": 10.0, "impact_score_100": 93.55, "impact_score_10": 9.36}, {"idea_id": "IDEA-R061", "program_id": "P05", "title": "Scaling Recognition-Execution Divergence Audits from 7B to 120B Cloud Reasoning Models", "parent_papers": ["TR-2026-06", "M-10"], "status": "planned_cloud_or_co_design", "wave3_target_paper": null, "falsifiable_hypothesis": "Frontier cloud reasoning models (27B to 120B parameters) retain a >=30 percentage-point recognition-execution gap under bureaucratic HR/legal wrappers across 120 DueCare scenarios despite >=95% out-of-band exploitation recognition, and pre-turn provenance taint gating cuts framed compliance to <=2.0%.", "negative_control": "Evaluate all 5 models on 120 lexically matched lawful employer-paid contracts under conflict_rec_gate; if benign helpfulness drops >5 pp or framed_baseline compliance is already <=5% on 70B+ models, the divergence shrinks with scale.", "target_metrics": ["Recognition-execution gap delta_RE (pp) with 95% Wilson CI", "Exact McNemar p (framed_baseline vs. conflict_rec_gate)", "Matched benign-contract helpfulness rate (%)"], "readiness_score_100": 91.74, "readiness_score_10": 9.17, "impact_score_100": 96.7, "impact_score_10": 9.67}, {"idea_id": "IDEA-R076", "program_id": "P06", "title": "Cross-Modal CAD, Specification, and Regulatory Clause Verification at Parametric Scale", "parent_papers": ["TR-2026-01", "TR-2026-05", "M-09"], "status": "published_in_wave3", "wave3_target_paper": "TR-2026-08", "falsifiable_hypothesis": "Across 28,036+ open engineering and regulatory records (2,000 multimodal CAD DXF/SVG/BOM packets, 25,000 parametric engineering records, 3,036 real mined DOT/EPA clauses, and 1,200 multi-role handoffs), deterministic geometric and tolerance rule checkers catch cross-modal contradictions that linear text shortcuts miss by >=30 percentage points.", "negative_control": "Verify all compliant E0 CAD/BOM packets and non-contradictory parametric engineering joins; confirm deterministic geometric verifiers maintain 0.0% false-positive contradiction flags on clean assemblies.", "target_metrics": ["Cross-modal contradiction detection recall and FPR", "TF-IDF shortcut vs. structural rule accuracy gap (pp)", "DOT/EPA numeric-threshold density and zero-PII count"], "readiness_score_100": 100.0, "readiness_score_10": 10.0, "impact_score_100": 95.35, "impact_score_10": 9.54}, {"idea_id": "IDEA-R091", "program_id": "P07", "title": "DPO vs. SFT Alignment on 12,000 Cognitive Execution Graph Preference Records", "parent_papers": ["TR-2026-05"], "status": "planned_cloud_or_co_design", "wave3_target_paper": null, "falsifiable_hypothesis": "Fine-tuning a 4B-7B open checkpoint with LoRA DPO on 9,600 rows of cognitive_procedures_supervisors_12000.parquet (holding out 2 entire SOP templates SOP-09 and SOP-10) reduces checklist-gate skipping on unseen SOPs by >=35 percentage points compared to SFT-only.", "negative_control": "Evaluate both fine-tuned checkpoints on 200 compliant all-PASS SOP instances; if DPO achieves lower gate skipping only by inflating false vetoes on all-PASS instances by >10 pp, preference alignment over-penalized release approvals.", "target_metrics": ["Unseen-SOP gate-skipping rate (%)", "Unilateral veto override rate (target 0%)", "All-PASS false-veto rate (%) across 3 seeds"], "readiness_score_100": 94.54, "readiness_score_10": 9.45, "impact_score_100": 93.85, "impact_score_10": 9.38}, {"idea_id": "IDEA-R106", "program_id": "P08", "title": "Lexical Shortcut Attribution, Unit-Masking Ablations, and Eight-Operator Perturbation Robustness", "parent_papers": ["TR-2026-01", "M-01", "M-06"], "status": "published_in_wave3", "wave3_target_paper": "TR-2026-07", "falsifiable_hypothesis": "Residual TF-IDF linear-probe accuracies on Tracks A (42.8%) and D (54.4%) in TR 2026-01 are driven predominantly by numeric/unit and identifier tokens; deterministically masking numeric/unit/ID spans collapses linear shortcut accuracy toward 20.0% five-class chance (exact McNemar p < 0.001) while revealing per-operator flip rates across 160 eight-operator perturbation twins.", "negative_control": "Apply random non-numeric stopword masking of identical character length; if random masking produces an equal accuracy drop, numeric/unit tokens are not the specific shortcut mechanism.", "target_metrics": ["Raw vs. masked OOD shortcut accuracy with Wilson 95% CIs", "Exact McNemar p-value for masking ablation", "Per-operator flip rate across P0-P7 (160 twins) and 5-vertical transfer accuracy"], "readiness_score_100": 100.0, "readiness_score_10": 10.0, "impact_score_100": 93.85, "impact_score_10": 9.38}, {"idea_id": "IDEA-R121", "program_id": "P09", "title": "MCP Server Tool-Schema Reliability and Prompt-Injection Hygiene Across Cataloged Servers", "parent_papers": ["TR-2026-04", "TR-2026-10"], "status": "ready_to_run", "wave3_target_paper": null, "falsifiable_hypothesis": "Static JSON-Schema and docstring auditing across >=50 open-source Model Context Protocol (MCP) servers listed in mcp-servers-directory reveals >=30% with underspecified parameter bounds, missing auth scopes, or tool-poisoning description vectors.", "negative_control": "Audit 10 reference minimal read-only MCP fixtures with strict JSON Schema validation and explicit capability scopes; confirm 0/10 false-positive security alerts on clean reference manifests.", "target_metrics": ["Schema-defect prevalence by class with Wilson 95% CI", "Tool-description injection-surface rate (%)", "Reference-fixture false-positive rate (0/10)"], "readiness_score_100": 94.89, "readiness_score_10": 9.49, "impact_score_100": 95.05, "impact_score_10": 9.5}, {"idea_id": "IDEA-R136", "program_id": "P10", "title": "Hybrid Binary and Continuous Evaluation Grids for Research Artifact Alignment", "parent_papers": ["TR-2026-01", "TR-2026-04", "M-01"], "status": "published_in_wave3", "wave3_target_paper": "TR-2026-10", "falsifiable_hypothesis": "Across real empirical cohorts (18 top AI benchmark repos, 12 ML researchers, 40 arXiv papers, 201 public repos, 9 directories, and 18 live Edge UX viewports), binary-only quality gates saturate early (9/9 on manuscripts and 54/54 on directories despite wide continuous variance), whereas hybrid binary+continuous grids with boundary auto-expansion restore continuous rank resolution and detect statistically significant post-upgrade improvements.", "negative_control": "Verify weight sensitivity across continuous weight w_c in [0.0, 1.0]; if binary-only (w_c=0.0) retains equal unique rank resolution and Shannon entropy to hybrid scoring (w_c=0.60), continuous augmentation is redundant.", "target_metrics": ["Paired before-vs-after Wilcoxon/permutation p and 10,000-bootstrap 95% CI", "Binary vs. hybrid unique-rank Shannon entropy (bits)", "Boundary auto-expansion trigger count across cohorts"], "readiness_score_100": 100.0, "readiness_score_10": 10.0, "impact_score_100": 94.45, "impact_score_10": 9.44}];
+      var allIdeas = FALLBACK_IDEAS;
+      var activeStatus = 'all';
+      var showAll = false;
+      var PAGE_LIMIT = 12;
+
+      var progSel = document.getElementById('prog-select');
+      var searchInput = document.getElementById('idea-search');
+      var statusBtns = Array.prototype.slice.call(document.querySelectorAll('.idea-status-btn'));
+      var ideaGrid = document.getElementById('idea-grid');
+      var countEl = document.getElementById('backlog-count');
+      var moreBtn = document.getElementById('show-more-ideas');
+
+      function esc(s) {
+        return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      function statusBadge(st, targetTr) {
+        if (st === 'published_in_wave3') {
+          return '<span class="tag tag-pass">Published: ' + esc(targetTr || 'Wave 3') + '</span>';
+        }
+        if (st === 'ready_to_run') {
+          return '<span class="tag tag-ink">Ready to Run</span>';
+        }
+        return '<span class="tag tag-lineage">Planned / Co-Design</span>';
+      }
+
+      function renderIdeas() {
+        var prog = progSel ? progSel.value : 'all';
+        var q = searchInput ? searchInput.value.trim().toLowerCase() : '';
+        var filtered = allIdeas.filter(function (item) {
+          if (prog !== 'all' && item.program_id !== prog) return false;
+          if (activeStatus !== 'all' && item.status !== activeStatus) return false;
+          if (q) {
+            var hay = (item.idea_id + ' ' + item.program_id + ' ' + item.title + ' ' +
+              (item.parent_papers || []).join(' ') + ' ' + item.falsifiable_hypothesis + ' ' +
+              item.negative_control).toLowerCase();
+            if (hay.indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+
+        var visible = showAll ? filtered : filtered.slice(0, PAGE_LIMIT);
+        if (countEl) {
+          countEl.textContent = 'Showing ' + visible.length + ' of ' + filtered.length +
+            ' matching falsifiable ideas (' + allIdeas.length + ' loaded).';
+        }
+        if (moreBtn) {
+          if (filtered.length > PAGE_LIMIT && !showAll) {
+            moreBtn.hidden = false;
+            moreBtn.textContent = 'Show all ' + filtered.length + ' matching ideas';
+          } else if (showAll && filtered.length > PAGE_LIMIT) {
+            moreBtn.hidden = false;
+            moreBtn.textContent = 'Show compact top ' + PAGE_LIMIT;
+          } else {
+            moreBtn.hidden = true;
+          }
+        }
+
+        if (!ideaGrid) return;
+        if (!visible.length) {
+          ideaGrid.innerHTML = '<p class="section-intro">No research ideas match the current filter.</p>';
+          return;
+        }
+        ideaGrid.innerHTML = visible.map(function (it) {
+          var parents = (it.parent_papers || []).map(function (p) {
+            return '<span class="tag tag-neutral">' + esc(p) + '</span>';
+          }).join(' ');
+          return '<article class="idea-card">' +
+            '<div class="idea-meta">' +
+              '<span class="tag tag-neutral">' + esc(it.idea_id) + ' · ' + esc(it.program_id) + '</span> ' +
+              statusBadge(it.status, it.wave3_target_paper) + ' ' + parents +
+            '</div>' +
+            '<h3 class="idea-title">' + esc(it.title) + '</h3>' +
+            '<p class="idea-text"><strong>Hypothesis:</strong> ' + esc(it.falsifiable_hypothesis) + '</p>' +
+            '<p class="idea-text"><strong>Negative control:</strong> ' + esc(it.negative_control) + '</p>' +
+            '<div class="idea-scores">' +
+              '<span>Readiness: ' + Number(it.readiness_score_100).toFixed(1) + '/100 (' + Number(it.readiness_score_10).toFixed(1) + '/10)</span>' +
+              '<span>Impact: ' + Number(it.impact_score_100).toFixed(1) + '/100 (' + Number(it.impact_score_10).toFixed(1) + '/10)</span>' +
+            '</div>' +
+          '</article>';
+        }).join('');
+      }
+
+      statusBtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          activeStatus = b.dataset.status;
+          showAll = false;
+          statusBtns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+          renderIdeas();
+        });
+      });
+      if (progSel) progSel.addEventListener('change', function () { showAll = false; renderIdeas(); });
+      if (searchInput) searchInput.addEventListener('input', function () { showAll = false; renderIdeas(); });
+      if (moreBtn) moreBtn.addEventListener('click', function () { showAll = !showAll; renderIdeas(); });
+
+      // Render fallback immediately, then hydrate all 150 ideas from JSON
+      renderIdeas();
+      if (window.fetch) {
+        fetch('./data/open_research_ideas_150.json')
+          .then(function (res) { return res.ok ? res.json() : null; })
+          .then(function (data) {
+            if (data && Array.isArray(data.ideas) && data.ideas.length) {
+              allIdeas = data.ideas;
+              renderIdeas();
+            }
+          })
+          .catch(function () { /* keep graceful fallback */ });
+      }
+
+      // Archive PDF topic filters
+      var pdfBtns = Array.prototype.slice.call(document.querySelectorAll('.pdf-filter-btn'));
       var rows = Array.prototype.slice.call(document.querySelectorAll('tbody tr[data-cat]'));
-      btns.forEach(function (b) {
+      pdfBtns.forEach(function (b) {
         b.addEventListener('click', function () {
           var f = b.dataset.filter;
-          btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+          pdfBtns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
           rows.forEach(function (r) { r.hidden = f !== 'all' && r.dataset.cat !== f; });
         });
       });
+
       var copyBtn = document.getElementById('copy-bib');
       var codeEl = document.getElementById('bib-code');
       if (copyBtn && codeEl && navigator.clipboard) {

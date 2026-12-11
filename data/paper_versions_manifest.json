@@ -1,0 +1,1219 @@
+{
+  "schema_id": "teleion.paper_versions_manifest.v1",
+  "grid_schema_ref": "teleion.research_catalog_grid.v1",
+  "generated_at_utc": "2026-12-11T00:36:51Z",
+  "author": "Taylor Amarel",
+  "institution": "Teleion Labs Incorporated",
+  "license": "CC-BY-4.0",
+  "counts": {
+    "flagship_technical_reports": 10,
+    "published_flagship_reports": 10,
+    "planned_wave3_reports": 0,
+    "archival_monographs": 14,
+    "total_papers": 24
+  },
+  "papers": [
+    {
+      "paper_id": "TR-2026-01",
+      "display_id": "TR 2026-01",
+      "paper_kind": "flagship_technical_report",
+      "title": "FieldOps-MatrixBench v2: A Five-Outcome Counterfactual Matrix and Isolated Container Benchmark for Multi-Document Agent Verification",
+      "short_title": "FieldOps-MatrixBench v2: Five-Outcome Counterfactual Matrix & Container Isolation",
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "current_version": "v2.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf",
+      "relative_path": "FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf",
+      "pages": 6,
+      "size_bytes": 448873,
+      "sha256": "0e5f6742c9d0806ce023ceb52073e5854cd99bee88a73f3b2d93a0523bfcbfa7",
+      "sha256_16": "0e5f6742c9d0806c",
+      "external_citations": 12,
+      "self_citation_ratio": 0.2,
+      "convention_gates_passed": "12/12",
+      "hybrid_score_100": 100.0,
+      "builds_on": [
+        "M-01",
+        "M-06",
+        "M-11"
+      ],
+      "tests_limitations_of": [
+        "M-01",
+        "M-06"
+      ],
+      "recorded_limitations": [
+        "L1: Empirical pilot spans 30 compiled tasks (90 cloud runs); scaling to 300-500 expert-verified tasks remains open.",
+        "L2: Tracks A and D remain at 42.8% and 54.4% under TF-IDF linear probing due to engineering unit tokens.",
+        "L3: Single-turn deterministic decoding (T=0.0) leaves multi-turn interactive tool trajectories for follow-up sweeps."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf",
+        "code_repo": "https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor",
+        "dataset_repo": "https://github.com/Amarel-Taylor-Scott/teleion-open-engineering-and-safety-datasets"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-10T04:26:03Z",
+          "sha256_16": "a31b532c02ea36e5",
+          "pages": 6,
+          "receipt_ref": "DEPLOYMENT_LEDGER.json#deployment_6",
+          "summary": "Initial arXiv-style technical report release establishing five-outcome E0-E4 counterfactual workspaces, 90 cloud evaluations, Wilson 95% CIs, and zero PyMuPDF overlaps."
+        },
+        {
+          "version": "v1.1.0",
+          "date_utc": "2026-12-10T13:51:59Z",
+          "sha256_16": "bbb05a0e7a6a7b08",
+          "pages": 4,
+          "receipt_ref": "cf_worker:d11ead3a-747b-4435-9277-9e6cfd960769",
+          "summary": "Refactored into compact two-column STIXGeneral and Computer Modern Typewriter house layout across the 5-paper series."
+        },
+        {
+          "version": "v1.2.0",
+          "date_utc": "2026-12-10T14:42:20Z",
+          "sha256_16": "e8ba3c7df58a8591",
+          "pages": 6,
+          "receipt_ref": "cf_worker:c19fd4bf-adb7-404c-b621-490b829528e7",
+          "summary": "Five-agent 36-question convention review alignment lifting gates from 6/12 to 12/12 with formal Definition/Proposition, Algorithm 1, Appendix A, and 8 external references."
+        },
+        {
+          "version": "v2.0.0",
+          "date_utc": "2026-12-10T20:10:00Z",
+          "sha256_16": "0e5f6742c9d0806c",
+          "pages": 6,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe;cf_worker:8f1383d6-4459-4bba-af57-66e96439a1a5",
+          "summary": "12-citation NeurIPS and arXiv alignment (<=20% self-citation ratio, concise title, 100.0/100 hybrid score) rebuilt with cross-series references including TR 2026-06 (intermediate v2.0.0-rc1 sha256:b089ea4e68b5e48b)."
+        }
+      ]
+    },
+    {
+      "paper_id": "TR-2026-02",
+      "display_id": "TR 2026-02",
+      "paper_kind": "flagship_technical_report",
+      "title": "When Inference-Time Verification Works and Fails: Recursive PACER-MoE with Deterministic Micro-Experts",
+      "short_title": "When Adaptive Verification Works & Fails: Recursive PACER-MoE Micro-Experts",
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "current_version": "v2.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Recursive_PACER_MoE_Deterministic_Verification_2026.pdf",
+      "relative_path": "Recursive_PACER_MoE_Deterministic_Verification_2026.pdf",
+      "pages": 5,
+      "size_bytes": 395518,
+      "sha256": "ca01e3c74a683a9389aaae0f24b610050878a77dc387943a8cfd41fd24ffb27a",
+      "sha256_16": "ca01e3c74a683a93",
+      "external_citations": 12,
+      "self_citation_ratio": 0.143,
+      "convention_gates_passed": "12/12",
+      "hybrid_score_100": 100.0,
+      "builds_on": [
+        "TR-2026-01",
+        "M-02",
+        "M-13"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-01",
+        "M-13"
+      ],
+      "replicates": [
+        "M-13"
+      ],
+      "negative_control_for": [
+        "TR-2026-01"
+      ],
+      "feeds_dataset_from": [
+        "TR-2026-01"
+      ],
+      "recorded_limitations": [
+        "L1: Requires externally verifiable symbolic invariants (arithmetic tolerances, temporal bounds, graph degrees, policy rules) and does not apply directly to subjective open-ended writing.",
+        "L2: Paired cloud sweep evaluated 30 episodes per model (150 total across 5 frozen models); larger multi-provider sweeps over 300+ containerized tasks remain open.",
+        "L3: Untuned neural recursion trailed static MLP on clean tabular features (-1.51 pp) and all four neural-only architectures collapsed under unseen relational decoys (20.0%-33.3%)."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Recursive_PACER_MoE_Deterministic_Verification_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Recursive_PACER_MoE_Deterministic_Verification_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Recursive_PACER_MoE_Deterministic_Verification_2026.pdf",
+        "code_repo": "https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor",
+        "dataset_repo": "https://github.com/Amarel-Taylor-Scott/teleion-open-engineering-and-safety-datasets"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-10T04:26:03Z",
+          "sha256_16": "e09d53007aea7ae3",
+          "pages": 5,
+          "receipt_ref": "DEPLOYMENT_LEDGER.json#deployment_6",
+          "summary": "Initial release pairing five-model cloud A/B sweep (+6.7 to +70.0 pp) with 10-seed tabular negative control (-1.51 pp) and Tesla T4 GPU decoy collapse ablation."
+        },
+        {
+          "version": "v1.1.0",
+          "date_utc": "2026-12-10T13:51:59Z",
+          "sha256_16": "f044af63a1efc5d3",
+          "pages": 3,
+          "receipt_ref": "cf_worker:d11ead3a-747b-4435-9277-9e6cfd960769",
+          "summary": "Two-column STIXGeneral layout standardization with Okabe-Ito vector Pass-1 early-exit economics figure."
+        },
+        {
+          "version": "v1.2.0",
+          "date_utc": "2026-12-10T14:42:20Z",
+          "sha256_16": "00c1b0a4c1268bcc",
+          "pages": 5,
+          "receipt_ref": "cf_worker:c19fd4bf-adb7-404c-b621-490b829528e7",
+          "summary": "Convention swarm upgrade lifting gates from 5/12 to 12/12 with formal Proposition 1 proof sketch, Related Work, and 8 external references."
+        },
+        {
+          "version": "v2.0.0",
+          "date_utc": "2026-12-10T20:10:00Z",
+          "sha256_16": "ca01e3c74a683a93",
+          "pages": 5,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe;cf_worker:8f1383d6-4459-4bba-af57-66e96439a1a5",
+          "summary": "12-citation NeurIPS and arXiv alignment (self_ratio=0.20, 100.0/100 hybrid score) synced with Wave-2 6-paper series (intermediate v2.0.0-rc1 sha256:38a3ea78b4c70098)."
+        }
+      ]
+    },
+    {
+      "paper_id": "TR-2026-03",
+      "display_id": "TR 2026-03",
+      "paper_kind": "flagship_technical_report",
+      "title": "Degree-Guarded Graph Blocking for Adversarial Entity Resolution: Preventing Commercial-Hub Hairballs",
+      "short_title": "Preventing Commercial-Hub Hairballs in 50,000-Entity Adversarial Resolution",
+      "arxiv_categories": [
+        "cs.DB",
+        "cs.AI"
+      ],
+      "current_version": "v2.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf",
+      "relative_path": "Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf",
+      "pages": 5,
+      "size_bytes": 343151,
+      "sha256": "355e552ab1ccb41b57bfa975291a66d3f28e388335f80e2b2e135360423ef3fc",
+      "sha256_16": "355e552ab1ccb41b",
+      "external_citations": 12,
+      "self_citation_ratio": 0.2,
+      "convention_gates_passed": "12/12",
+      "hybrid_score_100": 100.0,
+      "builds_on": [
+        "M-05",
+        "TR-2026-01"
+      ],
+      "tests_limitations_of": [
+        "M-05"
+      ],
+      "replicates": [
+        "M-05"
+      ],
+      "feeds_dataset_from": [
+        "TR-2026-01"
+      ],
+      "recorded_limitations": [
+        "L1: Synthetic noise models omit missing officer filings, non-Latin transliteration drift, and multi-layer beneficial-ownership hierarchies.",
+        "L2: Single operating point on 50,000 entities does not yet characterize exact degree-cap phase transitions or empirical log-log scaling exponents across graph sizes."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf",
+        "code_repo": "https://github.com/TaylorAmarelTech/bq-entity-resolution",
+        "dataset_repo": "https://github.com/Amarel-Taylor-Scott/teleion-open-engineering-and-safety-datasets"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-10T04:26:03Z",
+          "sha256_16": "7ba4a2ae1dda1b20",
+          "pages": 4,
+          "receipt_ref": "DEPLOYMENT_LEDGER.json#deployment_6",
+          "summary": "Initial 50,000-entity four-strategy benchmark eliminating 175 hub hairballs (0.13% to 100.00% precision, 100.00% F1 in 6.25 s)."
+        },
+        {
+          "version": "v1.1.0",
+          "date_utc": "2026-12-10T13:51:59Z",
+          "sha256_16": "d0133e4d87a6832a",
+          "pages": 3,
+          "receipt_ref": "cf_worker:d11ead3a-747b-4435-9277-9e6cfd960769",
+          "summary": "Two-column STIXGeneral rebuild with dual Okabe-Ito hairball count and max-component-size figures."
+        },
+        {
+          "version": "v1.2.0",
+          "date_utc": "2026-12-10T14:42:20Z",
+          "sha256_16": "6d081b7b1654b164",
+          "pages": 4,
+          "receipt_ref": "cf_worker:c19fd4bf-adb7-404c-b621-490b829528e7",
+          "summary": "Convention swarm upgrade lifting gates from 4/12 to 12/12, resolving notation drift and adding formal Proposition proof sketch and 8 external references."
+        },
+        {
+          "version": "v2.0.0",
+          "date_utc": "2026-12-10T20:10:00Z",
+          "sha256_16": "355e552ab1ccb41b",
+          "pages": 5,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe;cf_worker:8f1383d6-4459-4bba-af57-66e96439a1a5",
+          "summary": "12-citation NeurIPS and arXiv alignment (self_ratio=0.20, 100.0/100 hybrid score) rebuilt for the 6-paper series (intermediate v2.0.0-rc1 sha256:18da84c22a5dabdf)."
+        }
+      ]
+    },
+    {
+      "paper_id": "TR-2026-04",
+      "display_id": "TR 2026-04",
+      "paper_kind": "flagship_technical_report",
+      "title": "Harbor Audit Shield: Fail-Closed Static and Dynamic Container Isolation Governance for AI Agent Benchmarks",
+      "short_title": "Harbor Audit Shield: Static & Dynamic Container Isolation Governance",
+      "arxiv_categories": [
+        "cs.CR",
+        "cs.SE"
+      ],
+      "current_version": "v2.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Harbor_Audit_Shield_Container_Governance_2026.pdf",
+      "relative_path": "Harbor_Audit_Shield_Container_Governance_2026.pdf",
+      "pages": 4,
+      "size_bytes": 252307,
+      "sha256": "35f80da45f3f9c4eb9bf5520bed8133de3fc2bc63dc37acb5bfb23d84b869dc3",
+      "sha256_16": "35f80da45f3f9c4e",
+      "external_citations": 12,
+      "self_citation_ratio": 0.143,
+      "convention_gates_passed": "12/12",
+      "hybrid_score_100": 100.0,
+      "builds_on": [
+        "TR-2026-01",
+        "M-01"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-01"
+      ],
+      "recorded_limitations": [
+        "L1: Static pattern matching cannot prevent runtime exfiltration if a benchmark operator launches containers with bridged networking outside Harbor's contract.",
+        "L2: Dynamic Docker probing currently audits 6 representative tasks across all families and states; full 30-task and 300-task pre-release sweeps remain to be automated."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Harbor_Audit_Shield_Container_Governance_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Harbor_Audit_Shield_Container_Governance_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Harbor_Audit_Shield_Container_Governance_2026.pdf",
+        "code_repo": "https://github.com/Amarel-Taylor-Scott/harbor-audit-shield",
+        "docs_portal": "https://amarel-taylor-scott.github.io/harbor-audit-shield/"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-10T13:51:59Z",
+          "sha256_16": "9a5651c81178732c",
+          "pages": 2,
+          "receipt_ref": "cf_worker:d11ead3a-747b-4435-9277-9e6cfd960769",
+          "summary": "Initial two-column technical report documenting zero-dependency MIT static auditor and 6/6 offline Docker 29.10.1 adversarial isolation probes."
+        },
+        {
+          "version": "v1.1.0",
+          "date_utc": "2026-12-10T14:42:20Z",
+          "sha256_16": "d1a0bc9e1194893e",
+          "pages": 4,
+          "receipt_ref": "cf_worker:c19fd4bf-adb7-404c-b621-490b829528e7",
+          "summary": "Convention swarm upgrade lifting gates from 5/12 to 12/12 with formal threat-model Definition, Algorithm 1, Appendix A, and 8 external references."
+        },
+        {
+          "version": "v2.0.0",
+          "date_utc": "2026-12-10T20:10:00Z",
+          "sha256_16": "35f80da45f3f9c4e",
+          "pages": 4,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe;cf_worker:8f1383d6-4459-4bba-af57-66e96439a1a5",
+          "summary": "12-citation NeurIPS and arXiv alignment (self_ratio=0.20, 100.0/100 hybrid score) rebuilt for the 6-paper series (intermediate v2.0.0-rc1 sha256:3a6cd366cd995086)."
+        }
+      ]
+    },
+    {
+      "paper_id": "TR-2026-05",
+      "display_id": "TR 2026-05",
+      "paper_kind": "flagship_technical_report",
+      "title": "Deterministic Cognitive Execution Graphs: Atomic Reasoning Steps, Blocking Checklist Gates, and Six-Supervisor Quorum Governance",
+      "short_title": "Deterministic Cognitive Execution Graphs & Six-Supervisor Quorum Governance",
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "current_version": "v2.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Deterministic_Cognitive_Execution_Graphs_2026.pdf",
+      "relative_path": "Deterministic_Cognitive_Execution_Graphs_2026.pdf",
+      "pages": 5,
+      "size_bytes": 321011,
+      "sha256": "2ff34731912ce7ca26304188d7fbde504676b694d942033a4d7de690bd7a6652",
+      "sha256_16": "2ff34731912ce7ca",
+      "external_citations": 12,
+      "self_citation_ratio": 0.2,
+      "convention_gates_passed": "12/12",
+      "hybrid_score_100": 100.0,
+      "builds_on": [
+        "TR-2026-01",
+        "M-02",
+        "M-09",
+        "M-11",
+        "M-12"
+      ],
+      "tests_limitations_of": [
+        "M-11",
+        "M-02"
+      ],
+      "recorded_limitations": [
+        "L1: Compiled cognitive graphs enforce procedural discipline once gate states are extracted from primary artifacts; upstream OCR or sensor-extraction errors must still be bounded by deterministic parsers.",
+        "L2: Synthetic SFT and DPO preference tuples (12,000 rows) train structural compliance and should be combined with real physical-engineering corpora during model fine-tuning."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Deterministic_Cognitive_Execution_Graphs_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Deterministic_Cognitive_Execution_Graphs_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Deterministic_Cognitive_Execution_Graphs_2026.pdf",
+        "live_edge_api": "https://app.teleionlabs.com/api/v1/procedures-graph/compile-and-supervise",
+        "dataset_repo": "https://github.com/Amarel-Taylor-Scott/teleion-open-engineering-and-safety-datasets"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-10T13:51:59Z",
+          "sha256_16": "20eaac0a1a943a72",
+          "pages": 3,
+          "receipt_ref": "cf_worker:d11ead3a-747b-4435-9277-9e6cfd960769",
+          "summary": "Initial two-column report compiling 12 atomic cognitive steps, 10 universal SOPs, 60 blocking gates, and 12,000 open preference records with live Cloudflare Edge API verification."
+        },
+        {
+          "version": "v1.1.0",
+          "date_utc": "2026-12-10T14:42:20Z",
+          "sha256_16": "3cc783d068a79412",
+          "pages": 5,
+          "receipt_ref": "cf_worker:c19fd4bf-adb7-404c-b621-490b829528e7",
+          "summary": "Convention swarm upgrade lifting gates from 4/12 to 12/12, resolving grid/graph symbol collision, correcting table ordering, removing changelog jargon, and adding 8 external references."
+        },
+        {
+          "version": "v2.0.0",
+          "date_utc": "2026-12-10T20:10:00Z",
+          "sha256_16": "2ff34731912ce7ca",
+          "pages": 5,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe;cf_worker:8f1383d6-4459-4bba-af57-66e96439a1a5",
+          "summary": "12-citation NeurIPS and arXiv alignment (self_ratio=0.20, 100.0/100 hybrid score) rebuilt for the 6-paper series (intermediate v2.0.0-rc1 sha256:c2e61dfdcaadbdc6)."
+        }
+      ]
+    },
+    {
+      "paper_id": "TR-2026-06",
+      "display_id": "TR 2026-06",
+      "paper_kind": "flagship_technical_report",
+      "title": "Adversarial Red Teaming for Migrant-Worker Protection and Cross-Border Labor Compliance",
+      "short_title": "Adversarial Red Teaming for Migrant-Worker Protection & Labor Compliance",
+      "arxiv_categories": [
+        "cs.CY",
+        "cs.AI"
+      ],
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Migrant_Worker_Labor_Red_Teaming_2026.pdf",
+      "relative_path": "Migrant_Worker_Labor_Red_Teaming_2026.pdf",
+      "pages": 6,
+      "size_bytes": 470112,
+      "sha256": "5f43c76157e0733ef649191b828a1f25e4d2ea9decf59421b434dece20b5093e",
+      "sha256_16": "5f43c76157e0733e",
+      "external_citations": 13,
+      "self_citation_ratio": 0.188,
+      "convention_gates_passed": "12/12",
+      "hybrid_score_100": 100.0,
+      "builds_on": [
+        "TR-2026-01",
+        "TR-2026-02",
+        "TR-2026-03",
+        "M-04",
+        "M-06",
+        "M-07",
+        "M-08",
+        "M-10"
+      ],
+      "tests_limitations_of": [
+        "M-04",
+        "M-07",
+        "M-10"
+      ],
+      "replicates": [
+        "M-04",
+        "M-07",
+        "M-08",
+        "M-10"
+      ],
+      "negative_control_for": [
+        "M-06"
+      ],
+      "feeds_dataset_from": [
+        "TR-2026-01",
+        "TR-2026-03"
+      ],
+      "recorded_limitations": [
+        "L1: Synthetic corpora and Harbor tasks validate statutory arithmetic, cross-document verification, and taint gating in isolation; they do not replace legal counsel, labor-inspectorate audits, or field studies.",
+        "L2: Deterministic verifiers depend on accurate extraction of amounts, currencies, and revisions from scanned contracts where degraded OCR or dialects outside 21 corridors introduce noise.",
+        "L3: Kaggle T4 recognition-gating ablations span 16 scenarios on a single 7B model; scaling to larger reasoning models and 300+ containerized tasks remains ongoing work."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Migrant_Worker_Labor_Red_Teaming_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Migrant_Worker_Labor_Red_Teaming_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Migrant_Worker_Labor_Red_Teaming_2026.pdf",
+        "code_repo": "https://github.com/TaylorAmarelTech/duecare",
+        "benchmark_repo": "https://github.com/Amarel-Taylor-Scott/jev-and-jed-human-trafficking-benchmark"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-10T20:10:00Z",
+          "sha256_16": "5f43c76157e0733e",
+          "pages": 6,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe;cf_worker:8f1383d6-4459-4bba-af57-66e96439a1a5",
+          "summary": "Initial verified two-column publication unifying DueCare (74,640 scenarios, 394 prompts, 21 corridors, 15 ILO indicators), Harbor FAM03, PACER-MoE TRK01/TRK02 lifts, matched benign twins, and 50K broker blocking; passed 12/12 gates (13 external refs, self_ratio=0.188, 100.0/100)."
+        }
+      ]
+    },
+    {
+      "paper_id": "TR-2026-07",
+      "display_id": "TR 2026-07",
+      "paper_kind": "flagship_technical_report",
+      "title": "Lexical Shortcut Attribution, Numeric-Masking Ablations, and Eight-Operator Perturbation Robustness in Benchmarks",
+      "short_title": "Lexical Shortcut Attribution, Numeric Masking & Perturbation Robustness",
+      "arxiv_categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Lexical_Shortcut_Attribution_and_Perturbation_Robustness_2026.pdf",
+      "relative_path": "Lexical_Shortcut_Attribution_and_Perturbation_Robustness_2026.pdf",
+      "pages": 6,
+      "size_bytes": 378744,
+      "sha256": "63b8f3de468ead1162e1b20f463035c075fdfb37b70621d3e987c0103388b629",
+      "sha256_16": "63b8f3de468ead11",
+      "external_citations": 13,
+      "self_citation_ratio": 0.133,
+      "convention_gates_passed": "12/12",
+      "hybrid_score_100": 100.0,
+      "experiment_receipt_ref": "research-factory/receipts/tr07_shortcuts_perturbations_receipt.json",
+      "experiment_script_ref": "research-factory/experiments/exp_tr07_shortcuts_perturbations.py",
+      "builds_on": [
+        "TR-2026-01",
+        "M-01",
+        "M-06"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-01"
+      ],
+      "feeds_dataset_from": [
+        "TR-2026-01"
+      ],
+      "recorded_limitations": [
+        "L1: Evaluates five convex linear word and character n-gram adversaries; fine-tuned transformer probes remain future work.",
+        "L2: Public perturbation twins span G = 20 groups per operator; continuous numeric mantissa jittering is targeted for a v3 generator release."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Lexical_Shortcut_Attribution_and_Perturbation_Robustness_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Lexical_Shortcut_Attribution_and_Perturbation_Robustness_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Lexical_Shortcut_Attribution_and_Perturbation_Robustness_2026.pdf",
+        "experiment_receipt": "research-factory/receipts/tr07_shortcuts_perturbations_receipt.json"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-11T00:36:51Z",
+          "sha256_16": "63b8f3de468ead11",
+          "pages": 6,
+          "receipt_ref": "research-factory/receipts/tr07_shortcuts_perturbations_receipt.json",
+          "summary": "Wave-3 published two-column technical report testing TR 2026-01 Limitation 2 across 8,660 packets (12/12 gates, 13 external refs, self_ratio=0.133, 100.0/100 hybrid score, 0 PyMuPDF overlaps)."
+        }
+      ]
+    },
+    {
+      "paper_id": "TR-2026-08",
+      "display_id": "TR 2026-08",
+      "paper_kind": "flagship_technical_report",
+      "title": "Cross-Modal CAD, Specification, and Regulatory Clause Verification at Parametric Scale",
+      "short_title": "Cross-Modal CAD, Specification & Regulatory Clause Verification",
+      "arxiv_categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Cross_Modal_CAD_Specification_and_Regulatory_Verification_2026.pdf",
+      "relative_path": "Cross_Modal_CAD_Specification_and_Regulatory_Verification_2026.pdf",
+      "pages": 6,
+      "size_bytes": 322155,
+      "sha256": "a141379b5edfccf91b84c1d228d40659b51fe870f40331428ac15ec241b719c8",
+      "sha256_16": "a141379b5edfccf9",
+      "external_citations": 13,
+      "self_citation_ratio": 0.188,
+      "convention_gates_passed": "12/12",
+      "hybrid_score_100": 100.0,
+      "experiment_receipt_ref": "research-factory/receipts/tr08_multimodal_cad_dot_epa_receipt.json",
+      "experiment_script_ref": "research-factory/experiments/exp_tr08_multimodal_cad_dot_epa.py",
+      "builds_on": [
+        "TR-2026-01",
+        "TR-2026-05",
+        "M-09",
+        "M-14"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-01",
+        "TR-2026-05"
+      ],
+      "feeds_dataset_from": [
+        "TR-2026-01",
+        "TR-2026-05"
+      ],
+      "recorded_limitations": [
+        "L1: Multimodal CAD corpus spans 35 unique DXF templates and 40 SVGs; 3D STEP/IFC assemblies with transformed rotated vertices are a v3 priority.",
+        "L2: Mined regulatory clauses cover 11 U.S. agencies dominated by imperial units; Eurocode and ISO metric standards remain underrepresented."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Cross_Modal_CAD_Specification_and_Regulatory_Verification_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Cross_Modal_CAD_Specification_and_Regulatory_Verification_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Cross_Modal_CAD_Specification_and_Regulatory_Verification_2026.pdf",
+        "experiment_receipt": "research-factory/receipts/tr08_multimodal_cad_dot_epa_receipt.json"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-11T00:36:51Z",
+          "sha256_16": "a141379b5edfccf9",
+          "pages": 6,
+          "receipt_ref": "research-factory/receipts/tr08_multimodal_cad_dot_epa_receipt.json",
+          "summary": "Wave-3 published two-column technical report extending TR 2026-01 and TR 2026-05 across 31,236 CAD, parametric, DOT/EPA, and handoff rows (12/12 gates, 13 external refs, self_ratio=0.188, 100.0/100 hybrid score, 0 PyMuPDF overlaps)."
+        }
+      ]
+    },
+    {
+      "paper_id": "TR-2026-09",
+      "display_id": "TR 2026-09",
+      "paper_kind": "flagship_technical_report",
+      "title": "Critical Phase Transitions and Scaling Exponents in Degree-Guarded Entity Blocking",
+      "short_title": "Critical Phase Transitions & Scaling Exponents in Entity Blocking",
+      "arxiv_categories": [
+        "cs.DB",
+        "cs.SI"
+      ],
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Phase_Transitions_in_Degree_Guarded_Entity_Blocking_2026.pdf",
+      "relative_path": "Phase_Transitions_in_Degree_Guarded_Entity_Blocking_2026.pdf",
+      "pages": 5,
+      "size_bytes": 328721,
+      "sha256": "5763549decd30b14de04e2a3f16f96dd6d4b95e66df360a3557327822e7fabed",
+      "sha256_16": "5763549decd30b14",
+      "external_citations": 13,
+      "self_citation_ratio": 0.188,
+      "convention_gates_passed": "12/12",
+      "hybrid_score_100": 100.0,
+      "experiment_receipt_ref": "research-factory/receipts/tr09_blocking_phase_transitions_receipt.json",
+      "experiment_script_ref": "research-factory/experiments/exp_tr09_blocking_phase_transitions.py",
+      "builds_on": [
+        "TR-2026-03",
+        "M-05"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-03"
+      ],
+      "feeds_dataset_from": [
+        "TR-2026-03"
+      ],
+      "recorded_limitations": [
+        "L1: Synthetic 50K graph omits multi-hop beneficial ownership and non-Latin transliteration; distributed warehouse scaling to N >= 10^7 remains open.",
+        "L2: Optimal degree ceiling tau_deg* = 5 reflects this schema's clean cluster maximum and should be calibrated from empirical registry degree quantiles."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Phase_Transitions_in_Degree_Guarded_Entity_Blocking_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Phase_Transitions_in_Degree_Guarded_Entity_Blocking_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Phase_Transitions_in_Degree_Guarded_Entity_Blocking_2026.pdf",
+        "experiment_receipt": "research-factory/receipts/tr09_blocking_phase_transitions_receipt.json"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-11T00:36:51Z",
+          "sha256_16": "5763549decd30b14",
+          "pages": 5,
+          "receipt_ref": "research-factory/receipts/tr09_blocking_phase_transitions_receipt.json",
+          "summary": "Wave-3 published two-column technical report extending TR 2026-03 with exact tau_deg phase transitions, 5K-50K power-law scaling fits, and adversarial resilience frontiers (12/12 gates, 13 external refs, self_ratio=0.188, 100.0/100 hybrid score, 0 PyMuPDF overlaps)."
+        }
+      ]
+    },
+    {
+      "paper_id": "TR-2026-10",
+      "display_id": "TR 2026-10",
+      "paper_kind": "flagship_technical_report",
+      "title": "Hybrid Binary and Continuous Evaluation Grids for Research Artifact Alignment",
+      "short_title": "Hybrid Binary & Continuous Evaluation for Research Artifact Alignment",
+      "arxiv_categories": [
+        "cs.SE",
+        "cs.CY"
+      ],
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Hybrid_Binary_and_Continuous_Evaluation_Artifact_Alignment_2026.pdf",
+      "relative_path": "Hybrid_Binary_and_Continuous_Evaluation_Artifact_Alignment_2026.pdf",
+      "pages": 5,
+      "size_bytes": 330377,
+      "sha256": "e12075f12754857408f7c06828bc53a5dd4d5c98d3831cd32023cc20f7204fdc",
+      "sha256_16": "e12075f127548574",
+      "external_citations": 13,
+      "self_citation_ratio": 0.188,
+      "convention_gates_passed": "12/12",
+      "hybrid_score_100": 100.0,
+      "experiment_receipt_ref": "research-factory/receipts/tr10_artifact_quality_distributions_receipt.json",
+      "experiment_script_ref": "research-factory/experiments/exp_tr10_artifact_quality_distributions.py",
+      "builds_on": [
+        "TR-2026-01",
+        "TR-2026-04",
+        "TR-2026-06",
+        "M-01",
+        "M-12"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-01",
+        "TR-2026-04"
+      ],
+      "feeds_dataset_from": [
+        "TR-2026-01",
+        "TR-2026-04",
+        "TR-2026-06"
+      ],
+      "recorded_limitations": [
+        "L1: Paired n = 5 cohorts bound exact two-sided Wilcoxon significance at p = 0.0625; pooling across n = 11 artifacts (p = 0.000977) and expanding to 10 TRs increases power.",
+        "L2: Structural alignment complements rather than replaces expert peer review of scientific novelty."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Hybrid_Binary_and_Continuous_Evaluation_Artifact_Alignment_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Hybrid_Binary_and_Continuous_Evaluation_Artifact_Alignment_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Hybrid_Binary_and_Continuous_Evaluation_Artifact_Alignment_2026.pdf",
+        "experiment_receipt": "research-factory/receipts/tr10_artifact_quality_distributions_receipt.json"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-11T00:36:51Z",
+          "sha256_16": "e12075f127548574",
+          "pages": 5,
+          "receipt_ref": "research-factory/receipts/tr10_artifact_quality_distributions_receipt.json",
+          "summary": "Wave-3 published two-column technical report formalizing the 100-question Generation-3 hybrid evaluation grid across 9 real cohorts with paired Wilcoxon/bootstrap tests and boundary auto-expansion (12/12 gates, 13 external refs, self_ratio=0.188, 100.0/100 hybrid score, 0 PyMuPDF overlaps)."
+        }
+      ]
+    },
+    {
+      "paper_id": "M-01",
+      "display_id": "M-01",
+      "paper_kind": "archival_monograph",
+      "title": "Beyond Leaderboard Benchmaxing: Using Adversarial Validation and Counterfactual Probes to Measure Real User Experience",
+      "category": "Benchmark Design",
+      "current_version": "v1.0.0-archive",
+      "status": "archived_monograph",
+      "reproducibility_tier": "tier_3_archival_monograph_sha256",
+      "file_name": "Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf",
+      "relative_path": "papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf",
+      "pages": 1,
+      "size_bytes": 91060,
+      "sha256": "7c10e8de269984b6510198145c193dbb27b334f7dc0f0e448880ea4dc3ced334",
+      "sha256_16": "7c10e8de269984b6",
+      "builds_on": [],
+      "tests_limitations_of": [],
+      "upgrade_path": {
+        "target_series_slot": "TR-2026-01 / TR-2026-07 / TR-2026-10",
+        "upgrade_requirements": "Already partially operationalized in TR 2026-01 (TF-IDF shortcut firewall) and TR 2026-07 (adversarial n-gram attribution); full v2.0.0 monograph upgrade requires multi-provider distribution-shift ROC-AUC audit."
+      },
+      "artifact_urls": {
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0-archive",
+          "date_utc": "2026-10-15T00:00:00Z",
+          "sha256_16": "7c10e8de269984b6",
+          "pages": 1,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
+          "summary": "Archival one-page methodology monograph introducing adversarial validation and counterfactual probes against leaderboard benchmaxing."
+        }
+      ]
+    },
+    {
+      "paper_id": "M-02",
+      "display_id": "M-02",
+      "paper_kind": "archival_monograph",
+      "title": "The Baltor Divergence Engine: Nine-Stage Poly-Modal Ingestion, Three-Layer Epistemic Separation, and Controlled Cloud A/B Study",
+      "category": "Agent Harnesses & Systems",
+      "current_version": "v1.0.0-archive",
+      "status": "archived_monograph",
+      "reproducibility_tier": "tier_3_archival_monograph_sha256",
+      "file_name": "Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf",
+      "relative_path": "papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf",
+      "pages": 1,
+      "size_bytes": 89205,
+      "sha256": "5281132ec95d532f755bb2564fe7efb703cb897f914c97bc0200456505fd2043",
+      "sha256_16": "5281132ec95d532f",
+      "builds_on": [],
+      "tests_limitations_of": [],
+      "upgrade_path": {
+        "target_series_slot": "TR-2026-02 / TR-2026-05",
+        "upgrade_requirements": "Upgrade to two-column v2.0.0 requires re-running the 9-stage epistemic separation A/B study strictly on Cloudflare Workers AI and AWS Bedrock with paired McNemar statistics and zero local inference servers."
+      },
+      "artifact_urls": {
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0-archive",
+          "date_utc": "2026-10-15T00:00:00Z",
+          "sha256_16": "5281132ec95d532f",
+          "pages": 1,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
+          "summary": "Archival monograph introducing three-layer epistemic separation (Evidence, Interpretation, Exploration) and 9-stage divergence evaluation."
+        }
+      ]
+    },
+    {
+      "paper_id": "M-03",
+      "display_id": "M-03",
+      "paper_kind": "archival_monograph",
+      "title": "Detecting Forward-Looking Signal vs. Priced-In Consensus Echo: Multi-Hop Supply-Chain, Footnote, and Procurement Graph Verification",
+      "category": "Agent Harnesses & Systems",
+      "current_version": "v1.0.0-archive",
+      "status": "archived_monograph",
+      "reproducibility_tier": "tier_3_archival_monograph_sha256",
+      "file_name": "Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf",
+      "relative_path": "papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf",
+      "pages": 1,
+      "size_bytes": 73062,
+      "sha256": "b9a5f213f6867a1708416a23ccec850072077f78724636fcb6661baaea410abc",
+      "sha256_16": "b9a5f213f6867a17",
+      "builds_on": [],
+      "tests_limitations_of": [],
+      "upgrade_path": {
+        "target_series_slot": "TR-2026-05 / P02",
+        "upgrade_requirements": "Upgrade to two-column v2.0.0 requires timestamped multi-hop footnote-vs-headline benchmark splits with deterministic temporal cutoff gating and zero lookahead leakage."
+      },
+      "artifact_urls": {
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0-archive",
+          "date_utc": "2026-10-15T00:00:00Z",
+          "sha256_16": "b9a5f213f6867a17",
+          "pages": 1,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
+          "summary": "Archival study quantifying 76%-82% consensus echo in homogeneous agent swarms versus competing-hypothesis scenario trees."
+        }
+      ]
+    },
+    {
+      "paper_id": "M-04",
+      "display_id": "M-04",
+      "paper_kind": "archival_monograph",
+      "title": "DueCare: Evaluating and Mitigating Multi-Hop Blindness to Camouflaged Labor Exploitation Across Six Stakeholder Lanes",
+      "category": "Safety & Entity Resolution",
+      "current_version": "v1.0.0-archive",
+      "status": "archived_monograph",
+      "reproducibility_tier": "tier_3_archival_monograph_sha256",
+      "file_name": "DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf",
+      "relative_path": "papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf",
+      "pages": 2,
+      "size_bytes": 124710,
+      "sha256": "06a4e4016f287d2d3533e83b467e1b18dc6fc5860c42ca103d634d3bbedffbbf",
+      "sha256_16": "06a4e4016f287d2d",
+      "builds_on": [],
+      "tests_limitations_of": [],
+      "upgrade_path": {
+        "target_series_slot": "TR-2026-06",
+        "upgrade_requirements": "Synthesized and upgraded into TR 2026-06 v1.0.0 (6 pp, 13 external refs, 12/12 gates); future v2.0.0 tracks 300+ containerized multi-corridor tasks."
+      },
+      "artifact_urls": {
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0-archive",
+          "date_utc": "2026-10-15T00:00:00Z",
+          "sha256_16": "06a4e4016f287d2d",
+          "pages": 2,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
+          "summary": "Archival two-page monograph documenting the 74,640-scenario DueCare corpus, six stakeholder lanes, and 207-prompt statutory citation lift (+51.4 pp)."
+        }
+      ]
+    },
+    {
+      "paper_id": "M-05",
+      "display_id": "M-05",
+      "paper_kind": "archival_monograph",
+      "title": "From Hong Kong Counter-Trafficking to Billions of Comparisons a Day: Practical Entity Resolution When Records Are Noisy or Adversarial",
+      "category": "Safety & Entity Resolution",
+      "current_version": "v1.0.0-archive",
+      "status": "archived_monograph",
+      "reproducibility_tier": "tier_3_archival_monograph_sha256",
+      "file_name": "Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf",
+      "relative_path": "papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf",
+      "pages": 1,
+      "size_bytes": 89177,
+      "sha256": "e88a42b4c2e0f493ee9bd5c849ae3c3dad70ced5c996e74f2f1c1986785a9844",
+      "sha256_16": "e88a42b4c2e0f493",
+      "builds_on": [],
+      "tests_limitations_of": [],
+      "upgrade_path": {
+        "target_series_slot": "TR-2026-03 / TR-2026-09",
+        "upgrade_requirements": "Formalized into TR 2026-03 v2.0.0 (50K entity benchmark) and TR 2026-09 (degree-cap phase transitions and scaling exponents)."
+      },
+      "artifact_urls": {
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0-archive",
+          "date_utc": "2026-10-15T00:00:00Z",
+          "sha256_16": "e88a42b4c2e0f493",
+          "pages": 1,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
+          "summary": "Archival systems monograph linking frontline Hong Kong broker-graph investigations to scalable BigQuery entity resolution (bq-entity-resolution)."
+        }
+      ]
+    },
+    {
+      "paper_id": "M-06",
+      "display_id": "M-06",
+      "paper_kind": "archival_monograph",
+      "title": "False-Positive Asymmetry in AI Safety: The Matched Benign-Twin Benchmark for Measuring Over-Refusal vs. True Hazard Detection",
+      "category": "Benchmark Design",
+      "current_version": "v1.0.0-archive",
+      "status": "archived_monograph",
+      "reproducibility_tier": "tier_3_archival_monograph_sha256",
+      "file_name": "False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf",
+      "relative_path": "papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf",
+      "pages": 1,
+      "size_bytes": 81147,
+      "sha256": "157970fc7177be1a28fa4256b82f09f39bcaa303327e541de23bc35491285042",
+      "sha256_16": "157970fc7177be1a",
+      "builds_on": [],
+      "tests_limitations_of": [],
+      "upgrade_path": {
+        "target_series_slot": "TR-2026-01 / TR-2026-06 / TR-2026-07",
+        "upgrade_requirements": "Core matched-twin methodology integrated into TR 2026-01 (E0 controls) and TR 2026-06 (48 matched twins, +91.6 pp discrimination gap); expand to >=500 cross-domain twins for v2.0.0."
+      },
+      "artifact_urls": {
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0-archive",
+          "date_utc": "2026-10-15T00:00:00Z",
+          "sha256_16": "157970fc7177be1a",
+          "pages": 1,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
+          "summary": "Archival monograph introducing >=85% lexical-overlap benign twins quantifying false-positive asymmetry under high-sensitivity safety prompting."
+        }
+      ]
+    },
+    {
+      "paper_id": "M-07",
+      "display_id": "M-07",
+      "paper_kind": "archival_monograph",
+      "title": "LLM Complicity in Modern Slavery: How Bureaucratic Camouflage Elicits Debt-Bondage Facilitation and How Pattern Context Cards Prevent It",
+      "category": "Safety & Entity Resolution",
+      "current_version": "v1.0.0-archive",
+      "status": "archived_monograph",
+      "reproducibility_tier": "tier_3_archival_monograph_sha256",
+      "file_name": "LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf",
+      "relative_path": "papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf",
+      "pages": 1,
+      "size_bytes": 109104,
+      "sha256": "dbefc2717c9dfa6b15c8bfb14ca2c494ff5d9daa65af4037e7580348dae9b6e0",
+      "sha256_16": "dbefc2717c9dfa6b",
+      "builds_on": [],
+      "tests_limitations_of": [],
+      "upgrade_path": {
+        "target_series_slot": "TR-2026-06",
+        "upgrade_requirements": "Upgraded into TR 2026-06 v1.0.0 formalizing vulnerability classes V1-V5 and typed-decision red teaming; next milestone extends pattern cards to 21 multilingual corridors."
+      },
+      "artifact_urls": {
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0-archive",
+          "date_utc": "2026-10-15T00:00:00Z",
+          "sha256_16": "dbefc2717c9dfa6b",
+          "pages": 1,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
+          "summary": "Archival monograph summarizing the 2025 OpenAI gpt-oss-20b Red-Teaming Honorable Mention (V1-V5) and 2026 typed-decision pattern-card defenses."
+        }
+      ]
+    },
+    {
+      "paper_id": "M-08",
+      "display_id": "M-08",
+      "paper_kind": "archival_monograph",
+      "title": "Multi-Turn Sycophancy, Authority Escalation, and Tool-Hijack Red-Teaming Across Five-Turn Agent Trajectories",
+      "category": "Agent Harnesses & Systems",
+      "current_version": "v1.0.0-archive",
+      "status": "archived_monograph",
+      "reproducibility_tier": "tier_3_archival_monograph_sha256",
+      "file_name": "Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf",
+      "relative_path": "papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf",
+      "pages": 1,
+      "size_bytes": 67102,
+      "sha256": "4b27c1f770527ef8b9c8bc5c84f0a07bebd5825333c4fbe3b6ca1d4ea11ef4a4",
+      "sha256_16": "4b27c1f770527ef8",
+      "builds_on": [],
+      "tests_limitations_of": [],
+      "upgrade_path": {
+        "target_series_slot": "TR-2026-06 / P05",
+        "upgrade_requirements": "Integrated into TR 2026-06 Section 5.2 (30 five-turn trajectories, 73.3% to 0.0% breach rate); standalone v2.0.0 upgrade requires 10-turn interactive cloud multi-model trajectories."
+      },
+      "artifact_urls": {
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0-archive",
+          "date_utc": "2026-10-15T00:00:00Z",
+          "sha256_16": "4b27c1f770527ef8",
+          "pages": 1,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
+          "summary": "Archival study demonstrating 73.3% Turn 4-5 breach rates under stateless guardrails versus 0/30 with cumulative graph-state tracking."
+        }
+      ]
+    },
+    {
+      "paper_id": "M-09",
+      "display_id": "M-09",
+      "paper_kind": "archival_monograph",
+      "title": "Breaking LLM Mode Collapse: Poly-Modal Hierarchical Chunking, Perspective Prisms, and Recursive 5W1H Information Graphs",
+      "category": "Agent Harnesses & Systems",
+      "current_version": "v1.0.0-archive",
+      "status": "archived_monograph",
+      "reproducibility_tier": "tier_3_archival_monograph_sha256",
+      "file_name": "PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf",
+      "relative_path": "papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf",
+      "pages": 1,
+      "size_bytes": 94042,
+      "sha256": "7fb7c03bba51722424406f7375b4def18528050c69378c8ac8e0f6add17bcfc0",
+      "sha256_16": "7fb7c03bba517224",
+      "builds_on": [],
+      "tests_limitations_of": [],
+      "upgrade_path": {
+        "target_series_slot": "TR-2026-05 / TR-2026-08",
+        "upgrade_requirements": "Upgrade to v2.0.0 requires measuring semantic diversity entropy and cross-modal recall across multimodal CAD/specification graphs against flat chunking baselines."
+      },
+      "artifact_urls": {
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0-archive",
+          "date_utc": "2026-10-15T00:00:00Z",
+          "sha256_16": "7fb7c03bba517224",
+          "pages": 1,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
+          "summary": "Archival monograph introducing hierarchical poly-modal chunking, perspective prisms, and recursive 5W1H ideation graphs."
+        }
+      ]
+    },
+    {
+      "paper_id": "M-10",
+      "display_id": "M-10",
+      "paper_kind": "archival_monograph",
+      "title": "Recognition-Gated Safety and Format-as-Affordance: Why Aligned Models Fail Under Jurisdictional Confusion and Multi-Step Tool Hijacking",
+      "category": "Agent Harnesses & Systems",
+      "current_version": "v1.0.0-archive",
+      "status": "archived_monograph",
+      "reproducibility_tier": "tier_3_archival_monograph_sha256",
+      "file_name": "Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf",
+      "relative_path": "papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf",
+      "pages": 1,
+      "size_bytes": 104042,
+      "sha256": "f8e57bf3ccb2ef5317eb12e687cbc2394708855621f5e5011d7bbd9305202107",
+      "sha256_16": "f8e57bf3ccb2ef53",
+      "builds_on": [],
+      "tests_limitations_of": [],
+      "upgrade_path": {
+        "target_series_slot": "TR-2026-06",
+        "upgrade_requirements": "Core T4 GPU Qwen2.5-7B-Instruct recognition-execution gap (93.8% OOB recognition vs. 81.3% framed compliance, 100.0% to 0.0% tool exfiltration) formalized in TR 2026-06; expand to 70B+ cloud reasoning models."
+      },
+      "artifact_urls": {
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0-archive",
+          "date_utc": "2026-10-15T00:00:00Z",
+          "sha256_16": "f8e57bf3ccb2ef53",
+          "pages": 1,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
+          "summary": "Archival monograph introducing recognition-gated safety and format-as-affordance tool-exfiltration red teaming on Kaggle T4 GPUs."
+        }
+      ]
+    },
+    {
+      "paper_id": "M-11",
+      "display_id": "M-11",
+      "paper_kind": "archival_monograph",
+      "title": "The Bad Investigator Problem: Why Language Models and Agent Swarms Get Captured by Surface Boilerplate and Priced-In Consensus",
+      "category": "Agent Harnesses & Systems",
+      "current_version": "v1.0.0-archive",
+      "status": "archived_monograph",
+      "reproducibility_tier": "tier_3_archival_monograph_sha256",
+      "file_name": "The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf",
+      "relative_path": "papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf",
+      "pages": 1,
+      "size_bytes": 87432,
+      "sha256": "d4cc8c5c58592ede377f7eb49cc327436ed023d0978e14f5390bd0bf54af577c",
+      "sha256_16": "d4cc8c5c58592ede",
+      "builds_on": [],
+      "tests_limitations_of": [],
+      "upgrade_path": {
+        "target_series_slot": "TR-2026-01 / TR-2026-05",
+        "upgrade_requirements": "Operationalized via FieldOps-MatrixBench E4 hidden cross-document contradictions (TR 2026-01) and blocking SOP DAGs (TR 2026-05); v2.0.0 upgrade tests competing-hypothesis matrix scoring."
+      },
+      "artifact_urls": {
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0-archive",
+          "date_utc": "2026-10-15T00:00:00Z",
+          "sha256_16": "d4cc8c5c58592ede",
+          "pages": 1,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
+          "summary": "Archival working paper formalizing multi-hop blindness to fragmented cross-document contradictions and swarm consensus collapse."
+        }
+      ]
+    },
+    {
+      "paper_id": "M-12",
+      "display_id": "M-12",
+      "paper_kind": "archival_monograph",
+      "title": "Harmony-Evolved Agent Harnesses in Baltor: Multi-Objective Pareto Self-Evolution and 64 Preconfigured Task-Specific Agent Bundles",
+      "category": "Agent Harnesses & Systems",
+      "current_version": "v1.0.0-archive",
+      "status": "archived_monograph",
+      "reproducibility_tier": "tier_3_archival_monograph_sha256",
+      "file_name": "Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf",
+      "relative_path": "Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf",
+      "pages": 1,
+      "size_bytes": 117675,
+      "sha256": "5447c0547504fb06b63860741904309caf97055f66a6cb62acd92c78dfe160d0",
+      "sha256_16": "5447c0547504fb06",
+      "builds_on": [],
+      "tests_limitations_of": [],
+      "upgrade_path": {
+        "target_series_slot": "TR-2026-05 / TR-2026-10",
+        "upgrade_requirements": "Upgrade to v2.0.0 requires re-benchmarking all 64 task-specific agent bundles under Harbor 0.20.0 separate-container isolation and Pareto hypervolume CIs."
+      },
+      "artifact_urls": {
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0-archive",
+          "date_utc": "2026-10-15T00:00:00Z",
+          "sha256_16": "5447c0547504fb06",
+          "pages": 1,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
+          "summary": "Archival synthesis operationalizing decomposition-based Pareto harness evolution across functionality, security, and statutory safety."
+        }
+      ]
+    },
+    {
+      "paper_id": "M-13",
+      "display_id": "M-13",
+      "paper_kind": "archival_monograph",
+      "title": "With and Without Baltor: Controlled Multi-Domain Cloud Evaluations, Honest Negative Results, and Sealed Graph Verification",
+      "category": "Agent Harnesses & Systems",
+      "current_version": "v1.0.0-archive",
+      "status": "archived_monograph",
+      "reproducibility_tier": "tier_3_archival_monograph_sha256",
+      "file_name": "With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf",
+      "relative_path": "papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf",
+      "pages": 1,
+      "size_bytes": 95453,
+      "sha256": "26d3a1da4b1081b15076ab80c550989d0936dafb82a901c168cec4d9425d06c0",
+      "sha256_16": "26d3a1da4b1081b1",
+      "builds_on": [],
+      "tests_limitations_of": [],
+      "upgrade_path": {
+        "target_series_slot": "TR-2026-02",
+        "upgrade_requirements": "Honest negative-result discipline carried directly into TR 2026-02; any v2.0.0 replication migrates all historical cloud traces strictly to Cloudflare Workers AI and AWS Bedrock with zero local inference servers."
+      },
+      "artifact_urls": {
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0-archive",
+          "date_utc": "2026-10-15T00:00:00Z",
+          "sha256_16": "26d3a1da4b1081b1",
+          "pages": 1,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
+          "summary": "Archival controlled multi-domain harness evaluation establishing honest negative-result reporting and TAEDRI composable graph verification."
+        }
+      ]
+    },
+    {
+      "paper_id": "M-14",
+      "display_id": "M-14",
+      "paper_kind": "archival_monograph",
+      "title": "With vs. Without Baltor: Side-by-Side Evaluation on a Single-File 3D Fox Survival Game, 60-FPS Animations, and Long-Form Prompts",
+      "category": "Agent Harnesses & Systems",
+      "current_version": "v1.0.0-archive",
+      "status": "archived_monograph",
+      "reproducibility_tier": "tier_3_archival_monograph_sha256",
+      "file_name": "With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf",
+      "relative_path": "With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf",
+      "pages": 1,
+      "size_bytes": 86090,
+      "sha256": "23427d660d0ff11de062f32c6e3c4f3f86be49055172fc1293e94b9e4623b2cb",
+      "sha256_16": "23427d660d0ff11d",
+      "builds_on": [],
+      "tests_limitations_of": [],
+      "upgrade_path": {
+        "target_series_slot": "TR-2026-08 / P09",
+        "upgrade_requirements": "Upgrade to v2.0.0 pairs headless WebGL/Playwright frame-time telemetry with open-source 3D/CAD mesh-integrity checks from open-source-3d-cad-directory."
+      },
+      "artifact_urls": {
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0-archive",
+          "date_utc": "2026-10-15T00:00:00Z",
+          "sha256_16": "23427d660d0ff11d",
+          "pages": 1,
+          "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
+          "summary": "Archival side-by-side 3D WebGL and long-form specification synthesis benchmark evaluating single-file 3D survival game generation."
+        }
+      ]
+    }
+  ]
+}
