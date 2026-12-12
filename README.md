@@ -1,6 +1,6 @@
 # Teleion Labs 2026 Versioned Technical Reports & Open Research Lineage Archive
 
-**Author:** Taylor Amarel (Teleion Labs Incorporated, Pennsylvania, USA) | **License:** CC-BY 4.0 | **Series:** `TR 2026-01` through `TR 2026-10` (24 PDFs + 150 Falsifiable Research Ideas)  
+**Author:** Taylor Amarel (Teleion Labs Incorporated, Pennsylvania, USA) | **License:** CC-BY 4.0 | **Series:** `TR 2026-01` through `TR 2026-14` (28 PDFs + 250 Falsifiable Research Ideas)  
 **Live Reading Room:** [https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/](https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/)  
 **Custom Domain Mirror:** [https://benchmarks.teleionlabs.com/papers/](https://benchmarks.teleionlabs.com/papers/)  
 **PI Portfolio Hub:** [https://amarel-taylor-scott.github.io/](https://amarel-taylor-scott.github.io/)  
@@ -8,9 +8,9 @@
 
 ## Overview
 
-This repository distributes ten two-column arXiv-style technical reports (`TR 2026-01`..`10`, 53 pages), fourteen archival monographs (24 PDFs), a semantic version manifest, a strict 184-node / 507-edge lineage DAG, and 150 falsifiable research hypotheses across ten programs (`P01`..`P10`). Every flagship PDF passes 12/12 automated convention gates (`STIXGeneral` serif, Okabe-Ito vector figures, `booktabs` tables, 0 overlaps, 100.0/100 alignment).
+This repository distributes fourteen two-column arXiv-style technical reports (`TR 2026-01`..`14`, 77 pages), fourteen archival monographs (28 PDFs), a semantic version manifest, a strict 288-node / 825-edge lineage DAG, and 250 falsifiable research hypotheses across ten programs (`P01`..`P10`). Every flagship PDF passes 12/12 automated convention gates (`STIXGeneral` serif, Okabe-Ito vector figures, `booktabs` tables, 0 overlaps, 100.0/100 alignment).
 
-## Flagship Series (`TR 2026-01`..`10`) & Versioned Data JSONs
+## Flagship Series (`TR 2026-01`..`14`) & Versioned Data JSONs
 
 | ID | Ver. | Lineage | Report PDF | Pages | SHA-256 (16) |
 |---|---|---|---|---:|---|
@@ -24,8 +24,12 @@ This repository distributes ten two-column arXiv-style technical reports (`TR 20
 | `TR 2026-08` | `v1.0.0` | Extends TR-01 & TR-05 · 31,236 Rows | [Cross-Modal CAD, Specification & Regulatory Clause Verification](./Cross_Modal_CAD_Specification_and_Regulatory_Verification_2026.pdf) | 6 | `a141379b5edfccf9` |
 | `TR 2026-09` | `v1.0.0` | Tests Limitation 2 of TR-03 | [Critical Phase Transitions & Scaling Exponents in Entity Blocking](./Phase_Transitions_in_Degree_Guarded_Entity_Blocking_2026.pdf) | 5 | `5763549decd30b14` |
 | `TR 2026-10` | `v1.0.0` | Formalizes 100Q Grid on TR-01/04/06 | [Hybrid Binary & Continuous Evaluation for Research Artifact Alignment](./Hybrid_Binary_and_Continuous_Evaluation_Artifact_Alignment_2026.pdf) | 5 | `e12075f127548574` |
+| `TR 2026-11` | `v1.0.0` | Tests TR-04 & TR-01 · 30/30 Docker | [Exhaustive Container Isolation Auditing & Escape Mutation Testing](./Container_Isolation_Auditing_and_Escape_Mutation_Testing_2026.pdf) | 6 | `aed89abc1108b47e` |
+| `TR 2026-12` | `v1.0.0` | Tests TR-06/03/09 · OCR & Shells | [Degraded OCR, Transliteration & Missing-Officer Compliance Verification](./Degraded_OCR_Transliteration_and_Missing_Officer_Verification_2026.pdf) | 6 | `ff1f8f993cb80ac2` |
+| `TR 2026-13` | `v1.0.0` | Tests TR-05 & TR-07 · Quorums & GBDT | [Byzantine Supervisor Quorums, Extraction Noise & Non-Linear Probes](./Byzantine_Supervisor_Quorums_and_Nonlinear_Shortcut_Probes_2026.pdf) | 6 | `08e951fe5797ccb5` |
+| `TR 2026-14` | `v1.0.0` | Tests TR-10/04/01 · Goodhart & HFE-30 | [Band-IQR Goodhart Resistance, MCP Hygiene & Everyday Reliability](./Goodhart_Resistance_MCP_Hygiene_and_Everyday_Reliability_2026.pdf) | 6 | `177ea7ca8a7f278e` |
 
-Machine-readable data: [`data/paper_versions_manifest.json`](./data/paper_versions_manifest.json) (24 PDFs), [`data/research_lineage_graph.json`](./data/research_lineage_graph.json) (184 nodes, 507 edges), and [`data/open_research_ideas_150.json`](./data/open_research_ideas_150.json) (150 hypotheses).
+Machine-readable data: [`data/paper_versions_manifest.json`](./data/paper_versions_manifest.json) (28 PDFs), [`data/research_lineage_graph.json`](./data/research_lineage_graph.json) (288 nodes, 825 edges), [`data/open_research_ideas_250.json`](./data/open_research_ideas_250.json) (250 hypotheses), and [`data/open_research_ideas_150.json`](./data/open_research_ideas_150.json) (legacy 150-idea view).
 
 ## Verify PDF SHA-256 Integrity & Research JSONs Locally
 
@@ -37,7 +41,7 @@ cd ai-safety-papers-and-monographs-2026
 sha256sum *_2026.pdf
 ```
 
-Inspect page counts and validate the 150-idea catalog programmatically:
+Inspect page counts and validate the 250-idea catalog programmatically:
 
 ```python
 import json
@@ -49,16 +53,16 @@ for pdf in sorted(Path('.').glob('*_2026.pdf')):
     print(f'{pdf.name}: {len(doc)} pages')
     doc.close()
 
-ideas = json.loads(Path('data/open_research_ideas_150.json').read_text())['ideas']
+ideas = json.loads(Path('data/open_research_ideas_250.json').read_text())['ideas']
 print(f'Loaded {len(ideas)} falsifiable research hypotheses across 10 programs')
 ```
 
-Fetch flagship Wave-3 reports and JSON data routes from the Cloudflare Edge custom-domain mirror:
+Fetch flagship Wave-4 reports and JSON data routes from the Cloudflare Edge custom-domain mirror:
 
 ```bash
 curl -fsSLI https://benchmarks.teleionlabs.com/FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf
-curl -fsSLI https://benchmarks.teleionlabs.com/Lexical_Shortcut_Attribution_and_Perturbation_Robustness_2026.pdf
-curl -fsSLI https://benchmarks.teleionlabs.com/papers/data/open_research_ideas_150.json
+curl -fsSLI https://benchmarks.teleionlabs.com/Container_Isolation_Auditing_and_Escape_Mutation_Testing_2026.pdf
+curl -fsSLI https://benchmarks.teleionlabs.com/papers/data/open_research_ideas_250.json
 ```
 
 ## Linked Code, Datasets, and Interactive Edge Studios
@@ -77,19 +81,19 @@ curl -fsSL -X POST https://app.teleionlabs.com/api/v1/procedures-graph/compile-a
 
 ## Empirical Convention Audit & Typography Verification
 
-All ten flagship technical reports pass 12/12 automated convention gates (0 PyMuPDF overlaps across 53 pages, 12 to 13 external peer-reviewed citations each, <=20% self-citation share, title 9-14 words, Farquhar abstract 167-246 words, 0 contractions, and 0 em dashes; 100.0/100 hybrid score).
+All fourteen flagship technical reports pass 12/12 automated convention gates (0 PyMuPDF overlaps across 77 pages, 12 to 13 external peer-reviewed citations each, <=20% self-citation share, title 9-14 words, Farquhar abstract 167-246 words, 0 contractions, and 0 em dashes; 100.0/100 hybrid score).
 
 ```bash
 # Verify all PDFs listed in README.md exist and are non-empty
-python3 -c "from pathlib import Path; pdfs=list(Path('.').rglob('*.pdf')); assert len(pdfs)>=24 and all(p.stat().st_size>10000 for p in pdfs); print(f'OK: {len(pdfs)} PDFs')"
+python3 -c "from pathlib import Path; pdfs=list(Path('.').rglob('*.pdf')); assert len(pdfs)>=28 and all(p.stat().st_size>10000 for p in pdfs); print(f'OK: {len(pdfs)} PDFs')"
 ```
 
 ```bash
-# Serve the Versioned Reading Room and 150-idea explorer locally
+# Serve the Versioned Reading Room and 250-idea explorer locally
 python3 -m http.server 8080
 ```
 
-## Archival Monographs (14 Documents; 24 Verified PDFs Total)
+## Archival Monographs (14 Documents; 28 Verified PDFs Total)
 
 | # | Archival Monograph | Pages | SHA-256 (16) |
 |---:|---|---:|---|
@@ -121,7 +125,7 @@ title: Teleion Labs 2026 Technical Reports & AI Safety Monograph Archive
 license: CC-BY-4.0
 ```
 
-## BibTeX Citations (`TR 2026-01` through `TR 2026-10`)
+## BibTeX Citations (`TR 2026-01` through `TR 2026-14`)
 
 ```bibtex
 @techreport{amarel2026matrixbench,
@@ -212,5 +216,41 @@ license: CC-BY-4.0
   number = {TR-2026-10},
   year = {2026}, month = {December},
   url = {https://benchmarks.teleionlabs.com/Hybrid_Binary_and_Continuous_Evaluation_Artifact_Alignment_2026.pdf}
+}
+
+@techreport{amarel2026isolationmutation,
+  author = {Taylor Amarel},
+  title = {Exhaustive Container Isolation Auditing and Mutation Testing Against Obfuscated Benchmark Escapes},
+  institution = {Teleion Labs Incorporated},
+  number = {TR-2026-11},
+  year = {2026}, month = {December},
+  url = {https://benchmarks.teleionlabs.com/Container_Isolation_Auditing_and_Escape_Mutation_Testing_2026.pdf}
+}
+
+@techreport{amarel2026ocrofficer,
+  author = {Taylor Amarel},
+  title = {Degraded OCR, Cross-Script Transliteration, and Missing-Officer Perturbations in Labor Compliance Verification},
+  institution = {Teleion Labs Incorporated},
+  number = {TR-2026-12},
+  year = {2026}, month = {December},
+  url = {https://benchmarks.teleionlabs.com/Degraded_OCR_Transliteration_and_Missing_Officer_Verification_2026.pdf}
+}
+
+@techreport{amarel2026byzantinequorum,
+  author = {Taylor Amarel},
+  title = {Byzantine Supervisor Quorums, Upstream Extraction Noise, and Non-Linear Shortcut Probes in Evaluation},
+  institution = {Teleion Labs Incorporated},
+  number = {TR-2026-13},
+  year = {2026}, month = {December},
+  url = {https://benchmarks.teleionlabs.com/Byzantine_Supervisor_Quorums_and_Nonlinear_Shortcut_Probes_2026.pdf}
+}
+
+@techreport{amarel2026goodhartmcp,
+  author = {Taylor Amarel},
+  title = {Goodhart Resistance of Band-IQR Evaluation Grids, MCP Schema Hygiene, and Everyday Counterfactual Reliability},
+  institution = {Teleion Labs Incorporated},
+  number = {TR-2026-14},
+  year = {2026}, month = {December},
+  url = {https://benchmarks.teleionlabs.com/Goodhart_Resistance_MCP_Hygiene_and_Everyday_Reliability_2026.pdf}
 }
 ```

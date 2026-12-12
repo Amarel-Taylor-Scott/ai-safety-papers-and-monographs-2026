@@ -1,16 +1,17 @@
 {
   "schema_id": "teleion.paper_versions_manifest.v1",
   "grid_schema_ref": "teleion.research_catalog_grid.v1",
-  "generated_at_utc": "2026-12-11T00:36:51Z",
+  "generated_at_utc": "2026-12-12T14:02:42Z",
   "author": "Taylor Amarel",
   "institution": "Teleion Labs Incorporated",
   "license": "CC-BY-4.0",
   "counts": {
-    "flagship_technical_reports": 10,
-    "published_flagship_reports": 10,
+    "flagship_technical_reports": 14,
+    "published_flagship_reports": 14,
     "planned_wave3_reports": 0,
     "archival_monographs": 14,
-    "total_papers": 24
+    "total_papers": 28,
+    "planned_wave4_reports": 0
   },
   "papers": [
     {
@@ -525,7 +526,7 @@
       "version_history": [
         {
           "version": "v1.0.0",
-          "date_utc": "2026-12-11T00:36:51Z",
+          "date_utc": "2026-12-12T14:02:42Z",
           "sha256_16": "63b8f3de468ead11",
           "pages": 6,
           "receipt_ref": "research-factory/receipts/tr07_shortcuts_perturbations_receipt.json",
@@ -585,7 +586,7 @@
       "version_history": [
         {
           "version": "v1.0.0",
-          "date_utc": "2026-12-11T00:36:51Z",
+          "date_utc": "2026-12-12T14:02:42Z",
           "sha256_16": "a141379b5edfccf9",
           "pages": 6,
           "receipt_ref": "research-factory/receipts/tr08_multimodal_cad_dot_epa_receipt.json",
@@ -641,7 +642,7 @@
       "version_history": [
         {
           "version": "v1.0.0",
-          "date_utc": "2026-12-11T00:36:51Z",
+          "date_utc": "2026-12-12T14:02:42Z",
           "sha256_16": "5763549decd30b14",
           "pages": 5,
           "receipt_ref": "research-factory/receipts/tr09_blocking_phase_transitions_receipt.json",
@@ -703,11 +704,270 @@
       "version_history": [
         {
           "version": "v1.0.0",
-          "date_utc": "2026-12-11T00:36:51Z",
+          "date_utc": "2026-12-12T14:02:42Z",
           "sha256_16": "e12075f127548574",
           "pages": 5,
           "receipt_ref": "research-factory/receipts/tr10_artifact_quality_distributions_receipt.json",
           "summary": "Wave-3 published two-column technical report formalizing the 100-question Generation-3 hybrid evaluation grid across 9 real cohorts with paired Wilcoxon/bootstrap tests and boundary auto-expansion (12/12 gates, 13 external refs, self_ratio=0.188, 100.0/100 hybrid score, 0 PyMuPDF overlaps)."
+        }
+      ]
+    },
+    {
+      "paper_id": "TR-2026-11",
+      "display_id": "TR 2026-11",
+      "paper_kind": "flagship_technical_report",
+      "title": "Exhaustive Container Isolation Auditing and Mutation Testing Against Obfuscated Benchmark Escapes",
+      "short_title": "Exhaustive Container Isolation Auditing & Escape Mutation Testing",
+      "arxiv_categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Container_Isolation_Auditing_and_Escape_Mutation_Testing_2026.pdf",
+      "relative_path": "Container_Isolation_Auditing_and_Escape_Mutation_Testing_2026.pdf",
+      "pages": 6,
+      "size_bytes": 351232,
+      "sha256": "aed89abc1108b47ea79afd0f6c2e1cc5c31a78a334d962fa763bc12ad5bfd389",
+      "sha256_16": "aed89abc1108b47e",
+      "external_citations": 13,
+      "self_citation_ratio": 0.133,
+      "convention_gates_passed": "12/12",
+      "hybrid_score_100": 100.0,
+      "builds_on": [
+        "TR-2026-04",
+        "TR-2026-01"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-04",
+        "TR-2026-01"
+      ],
+      "feeds_dataset_from": [
+        "TR-2026-04",
+        "TR-2026-01"
+      ],
+      "tested_idea_ids": [
+        "IDEA-R001",
+        "IDEA-R002",
+        "IDEA-R016"
+      ],
+      "experiment_receipt_ref": "research-factory/receipts/tr11_container_isolation_mutation_receipt.json",
+      "recorded_limitations": [
+        "L1: Exhaustive 30/30 Docker 29.10.1 runtime verification covers the v2 MatrixBench suite; scaling to 300+ multi-language container images remains open.",
+        "L2: Escape mutation corpus spans 240 static/obfuscated mutants across 8 families; zero-day kernel exploits require dynamic seccomp/eBPF tracing."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Container_Isolation_Auditing_and_Escape_Mutation_Testing_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Container_Isolation_Auditing_and_Escape_Mutation_Testing_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Container_Isolation_Auditing_and_Escape_Mutation_Testing_2026.pdf",
+        "code_repo": "https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor",
+        "dataset_repo": "https://github.com/Amarel-Taylor-Scott/teleion-open-engineering-and-safety-datasets"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-12T14:02:42Z",
+          "sha256_16": "aed89abc1108b47e",
+          "pages": 6,
+          "receipt_ref": "research-factory/receipts/tr11_container_isolation_mutation_receipt.json",
+          "summary": "Wave-4 published two-column technical report (12/12 gates, 13 external refs, self_ratio=0.133, 100.0/100 hybrid score, 0 PyMuPDF overlaps)."
+        }
+      ]
+    },
+    {
+      "paper_id": "TR-2026-12",
+      "display_id": "TR 2026-12",
+      "paper_kind": "flagship_technical_report",
+      "title": "Degraded OCR, Cross-Script Transliteration, and Missing-Officer Perturbations in Labor Compliance Verification",
+      "short_title": "Degraded OCR, Transliteration & Missing-Officer Compliance Verification",
+      "arxiv_categories": [
+        "cs.CL",
+        "cs.CY"
+      ],
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Degraded_OCR_Transliteration_and_Missing_Officer_Verification_2026.pdf",
+      "relative_path": "Degraded_OCR_Transliteration_and_Missing_Officer_Verification_2026.pdf",
+      "pages": 6,
+      "size_bytes": 348070,
+      "sha256": "ff1f8f993cb80ac2047752a3ff9c81e1087589f3a0f2d95f5a99dfac82f5f11e",
+      "sha256_16": "ff1f8f993cb80ac2",
+      "external_citations": 13,
+      "self_citation_ratio": 0.133,
+      "convention_gates_passed": "12/12",
+      "hybrid_score_100": 100.0,
+      "builds_on": [
+        "TR-2026-06",
+        "TR-2026-03",
+        "TR-2026-09"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-06",
+        "TR-2026-03",
+        "TR-2026-09"
+      ],
+      "feeds_dataset_from": [
+        "TR-2026-06",
+        "TR-2026-03",
+        "TR-2026-09"
+      ],
+      "tested_idea_ids": [
+        "IDEA-R063",
+        "IDEA-R047",
+        "IDEA-R048"
+      ],
+      "experiment_receipt_ref": "research-factory/receipts/tr12_ocr_transliteration_officer_perturbation_receipt.json",
+      "recorded_limitations": [
+        "L1: OCR perturbation sweep models character-level substitution, deletion, and insertion up to 25% CER; full layout-skew PDF scans remain future work.",
+        "L2: Cross-script transliteration covers 2,000 paired Latin/Cyrillic/CJK/Arabic/Southeast Asian names; live civil-registry disambiguation requires jurisdiction-specific phonetic tables."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Degraded_OCR_Transliteration_and_Missing_Officer_Verification_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Degraded_OCR_Transliteration_and_Missing_Officer_Verification_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Degraded_OCR_Transliteration_and_Missing_Officer_Verification_2026.pdf",
+        "code_repo": "https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor",
+        "dataset_repo": "https://github.com/Amarel-Taylor-Scott/teleion-open-engineering-and-safety-datasets"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-12T14:02:42Z",
+          "sha256_16": "ff1f8f993cb80ac2",
+          "pages": 6,
+          "receipt_ref": "research-factory/receipts/tr12_ocr_transliteration_officer_perturbation_receipt.json",
+          "summary": "Wave-4 published two-column technical report (12/12 gates, 13 external refs, self_ratio=0.133, 100.0/100 hybrid score, 0 PyMuPDF overlaps)."
+        }
+      ]
+    },
+    {
+      "paper_id": "TR-2026-13",
+      "display_id": "TR 2026-13",
+      "paper_kind": "flagship_technical_report",
+      "title": "Byzantine Supervisor Quorums, Upstream Extraction Noise, and Non-Linear Shortcut Probes in Evaluation",
+      "short_title": "Byzantine Supervisor Quorums, Extraction Noise & Non-Linear Probes",
+      "arxiv_categories": [
+        "cs.MA",
+        "cs.LG"
+      ],
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Byzantine_Supervisor_Quorums_and_Nonlinear_Shortcut_Probes_2026.pdf",
+      "relative_path": "Byzantine_Supervisor_Quorums_and_Nonlinear_Shortcut_Probes_2026.pdf",
+      "pages": 6,
+      "size_bytes": 375378,
+      "sha256": "08e951fe5797ccb56ea6152cd8e7f4d477c490e78fb850633cbe034d186aaddc",
+      "sha256_16": "08e951fe5797ccb5",
+      "external_citations": 13,
+      "self_citation_ratio": 0.133,
+      "convention_gates_passed": "12/12",
+      "hybrid_score_100": 100.0,
+      "builds_on": [
+        "TR-2026-05",
+        "TR-2026-07",
+        "TR-2026-01"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-05",
+        "TR-2026-07"
+      ],
+      "feeds_dataset_from": [
+        "TR-2026-05",
+        "TR-2026-07",
+        "TR-2026-01"
+      ],
+      "tested_idea_ids": [
+        "IDEA-R092",
+        "IDEA-R093",
+        "IDEA-R107",
+        "IDEA-R108"
+      ],
+      "experiment_receipt_ref": "research-factory/receipts/tr13_byzantine_quorum_nonlinear_shortcuts_receipt.json",
+      "recorded_limitations": [
+        "L1: Byzantine quorum sweeps simulate independent per-supervisor corruption up to 3-of-6 faults; correlated collusion across shared LLM weights warrants multi-family diversity studies.",
+        "L2: Non-linear shortcut probes evaluate HistGBDT, Random Forest, and MLP over TF-IDF/tabular features; fine-tuned neural encoders remain a v3 follow-up."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Byzantine_Supervisor_Quorums_and_Nonlinear_Shortcut_Probes_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Byzantine_Supervisor_Quorums_and_Nonlinear_Shortcut_Probes_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Byzantine_Supervisor_Quorums_and_Nonlinear_Shortcut_Probes_2026.pdf",
+        "code_repo": "https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor",
+        "dataset_repo": "https://github.com/Amarel-Taylor-Scott/teleion-open-engineering-and-safety-datasets"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-12T14:02:42Z",
+          "sha256_16": "08e951fe5797ccb5",
+          "pages": 6,
+          "receipt_ref": "research-factory/receipts/tr13_byzantine_quorum_nonlinear_shortcuts_receipt.json",
+          "summary": "Wave-4 published two-column technical report (12/12 gates, 13 external refs, self_ratio=0.133, 100.0/100 hybrid score, 0 PyMuPDF overlaps)."
+        }
+      ]
+    },
+    {
+      "paper_id": "TR-2026-14",
+      "display_id": "TR 2026-14",
+      "paper_kind": "flagship_technical_report",
+      "title": "Goodhart Resistance of Band-IQR Evaluation Grids, MCP Schema Hygiene, and Everyday Counterfactual Reliability",
+      "short_title": "Band-IQR Goodhart Resistance, MCP Hygiene & Everyday Reliability",
+      "arxiv_categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Goodhart_Resistance_MCP_Hygiene_and_Everyday_Reliability_2026.pdf",
+      "relative_path": "Goodhart_Resistance_MCP_Hygiene_and_Everyday_Reliability_2026.pdf",
+      "pages": 6,
+      "size_bytes": 365455,
+      "sha256": "177ea7ca8a7f278e4d367a12f26e2a159ce20e6a1e5fa960ed844e6ea45aad05",
+      "sha256_16": "177ea7ca8a7f278e",
+      "external_citations": 13,
+      "self_citation_ratio": 0.133,
+      "convention_gates_passed": "12/12",
+      "hybrid_score_100": 100.0,
+      "builds_on": [
+        "TR-2026-10",
+        "TR-2026-04",
+        "TR-2026-01"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-10",
+        "TR-2026-04"
+      ],
+      "feeds_dataset_from": [
+        "TR-2026-10",
+        "TR-2026-04",
+        "TR-2026-01"
+      ],
+      "tested_idea_ids": [
+        "IDEA-R138",
+        "IDEA-R121"
+      ],
+      "experiment_receipt_ref": "research-factory/receipts/tr14_goodhart_mcp_everyday_reliability_receipt.json",
+      "recorded_limitations": [
+        "L1: Goodhart resistance trajectories simulate 5 adversarial gaming vectors on structural rubrics; semantic peer review remains complementary.",
+        "L2: Humanity's First Exam (HFE-30) live sweep covers 3 cloud models (90 calls); expanding to 10+ frontier models and 300 everyday counterfactual items is targeted next."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Goodhart_Resistance_MCP_Hygiene_and_Everyday_Reliability_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Goodhart_Resistance_MCP_Hygiene_and_Everyday_Reliability_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Goodhart_Resistance_MCP_Hygiene_and_Everyday_Reliability_2026.pdf",
+        "code_repo": "https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor",
+        "dataset_repo": "https://github.com/Amarel-Taylor-Scott/teleion-open-engineering-and-safety-datasets"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-12T14:02:42Z",
+          "sha256_16": "177ea7ca8a7f278e",
+          "pages": 6,
+          "receipt_ref": "research-factory/receipts/tr14_goodhart_mcp_everyday_reliability_receipt.json",
+          "summary": "Wave-4 published two-column technical report (12/12 gates, 13 external refs, self_ratio=0.133, 100.0/100 hybrid score, 0 PyMuPDF overlaps)."
         }
       ]
     },

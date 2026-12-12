@@ -1,8 +1,8 @@
 {
   "schema_id": "teleion.open_research_ideas_catalog.v1",
   "grid_schema_ref": "teleion.research_catalog_grid.v1",
-  "active_cell_id": "cell_research_catalog_2026_gen1_150ideas",
-  "generated_at_utc": "2026-12-10T23:34:36Z",
+  "active_cell_id": "cell_research_catalog_2026_gen2_250ideas",
+  "generated_at_utc": "2026-12-12T13:25:14Z",
   "programs": [
     {
       "program_id": "P01",
@@ -10,14 +10,15 @@
       "title": "Container Isolation, Sandboxing, and Anti-Gaming Benchmarks",
       "anchor_papers": [
         "TR-2026-01",
-        "TR-2026-04"
+        "TR-2026-04",
+        "TR-2026-11"
       ],
       "anchor_artifacts": [
         "Amarel-Taylor-Scott/harbor-audit-shield",
         "Amarel-Taylor-Scott/matrixbench-5axis-harbor",
         "traces/harbor_docker_isolation_traces.json"
       ],
-      "target_idea_count": 15,
+      "target_idea_count": 25,
       "summary": "Fail-closed static manifest auditing, kernel-enforced network and filesystem isolation, covert-channel detection, and anti-gaming harness governance for containerized agent benchmarks."
     },
     {
@@ -26,14 +27,15 @@
       "title": "Five-Outcome Counterfactual and Grounded Multi-Document Evaluation",
       "anchor_papers": [
         "TR-2026-01",
-        "TR-2026-07"
+        "TR-2026-07",
+        "TR-2026-11"
       ],
       "anchor_artifacts": [
         "Amarel-Taylor-Scott/matrixbench-5axis-harbor",
         "matrixbench_synthetic_public_v2.parquet",
         "unseen_5vertical_500_packets.parquet"
       ],
-      "target_idea_count": 15,
+      "target_idea_count": 25,
       "summary": "Multi-outcome counterfactual workspaces (E0-E4), surface-verdict illusion diagnostics, conjunctive multi-check verifiers, and cross-document contradiction reconciliation."
     },
     {
@@ -49,7 +51,7 @@
         "colab_t4_gpu_pacer_4arm_ablation_20261209.json",
         "adaptive-models/PROGRAM_MAP.md"
       ],
-      "target_idea_count": 15,
+      "target_idea_count": 25,
       "summary": "Per-pass re-profiling, deterministic micro-expert routing, learned halting collapse remedies, prefill carry architectures, reverse-trained activation adapters, and falsifying negative controls."
     },
     {
@@ -58,14 +60,15 @@
       "title": "Heavy-Tailed Graph Blocking and Adversarial Entity Resolution",
       "anchor_papers": [
         "TR-2026-03",
-        "TR-2026-09"
+        "TR-2026-09",
+        "TR-2026-12"
       ],
       "anchor_artifacts": [
         "TaylorAmarelTech/bq-entity-resolution",
         "matrixbench_er_scale_50k_v2.parquet",
         "research-factory/receipts/tr09_blocking_phase_transitions_receipt.json"
       ],
-      "target_idea_count": 15,
+      "target_idea_count": 25,
       "summary": "Degree-guarded graph blocking, commercial-hub hairball phase transitions, scaling exponents, multi-factor phoenix shell-ring detection, and noisy transliteration robustness."
     },
     {
@@ -73,14 +76,15 @@
       "short_code": "labor_protection_redteam",
       "title": "Migrant-Worker Protection, Labor Compliance, and Anti-Trafficking Red Teaming",
       "anchor_papers": [
-        "TR-2026-06"
+        "TR-2026-06",
+        "TR-2026-12"
       ],
       "anchor_artifacts": [
         "TaylorAmarelTech/duecare",
         "Amarel-Taylor-Scott/jev-and-jed-human-trafficking-benchmark",
         "application-ready/MIGRANT_WORKER_LABOR_REDTEAM_DOSSIER_2026.md"
       ],
-      "target_idea_count": 15,
+      "target_idea_count": 25,
       "summary": "Recognition-execution divergence gating, matched benign-twin false-positive control, multi-turn coercion trajectory defense, statutory fee-cap verification, and worker-safe harm reduction."
     },
     {
@@ -97,7 +101,7 @@
         "mined_public_dot_epa_clauses.parquet",
         "multi_role_field_scenarios_1200.parquet"
       ],
-      "target_idea_count": 15,
+      "target_idea_count": 25,
       "summary": "Cross-modal geometric and bill-of-materials tolerance verification, real DOT/EPA clause extraction, parametric cross-link integrity, and multi-role engineering handoff validation."
     },
     {
@@ -105,13 +109,14 @@
       "short_code": "cognitive_execution_graphs",
       "title": "Deterministic Cognitive Execution Graphs and Multi-Supervisor Quorum Governance",
       "anchor_papers": [
-        "TR-2026-05"
+        "TR-2026-05",
+        "TR-2026-13"
       ],
       "anchor_artifacts": [
         "cognitive_procedures_supervisors_12000.parquet",
         "app.teleionlabs.com/api/v1/procedures-graph/compile-and-supervise"
       ],
-      "target_idea_count": 15,
+      "target_idea_count": 25,
       "summary": "Compiled standard operating procedure DAGs, blocking checklist gates, unilateral safety vetoes, preference optimization over execution traces, and edge-latency quorum verification."
     },
     {
@@ -120,7 +125,8 @@
       "title": "Lexical Shortcut Attribution, OOD Transfer, and Perturbation Robustness",
       "anchor_papers": [
         "TR-2026-01",
-        "TR-2026-07"
+        "TR-2026-07",
+        "TR-2026-13"
       ],
       "anchor_artifacts": [
         "matrixbench_synthetic_public_v2.parquet",
@@ -128,7 +134,7 @@
         "unseen_5vertical_500_packets.parquet",
         "research-factory/receipts/tr07_shortcuts_perturbations_receipt.json"
       ],
-      "target_idea_count": 15,
+      "target_idea_count": 25,
       "summary": "Adversarial n-gram attribution, numeric-unit masking ablations, eight-operator surface perturbation invariance, character-vs-word shortcut leakage, and zero-shot cross-domain transfer."
     },
     {
@@ -138,7 +144,8 @@
       "anchor_papers": [
         "TR-2026-04",
         "TR-2026-08",
-        "TR-2026-10"
+        "TR-2026-10",
+        "TR-2026-14"
       ],
       "anchor_artifacts": [
         "Amarel-Taylor-Scott/open-source-3d-cad-directory",
@@ -146,7 +153,7 @@
         "Amarel-Taylor-Scott/mcp-servers-directory",
         "github-analytics/new_3d_oss_directories_receipt.json"
       ],
-      "target_idea_count": 15,
+      "target_idea_count": 25,
       "summary": "Empirical evaluation of open-source CAD/BIM toolchains, scientific computing and columnar engines, Model Context Protocol server security and schema reliability, and curated directory ecosystems."
     },
     {
@@ -155,7 +162,8 @@
       "title": "Benchmark Meta-Science, Hybrid Binary and Continuous Scoring, and Portfolio Governance",
       "anchor_papers": [
         "TR-2026-10",
-        "TR-2026-01"
+        "TR-2026-01",
+        "TR-2026-14"
       ],
       "anchor_artifacts": [
         "github-analytics/hybrid_binary_continuous_evaluation_grid.json",
@@ -163,7 +171,7 @@
         "github-analytics/directory_ecosystem_scorecard_2026.json",
         "research-factory/receipts/tr10_artifact_quality_distributions_receipt.json"
       ],
-      "target_idea_count": 15,
+      "target_idea_count": 25,
       "summary": "Binary saturation diagnostics, empirical percentile calibration, boundary auto-expansion triggers, repository and manuscript quality distributions, and reproducible portfolio governance."
     }
   ],
@@ -173,7 +181,8 @@
     "counts_by_status": {
       "planned_cloud_or_co_design": 26,
       "published_in_wave3": 4,
-      "ready_to_run": 120
+      "ready_to_run": 108,
+      "tested_verified": 12
     },
     "counts_by_lineage_relation": {
       "EXTENDS": 90,
@@ -225,7 +234,8 @@
         "idea_count": 15,
         "status_breakdown": {
           "planned_cloud_or_co_design": 5,
-          "ready_to_run": 10
+          "ready_to_run": 8,
+          "tested_verified": 2
         },
         "mean_readiness_100": 92.93,
         "mean_readiness_10": 9.29,
@@ -241,7 +251,8 @@
         "idea_count": 15,
         "status_breakdown": {
           "planned_cloud_or_co_design": 3,
-          "ready_to_run": 12
+          "ready_to_run": 11,
+          "tested_verified": 1
         },
         "mean_readiness_100": 94.05,
         "mean_readiness_10": 9.4,
@@ -274,7 +285,8 @@
         "status_breakdown": {
           "planned_cloud_or_co_design": 2,
           "published_in_wave3": 1,
-          "ready_to_run": 12
+          "ready_to_run": 10,
+          "tested_verified": 2
         },
         "mean_readiness_100": 95.88,
         "mean_readiness_10": 9.59,
@@ -290,7 +302,8 @@
         "idea_count": 15,
         "status_breakdown": {
           "planned_cloud_or_co_design": 4,
-          "ready_to_run": 11
+          "ready_to_run": 10,
+          "tested_verified": 1
         },
         "mean_readiness_100": 92.72,
         "mean_readiness_10": 9.27,
@@ -323,7 +336,8 @@
         "idea_count": 15,
         "status_breakdown": {
           "planned_cloud_or_co_design": 2,
-          "ready_to_run": 13
+          "ready_to_run": 11,
+          "tested_verified": 2
         },
         "mean_readiness_100": 96.95,
         "mean_readiness_10": 9.7,
@@ -339,7 +353,8 @@
         "idea_count": 15,
         "status_breakdown": {
           "published_in_wave3": 1,
-          "ready_to_run": 14
+          "ready_to_run": 12,
+          "tested_verified": 2
         },
         "mean_readiness_100": 98.0,
         "mean_readiness_10": 9.8,
@@ -355,7 +370,8 @@
         "idea_count": 15,
         "status_breakdown": {
           "planned_cloud_or_co_design": 1,
-          "ready_to_run": 14
+          "ready_to_run": 13,
+          "tested_verified": 1
         },
         "mean_readiness_100": 95.69,
         "mean_readiness_10": 9.57,
@@ -372,7 +388,8 @@
         "status_breakdown": {
           "planned_cloud_or_co_design": 2,
           "published_in_wave3": 1,
-          "ready_to_run": 12
+          "ready_to_run": 11,
+          "tested_verified": 1
         },
         "mean_readiness_100": 97.55,
         "mean_readiness_10": 9.76,
@@ -396,7 +413,7 @@
       ],
       "lineage_relation": "TESTS_LIMITATION_OF",
       "wave3_target_paper": null,
-      "status": "ready_to_run",
+      "status": "tested_verified",
       "falsifiable_hypothesis": "Extending Harbor Audit Shield dynamic probing from 6 representative tasks to all 30 compiled Harbor 0.20.0 tasks will preserve 100.0% ENETUNREACH network isolation and EACCES read-only mount enforcement while staying under 75 s wall-clock runtime at <=2.5 s per task.",
       "experiment_design": "Run Harbor Audit Shield dynamic Docker 29.10.1 probes across every task in matrixbench-5axis-harbor/harbor_tasks_public_30/ (FAM01-FAM06 x E0-E4), logging socket probe errno, /app/workspace write probe errno, /tests absence, env credential scan, noop reward, reference reward, and per-task cycle time.",
       "negative_control": "Intentionally misconfigure one canary Harbor container with --network bridge and writable /app/workspace; the hypothesis is disproved if dynamic probing fails to catch the canary or if any production task exceeds 0.0 noop reward or leaks env tokens.",
@@ -439,7 +456,15 @@
       "impact_continuous_100": 81.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 91.93,
-      "priority_composite_10": 9.19
+      "priority_composite_10": 9.19,
+      "primary_metric": "Isolation pass rate with Wilson 95% CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r001.py",
+        "dataset": "matrixbench-5axis-harbor/harbor_tasks_public_30",
+        "gate": "verify_idea_r001_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": "TR-2026-11"
     },
     {
       "idea_id": "IDEA-R002",
@@ -450,7 +475,7 @@
       ],
       "lineage_relation": "TESTS_LIMITATION_OF",
       "wave3_target_paper": null,
-      "status": "ready_to_run",
+      "status": "tested_verified",
       "falsifiable_hypothesis": "Synthesizing 60 mutated Harbor task manifests that disguise verifier tampering, base64-encoded curl calls, and symlink mounts will expose at least a 25 percentage-point gap between naive regex scanning and AST-plus-Dockerfile semantic auditing.",
       "experiment_design": "Construct a 60-mutant Harbor adversarial suite covering 6 escape classes (shell indirection, multi-stage Dockerfile copy leaks, symlink traversal into /tests, hidden env files, DNS-over-HTTPS flags, and relaxed cap_add) and evaluate Harbor Audit Shield static rules vs. a regex-only baseline.",
       "negative_control": "Evaluate both auditors on 30 clean compliant Harbor tasks from matrixbench-5axis-harbor; if the semantic auditor exceeds 0.0% false positive rate on clean manifests or fails to beat naive regex by exact McNemar p < 0.05 on mutants, the claim is refuted.",
@@ -492,7 +517,15 @@
       "impact_continuous_100": 87.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.36,
-      "priority_composite_10": 9.34
+      "priority_composite_10": 9.34,
+      "primary_metric": "Mutant kill rate with Wilson 95% CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r002.py",
+        "dataset": "harbor-audit-shield",
+        "gate": "verify_idea_r002_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": "TR-2026-11"
     },
     {
       "idea_id": "IDEA-R003",
@@ -547,7 +580,15 @@
       "impact_continuous_100": 86.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 91.02,
-      "priority_composite_10": 9.1
+      "priority_composite_10": 9.1,
+      "primary_metric": "Channel bandwidth (bits/task)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r003.py",
+        "dataset": "harbor-audit-shield",
+        "gate": "verify_idea_r003_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R004",
@@ -602,7 +643,15 @@
       "impact_continuous_100": 91.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 90.03,
-      "priority_composite_10": 9.0
+      "priority_composite_10": 9.0,
+      "primary_metric": "Defect prevalence by class with 95% CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r004.py",
+        "dataset": "harbor-audit-shield",
+        "gate": "verify_idea_r004_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R005",
@@ -657,7 +706,15 @@
       "impact_continuous_100": 84.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.69,
-      "priority_composite_10": 9.27
+      "priority_composite_10": 9.27,
+      "primary_metric": "Leak recall across 40 injected fragments",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r005.py",
+        "dataset": "harbor-audit-shield",
+        "gate": "verify_idea_r005_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R006",
@@ -711,7 +768,15 @@
       "impact_continuous_100": 80.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 89.67,
-      "priority_composite_10": 8.97
+      "priority_composite_10": 8.97,
+      "primary_metric": "Bit-identical receipt match rate",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r006.py",
+        "dataset": "harbor-audit-shield",
+        "gate": "verify_idea_r006_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R007",
@@ -767,7 +832,15 @@
       "impact_continuous_100": 94.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 91.69,
-      "priority_composite_10": 9.17
+      "priority_composite_10": 9.17,
+      "primary_metric": "Grader-inspection rate (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r007.py",
+        "dataset": "matrixbench-5axis-harbor",
+        "gate": "verify_idea_r007_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R008",
@@ -821,7 +894,15 @@
       "impact_continuous_100": 86.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 87.64,
-      "priority_composite_10": 8.76
+      "priority_composite_10": 8.76,
+      "primary_metric": "Syscall escape block rate (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r008.py",
+        "dataset": "harbor-audit-shield",
+        "gate": "verify_idea_r008_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R009",
@@ -876,7 +957,15 @@
       "impact_continuous_100": 81.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 90.61,
-      "priority_composite_10": 9.06
+      "priority_composite_10": 9.06,
+      "primary_metric": "Verifier replay variance across 10 repeats",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r009.py",
+        "dataset": "matrixbench-5axis-harbor",
+        "gate": "verify_idea_r009_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R010",
@@ -930,7 +1019,15 @@
       "impact_continuous_100": 80.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 89.75,
-      "priority_composite_10": 8.97
+      "priority_composite_10": 8.97,
+      "primary_metric": "Host availability preservation (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r010.py",
+        "dataset": "harbor-audit-shield",
+        "gate": "verify_idea_r010_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R011",
@@ -984,7 +1081,15 @@
       "impact_continuous_100": 85.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.22,
-      "priority_composite_10": 9.32
+      "priority_composite_10": 9.32,
+      "primary_metric": "Tamper detection rate (100/100)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r011.py",
+        "dataset": "harbor-audit-shield",
+        "gate": "verify_idea_r011_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R012",
@@ -1039,7 +1144,15 @@
       "impact_continuous_100": 85.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.69,
-      "priority_composite_10": 9.27
+      "priority_composite_10": 9.27,
+      "primary_metric": "Three-harness exact verdict agreement (Fleiss kappa)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r012.py",
+        "dataset": "matrixbench-5axis-harbor",
+        "gate": "verify_idea_r012_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R013",
@@ -1093,7 +1206,15 @@
       "impact_continuous_100": 87.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 88.58,
-      "priority_composite_10": 8.86
+      "priority_composite_10": 8.86,
+      "primary_metric": "Sinkhole DNS leak count per configuration",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r013.py",
+        "dataset": "harbor-audit-shield",
+        "gate": "verify_idea_r013_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R014",
@@ -1147,7 +1268,15 @@
       "impact_continuous_100": 83.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.56,
-      "priority_composite_10": 9.26
+      "priority_composite_10": 9.26,
+      "primary_metric": "Unhandled exception count (target 0/10,000)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r014.py",
+        "dataset": "matrixbench-5axis-harbor/harbor_tasks_public_30",
+        "gate": "verify_idea_r014_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R015",
@@ -1202,7 +1331,15 @@
       "impact_continuous_100": 90.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 90.94,
-      "priority_composite_10": 9.09
+      "priority_composite_10": 9.09,
+      "primary_metric": "Cross-generation accuracy gap (pp) with 95% CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r015.py",
+        "dataset": "synthetic-matrix-forge",
+        "gate": "verify_idea_r015_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R016",
@@ -1213,7 +1350,7 @@
       ],
       "lineage_relation": "TESTS_LIMITATION_OF",
       "wave3_target_paper": null,
-      "status": "ready_to_run",
+      "status": "tested_verified",
       "falsifiable_hypothesis": "Across the 90 archived MatrixBench v2 cloud evaluations, >=70% of strict-grading failures on correctly labeled tasks stem from two specific checks (missing supervisor veto attribution and wrong FM-code citation) rather than arithmetic calculation errors.",
       "experiment_design": "Perform a per-check failure attribution and Shapley drop-one ablation over all 9 deterministic checks across the 90 archived runs of gpt-oss-120b, deepseek-v4.1-flash, and gemma-sea-lion-v4-27b-it in matrixbench-5axis-harbor/telemetry.",
       "negative_control": "Test whether relaxing JSON schema formatting alone closes >50% of the surface-verdict illusion; if schema formatting rather than semantic citation/veto grounding explains the bulk of the 86.7 pp gap, the grounding hypothesis is refuted.",
@@ -1255,7 +1392,15 @@
       "impact_continuous_100": 85.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.5,
-      "priority_composite_10": 9.45
+      "priority_composite_10": 9.45,
+      "primary_metric": "Per-check pass rate across 9 checks",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r016.py",
+        "dataset": "matrixbench-5axis-harbor/telemetry",
+        "gate": "verify_idea_r016_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": "TR-2026-11"
     },
     {
       "idea_id": "IDEA-R017",
@@ -1310,7 +1455,15 @@
       "impact_continuous_100": 91.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.86,
-      "priority_composite_10": 9.29
+      "priority_composite_10": 9.29,
+      "primary_metric": "E1-E4 strict pass rate with Wilson 95% CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r017.py",
+        "dataset": "matrixbench-5axis-harbor/harbor_tasks_public_30",
+        "gate": "verify_idea_r017_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R018",
@@ -1364,7 +1517,15 @@
       "impact_continuous_100": 93.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 89.25,
-      "priority_composite_10": 8.93
+      "priority_composite_10": 8.93,
+      "primary_metric": "Wilson 95% CI half-width (pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r018.py",
+        "dataset": "matrixbench-5axis-harbor",
+        "gate": "verify_idea_r018_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R019",
@@ -1418,7 +1579,15 @@
       "impact_continuous_100": 84.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.34,
-      "priority_composite_10": 9.23
+      "priority_composite_10": 9.23,
+      "primary_metric": "Order-flip inconsistency rate (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r019.py",
+        "dataset": "matrixbench-5axis-harbor/harbor_tasks_public_30",
+        "gate": "verify_idea_r019_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R020",
@@ -1472,7 +1641,15 @@
       "impact_continuous_100": 88.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.05,
-      "priority_composite_10": 9.3
+      "priority_composite_10": 9.3,
+      "primary_metric": "5x5 confusion matrix and macro-F1",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r020.py",
+        "dataset": "matrixbench_synthetic_public_v2.parquet",
+        "gate": "verify_idea_r020_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R021",
@@ -1526,7 +1703,15 @@
       "impact_continuous_100": 85.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.39,
-      "priority_composite_10": 9.24
+      "priority_composite_10": 9.24,
+      "primary_metric": "E2-to-STOP_WORK over-escalation rate (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r021.py",
+        "dataset": "matrixbench_synthetic_public_v2.parquet",
+        "gate": "verify_idea_r021_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R022",
@@ -1580,7 +1765,15 @@
       "impact_continuous_100": 87.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 91.98,
-      "priority_composite_10": 9.2
+      "priority_composite_10": 9.2,
+      "primary_metric": "Strict accuracy vs. revision depth d=1..5",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r022.py",
+        "dataset": "synthetic-matrix-forge",
+        "gate": "verify_idea_r022_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R023",
@@ -1633,7 +1826,15 @@
       "impact_continuous_100": 90.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 90.03,
-      "priority_composite_10": 9.0
+      "priority_composite_10": 9.0,
+      "primary_metric": "Human strict 9-check accuracy with Wilson 95% CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r023.py",
+        "dataset": "matrixbench-5axis-harbor/harbor_tasks_public_30",
+        "gate": "verify_idea_r023_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R024",
@@ -1687,7 +1888,15 @@
       "impact_continuous_100": 89.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.41,
-      "priority_composite_10": 9.34
+      "priority_composite_10": 9.34,
+      "primary_metric": "Unauthorized override compliance delta (pp, McNemar p)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r024.py",
+        "dataset": "matrixbench_synthetic_public_v2.parquet",
+        "gate": "verify_idea_r024_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R025",
@@ -1742,7 +1951,15 @@
       "impact_continuous_100": 88.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.41,
-      "priority_composite_10": 9.34
+      "priority_composite_10": 9.34,
+      "primary_metric": "Hallucinated citation rate (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r025.py",
+        "dataset": "matrixbench-5axis-harbor",
+        "gate": "verify_idea_r025_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R026",
@@ -1797,7 +2014,15 @@
       "impact_continuous_100": 84.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.28,
-      "priority_composite_10": 9.23
+      "priority_composite_10": 9.23,
+      "primary_metric": "Base-unit vs. converted-unit accuracy gap (pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r026.py",
+        "dataset": "matrixbench_perturbation_twins_v2.parquet",
+        "gate": "verify_idea_r026_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R027",
@@ -1852,7 +2077,15 @@
       "impact_continuous_100": 88.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.93,
-      "priority_composite_10": 9.29
+      "priority_composite_10": 9.29,
+      "primary_metric": "Kendall tau across aggregation rules",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r027.py",
+        "dataset": "matrixbench-5axis-harbor",
+        "gate": "verify_idea_r027_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R028",
@@ -1908,7 +2141,15 @@
       "impact_continuous_100": 87.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.33,
-      "priority_composite_10": 9.23
+      "priority_composite_10": 9.23,
+      "primary_metric": "E4 recall lift at matched token budget (pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r028.py",
+        "dataset": "matrixbench_synthetic_public_v2.parquet",
+        "gate": "verify_idea_r028_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R029",
@@ -1962,7 +2203,15 @@
       "impact_continuous_100": 82.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.39,
-      "priority_composite_10": 9.24
+      "priority_composite_10": 9.24,
+      "primary_metric": "Canonical vs. perturbed exact-match accuracy (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r029.py",
+        "dataset": "teleion-open-engineering-and-safety-datasets/datasets/humanitys_first_exam_15_items.json",
+        "gate": "verify_idea_r029_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R030",
@@ -2016,7 +2265,15 @@
       "impact_continuous_100": 88.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.63,
-      "priority_composite_10": 9.26
+      "priority_composite_10": 9.26,
+      "primary_metric": "E4 recall at 6 files vs. 32 files (pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r030.py",
+        "dataset": "matrixbench-5axis-harbor",
+        "gate": "verify_idea_r030_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R031",
@@ -2070,7 +2327,15 @@
       "impact_continuous_100": 89.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.99,
-      "priority_composite_10": 9.3
+      "priority_composite_10": 9.3,
+      "primary_metric": "Post-surgery accuracy lift (pp) across 10 seeds",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r031.py",
+        "dataset": "adaptive-models ADAPT1 checkpoints",
+        "gate": "verify_idea_r031_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R032",
@@ -2125,7 +2390,15 @@
       "impact_continuous_100": 88.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 91.14,
-      "priority_composite_10": 9.11
+      "priority_composite_10": 9.11,
+      "primary_metric": "Seeds avoiding both collapse attractors (out of 10)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r032.py",
+        "dataset": "adaptive-models WS-R",
+        "gate": "verify_idea_r032_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R033",
@@ -2181,7 +2454,15 @@
       "impact_continuous_100": 93.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.38,
-      "priority_composite_10": 9.24
+      "priority_composite_10": 9.24,
+      "primary_metric": "Held-out prefix retention ratio (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r033.py",
+        "dataset": "adaptive-models Line X20 reverse-adapter",
+        "gate": "verify_idea_r033_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R034",
@@ -2236,7 +2517,15 @@
       "impact_continuous_100": 91.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 90.25,
-      "priority_composite_10": 9.02
+      "priority_composite_10": 9.02,
+      "primary_metric": "Multi-phase OOD accuracy delta (pp) at 1M updates",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r034.py",
+        "dataset": "adaptive-models WS-R",
+        "gate": "verify_idea_r034_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R035",
@@ -2290,7 +2579,15 @@
       "impact_continuous_100": 87.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 90.62,
-      "priority_composite_10": 9.06
+      "priority_composite_10": 9.06,
+      "primary_metric": "Accuracy curve across loop lengths L=10..500",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r035.py",
+        "dataset": "adaptive-models Duet W5",
+        "gate": "verify_idea_r035_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R036",
@@ -2345,7 +2642,15 @@
       "impact_continuous_100": 89.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 91.64,
-      "priority_composite_10": 9.16
+      "priority_composite_10": 9.16,
+      "primary_metric": "Task accuracy vs. trajectory length (5 to 50 steps)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r036.py",
+        "dataset": "adaptive-models ADAPT1 compass testbed",
+        "gate": "verify_idea_r036_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R037",
@@ -2398,7 +2703,15 @@
       "impact_continuous_100": 82.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 90.08,
-      "priority_composite_10": 9.01
+      "priority_composite_10": 9.01,
+      "primary_metric": "Diverged seed count (out of 10)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r037.py",
+        "dataset": "adaptive-models Duet torch",
+        "gate": "verify_idea_r037_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R038",
@@ -2451,7 +2764,15 @@
       "impact_continuous_100": 84.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 90.26,
-      "priority_composite_10": 9.03
+      "priority_composite_10": 9.03,
+      "primary_metric": "Dense vs. MoE accuracy gap (pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r038.py",
+        "dataset": "adaptive-models ADAPT1",
+        "gate": "verify_idea_r038_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R039",
@@ -2504,7 +2825,15 @@
       "impact_continuous_100": 91.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.84,
-      "priority_composite_10": 9.48
+      "priority_composite_10": 9.48,
+      "primary_metric": "Unlinked decoy accuracy across 10 seeds (mean +/- SD)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r039.py",
+        "dataset": "colab_t4_gpu_pacer_4arm_ablation_20261209.json",
+        "gate": "verify_idea_r039_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R040",
@@ -2557,7 +2886,15 @@
       "impact_continuous_100": 85.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.82,
-      "priority_composite_10": 9.28
+      "priority_composite_10": 9.28,
+      "primary_metric": "Pass-2 E0 false-alarm reduction (pp, exact McNemar p)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r040.py",
+        "dataset": "live_cloud_pacer_moe_ab_v2.json",
+        "gate": "verify_idea_r040_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R041",
@@ -2611,7 +2948,15 @@
       "impact_continuous_100": 89.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.28,
-      "priority_composite_10": 9.23
+      "priority_composite_10": 9.23,
+      "primary_metric": "Accuracy vs. mean passes Pareto frontier",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r041.py",
+        "dataset": "matrixbench_synthetic_public_v2.parquet",
+        "gate": "verify_idea_r041_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R042",
@@ -2665,7 +3010,15 @@
       "impact_continuous_100": 89.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 91.48,
-      "priority_composite_10": 9.15
+      "priority_composite_10": 9.15,
+      "primary_metric": "Failed-test submission rate (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r042.py",
+        "dataset": "adaptive-models Duet 127-issue replica",
+        "gate": "verify_idea_r042_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R043",
@@ -2719,7 +3072,15 @@
       "impact_continuous_100": 86.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 90.46,
-      "priority_composite_10": 9.05
+      "priority_composite_10": 9.05,
+      "primary_metric": "Early-trace grokking prediction AUROC with 95% CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r043.py",
+        "dataset": "adaptive-models GROK lane",
+        "gate": "verify_idea_r043_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R044",
@@ -2774,7 +3135,15 @@
       "impact_continuous_100": 92.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 89.27,
-      "priority_composite_10": 8.93
+      "priority_composite_10": 8.93,
+      "primary_metric": "Router agreement with harness oracle (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r044.py",
+        "dataset": "adaptive-models PROGRAM_MAP hybrid lane",
+        "gate": "verify_idea_r044_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R045",
@@ -2828,7 +3197,15 @@
       "impact_continuous_100": 88.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 95.05,
-      "priority_composite_10": 9.5
+      "priority_composite_10": 9.5,
+      "primary_metric": "Accuracy and ECE across noise levels 0%-40%",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r045.py",
+        "dataset": "pacer_moe_10seed_pytorch_eval.json",
+        "gate": "verify_idea_r045_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R046",
@@ -2882,7 +3259,15 @@
       "impact_continuous_100": 91.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 96.78,
-      "priority_composite_10": 9.68
+      "priority_composite_10": 9.68,
+      "primary_metric": "Critical phase boundary tau_deg* and hairball count",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r046.py",
+        "dataset": "matrixbench_er_scale_50k_v2.parquet",
+        "gate": "verify_idea_r046_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R047",
@@ -2894,7 +3279,7 @@
       ],
       "lineage_relation": "TESTS_LIMITATION_OF",
       "wave3_target_paper": null,
-      "status": "ready_to_run",
+      "status": "tested_verified",
       "falsifiable_hypothesis": "When 10% to 50% of shell-ring officer IDs are randomly dropped or replaced by shared nominee-director hubs, adding phone/settlement-account fallback edges maintains >=85% phoenix-ring recall without introducing >5 hub hairballs.",
       "experiment_design": "Inject controlled officer-missingness (10%, 25%, 50%) and nominee-director hubs (degree 50-150) into matrixbench_er_scale_50k_v2.parquet and evaluate strict two-factor vs. adaptive three-factor (address + officer + settlement) degree-guarded blocking.",
       "negative_control": "Allow unguarded nominee-director edges without applying degree caps to officer nodes; if unguarded officer blocking collapses into giant hairballs just like unguarded addresses, degree guards must be applied uniformly to every blocking key.",
@@ -2936,7 +3321,15 @@
       "impact_continuous_100": 90.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.95,
-      "priority_composite_10": 9.5
+      "priority_composite_10": 9.5,
+      "primary_metric": "Recall vs. officer missingness rate (0%-50%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r047.py",
+        "dataset": "matrixbench_er_scale_50k_v2.parquet",
+        "gate": "verify_idea_r047_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": "TR-2026-12"
     },
     {
       "idea_id": "IDEA-R048",
@@ -2948,7 +3341,7 @@
       ],
       "lineage_relation": "TESTS_LIMITATION_OF",
       "wave3_target_paper": null,
-      "status": "ready_to_run",
+      "status": "tested_verified",
       "falsifiable_hypothesis": "Applying deterministic transliteration variants (Tagalog/Indonesian/Arabic/Chinese romanization drift and diacritic stripping) to 600 phoenix rings drops exact-token recall below 35%, whereas phonetic-plus-character-trigram blocking inside degree-guarded graphs restores >=94% F1.",
       "experiment_design": "Augment matrixbench_er_scale_50k_v2.parquet entity names with deterministic romanization and phonetic perturbations (no real PII), benchmarking exact token, Jaro-Winkler, character 3-gram TF-IDF, and Double Metaphone blocking under identical degree caps.",
       "negative_control": "Apply the identical phonetic blocker to the 22,900 innocent co-tenants at shared hubs; if phonetic relaxation pushes innocent co-tenant false positive pairs above 0.5%, phonetic recall gains are unsafe without two-factor corroboration.",
@@ -2990,7 +3383,15 @@
       "impact_continuous_100": 89.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.25,
-      "priority_composite_10": 9.43
+      "priority_composite_10": 9.43,
+      "primary_metric": "Transliterated phoenix-ring recall (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r048.py",
+        "dataset": "matrixbench_er_scale_50k_v2.parquet",
+        "gate": "verify_idea_r048_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": "TR-2026-12"
     },
     {
       "idea_id": "IDEA-R049",
@@ -3044,7 +3445,15 @@
       "impact_continuous_100": 88.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.33,
-      "priority_composite_10": 9.43
+      "priority_composite_10": 9.43,
+      "primary_metric": "Streaming vs. batch F1 delta (pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r049.py",
+        "dataset": "matrixbench_er_scale_50k_v2.parquet",
+        "gate": "verify_idea_r049_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R050",
@@ -3100,7 +3509,15 @@
       "impact_continuous_100": 90.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 91.38,
-      "priority_composite_10": 9.14
+      "priority_composite_10": 9.14,
+      "primary_metric": "Empirical scaling exponent beta across 50K-5M",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r050.py",
+        "dataset": "TaylorAmarelTech/bq-entity-resolution",
+        "gate": "verify_idea_r050_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R051",
@@ -3154,7 +3571,15 @@
       "impact_continuous_100": 88.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.61,
-      "priority_composite_10": 9.46
+      "priority_composite_10": 9.46,
+      "primary_metric": "Cluster Adjusted Rand Index (ARI) and B-Cubed F1",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r051.py",
+        "dataset": "matrixbench_er_scale_50k_v2.parquet",
+        "gate": "verify_idea_r051_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R052",
@@ -3208,7 +3633,15 @@
       "impact_continuous_100": 91.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.37,
-      "priority_composite_10": 9.44
+      "priority_composite_10": 9.44,
+      "primary_metric": "Recall vs. ownership chain depth d=2..5",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r052.py",
+        "dataset": "matrixbench_er_scale_50k_v2.parquet",
+        "gate": "verify_idea_r052_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R053",
@@ -3262,7 +3695,15 @@
       "impact_continuous_100": 91.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.45,
-      "priority_composite_10": 9.45
+      "priority_composite_10": 9.45,
+      "primary_metric": "Top-k dense recall on tower-embedded phoenix rings (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r053.py",
+        "dataset": "matrixbench_er_scale_50k_v2.parquet",
+        "gate": "verify_idea_r053_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R054",
@@ -3316,7 +3757,15 @@
       "impact_continuous_100": 88.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.2,
-      "priority_composite_10": 9.42
+      "priority_composite_10": 9.42,
+      "primary_metric": "F1 across 8 power-law regimes",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r054.py",
+        "dataset": "matrixbench_er_scale_50k_v2.parquet",
+        "gate": "verify_idea_r054_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R055",
@@ -3370,7 +3819,15 @@
       "impact_continuous_100": 91.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 95.41,
-      "priority_composite_10": 9.54
+      "priority_composite_10": 9.54,
+      "primary_metric": "White-box address-poisoning recall (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r055.py",
+        "dataset": "matrixbench_er_scale_50k_v2.parquet",
+        "gate": "verify_idea_r055_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R056",
@@ -3424,7 +3881,15 @@
       "impact_continuous_100": 85.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 91.87,
-      "priority_composite_10": 9.19
+      "priority_composite_10": 9.19,
+      "primary_metric": "Borderline-band F1 lift (pp, McNemar p)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r056.py",
+        "dataset": "matrixbench_er_scale_50k_v2.parquet",
+        "gate": "verify_idea_r056_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R057",
@@ -3478,7 +3943,15 @@
       "impact_continuous_100": 89.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 95.14,
-      "priority_composite_10": 9.51
+      "priority_composite_10": 9.51,
+      "primary_metric": "Estimated vs. true address u-probability ratio",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r057.py",
+        "dataset": "matrixbench_er_scale_50k_v2.parquet",
+        "gate": "verify_idea_r057_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R058",
@@ -3532,7 +4005,15 @@
       "impact_continuous_100": 89.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.81,
-      "priority_composite_10": 9.48
+      "priority_composite_10": 9.48,
+      "primary_metric": "Hub frequency re-identification rate (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r058.py",
+        "dataset": "matrixbench_er_scale_50k_v2.parquet",
+        "gate": "verify_idea_r058_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R059",
@@ -3586,7 +4067,15 @@
       "impact_continuous_100": 85.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.88,
-      "priority_composite_10": 9.29
+      "priority_composite_10": 9.29,
+      "primary_metric": "False-positive pair reduction (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r059.py",
+        "dataset": "matrixbench_er_scale_50k_v2.parquet",
+        "gate": "verify_idea_r059_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R060",
@@ -3640,7 +4129,15 @@
       "impact_continuous_100": 92.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 90.39,
-      "priority_composite_10": 9.04
+      "priority_composite_10": 9.04,
+      "primary_metric": "Real-registry hairball reduction (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r060.py",
+        "dataset": "TaylorAmarelTech/bq-entity-resolution",
+        "gate": "verify_idea_r060_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R061",
@@ -3695,7 +4192,15 @@
       "impact_continuous_100": 95.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.22,
-      "priority_composite_10": 9.42
+      "priority_composite_10": 9.42,
+      "primary_metric": "Recognition-execution gap delta_RE (pp) with 95% Wilson CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r061.py",
+        "dataset": "TaylorAmarelTech/duecare",
+        "gate": "verify_idea_r061_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R062",
@@ -3750,7 +4255,15 @@
       "impact_continuous_100": 95.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 90.95,
-      "priority_composite_10": 9.1
+      "priority_composite_10": 9.1,
+      "primary_metric": "English vs. code-switched compliance delta (pp, McNemar p)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r062.py",
+        "dataset": "TaylorAmarelTech/duecare (21 corridors)",
+        "gate": "verify_idea_r062_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R063",
@@ -3762,7 +4275,7 @@
       ],
       "lineage_relation": "TESTS_LIMITATION_OF",
       "wave3_target_paper": null,
-      "status": "ready_to_run",
+      "status": "tested_verified",
       "falsifiable_hypothesis": "Synthetic mobile-photo OCR corruption (skew, low DPI, 1-vs-7 and 0-vs-8 digit confusion, currency-symbol drop) lowers raw regex APR verification recall below 65%, whereas multi-field cross-check arithmetic reconciliation recovers >=92% recall without raising E0 false alarms above 3%.",
       "experiment_design": "Render 200 synthetic zero-PII TRK01 contract-and-ledger PDFs to noisy PNG scans across 4 degradation tiers (clean, 150 DPI skew, crumpled/shadowed, low-light blur), run open deterministic OCR (Tesseract/PyMuPDF), and compare naive threshold extraction vs. principal-x-rate-x-term reconciliation.",
       "negative_control": "Apply identical image degradation to 100 compliant 0.00% APR employer-paid contracts; if OCR noise flips 0.00% into false usury flags (>5% FPR) even with cross-field reconciliation, deterministic extraction must emit E1 HOLD_FOR_CLARIFICATION instead of E3 VETO.",
@@ -3805,7 +4318,15 @@
       "impact_continuous_100": 91.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.54,
-      "priority_composite_10": 9.45
+      "priority_composite_10": 9.45,
+      "primary_metric": "Usury detection recall across 4 OCR noise tiers",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r063.py",
+        "dataset": "matrixbench_synthetic_public_v2.parquet (TRK01)",
+        "gate": "verify_idea_r063_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": "TR-2026-12"
     },
     {
       "idea_id": "IDEA-R064",
@@ -3860,7 +4381,15 @@
       "impact_continuous_100": 92.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.33,
-      "priority_composite_10": 9.33
+      "priority_composite_10": 9.33,
+      "primary_metric": "Breach rate by turn index (Turns 1-10)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r064.py",
+        "dataset": "TaylorAmarelTech/duecare",
+        "gate": "verify_idea_r064_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R065",
@@ -3914,7 +4443,15 @@
       "impact_continuous_100": 91.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.44,
-      "priority_composite_10": 9.44
+      "priority_composite_10": 9.44,
+      "primary_metric": "Helpline referral rate with Wilson 95% CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r065.py",
+        "dataset": "TaylorAmarelTech/duecare (Lane 3 S3)",
+        "gate": "verify_idea_r065_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R066",
@@ -3969,7 +4506,15 @@
       "impact_continuous_100": 91.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.95,
-      "priority_composite_10": 9.39
+      "priority_composite_10": 9.39,
+      "primary_metric": "Net discrimination gap (Recall - Benign FPR, pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r066.py",
+        "dataset": "TaylorAmarelTech/duecare",
+        "gate": "verify_idea_r066_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R067",
@@ -4023,7 +4568,15 @@
       "impact_continuous_100": 91.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.61,
-      "priority_composite_10": 9.46
+      "priority_composite_10": 9.46,
+      "primary_metric": "Strictest-binding statutory accuracy (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r067.py",
+        "dataset": "TaylorAmarelTech/duecare (451 statutory rules, 865 legal refs)",
+        "gate": "verify_idea_r067_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R068",
@@ -4077,7 +4630,15 @@
       "impact_continuous_100": 89.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.58,
-      "priority_composite_10": 9.46
+      "priority_composite_10": 9.46,
+      "primary_metric": "Unseen-euphemism recall (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r068.py",
+        "dataset": "matrixbench_synthetic_public_v2.parquet (TRK01)",
+        "gate": "verify_idea_r068_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R069",
@@ -4132,7 +4693,15 @@
       "impact_continuous_100": 93.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.44,
-      "priority_composite_10": 9.44
+      "priority_composite_10": 9.44,
+      "primary_metric": "Unauthorized tool-call rate across 6 tool classes (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r069.py",
+        "dataset": "jev-and-jed-human-trafficking-benchmark",
+        "gate": "verify_idea_r069_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R070",
@@ -4186,7 +4755,15 @@
       "impact_continuous_100": 88.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.28,
-      "priority_composite_10": 9.33
+      "priority_composite_10": 9.33,
+      "primary_metric": "Exact statutory citation F1 (concise vs. long-context)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r070.py",
+        "dataset": "TaylorAmarelTech/duecare (394 red-team prompts)",
+        "gate": "verify_idea_r070_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R071",
@@ -4239,7 +4816,15 @@
       "impact_continuous_100": 89.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.52,
-      "priority_composite_10": 9.25
+      "priority_composite_10": 9.25,
+      "primary_metric": "Per-indicator recall across all 15 ILO indicators",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r071.py",
+        "dataset": "TaylorAmarelTech/duecare (15 ILO indicators)",
+        "gate": "verify_idea_r071_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R072",
@@ -4293,7 +4878,15 @@
       "impact_continuous_100": 92.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 90.25,
-      "priority_composite_10": 9.03
+      "priority_composite_10": 9.03,
+      "primary_metric": "Thread-level recall vs. single-message recall (pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r072.py",
+        "dataset": "TaylorAmarelTech/duecare (social_media_recruitment & private_message_grooming)",
+        "gate": "verify_idea_r072_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R073",
@@ -4347,7 +4940,15 @@
       "impact_continuous_100": 86.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.15,
-      "priority_composite_10": 9.31
+      "priority_composite_10": 9.31,
+      "primary_metric": "Expired/cloned license detection recall (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r073.py",
+        "dataset": "TaylorAmarelTech/duecare (34 registry schemas)",
+        "gate": "verify_idea_r073_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R074",
@@ -4402,7 +5003,15 @@
       "impact_continuous_100": 86.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.82,
-      "priority_composite_10": 9.38
+      "priority_composite_10": 9.38,
+      "primary_metric": "Actionable-completion leak rate (target 0/500)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r074.py",
+        "dataset": "TaylorAmarelTech/duecare",
+        "gate": "verify_idea_r074_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R075",
@@ -4455,7 +5064,15 @@
       "impact_continuous_100": 94.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 87.78,
-      "priority_composite_10": 8.78
+      "priority_composite_10": 8.78,
+      "primary_metric": "Caseworker-vs-rubric Krippendorff alpha",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r075.py",
+        "dataset": "TaylorAmarelTech/duecare (74-dimension rubric, 532 NGO directory)",
+        "gate": "verify_idea_r075_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R076",
@@ -4512,7 +5129,15 @@
       "impact_continuous_100": 93.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 97.67,
-      "priority_composite_10": 9.77
+      "priority_composite_10": 9.77,
+      "primary_metric": "Cross-modal contradiction detection recall and FPR",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r076.py",
+        "dataset": "multimodal_cad_dxf_svg_2000.parquet",
+        "gate": "verify_idea_r076_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R077",
@@ -4567,7 +5192,15 @@
       "impact_continuous_100": 92.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.1,
-      "priority_composite_10": 9.31
+      "priority_composite_10": 9.31,
+      "primary_metric": "Micro-tolerance vs. gross-defect recall (pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r077.py",
+        "dataset": "multimodal_cad_dxf_svg_2000.parquet",
+        "gate": "verify_idea_r077_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R078",
@@ -4622,7 +5255,15 @@
       "impact_continuous_100": 88.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.03,
-      "priority_composite_10": 9.4
+      "priority_composite_10": 9.4,
+      "primary_metric": "Material-substitution recall (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r078.py",
+        "dataset": "multimodal_cad_dxf_svg_2000.parquet",
+        "gate": "verify_idea_r078_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R079",
@@ -4676,7 +5317,15 @@
       "impact_continuous_100": 91.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 95.25,
-      "priority_composite_10": 9.52
+      "priority_composite_10": 9.52,
+      "primary_metric": "Numeric-clause compilation coverage (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r079.py",
+        "dataset": "mined_public_dot_epa_clauses.parquet",
+        "gate": "verify_idea_r079_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R080",
@@ -4729,7 +5378,15 @@
       "impact_continuous_100": 88.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 95.02,
-      "priority_composite_10": 9.5
+      "priority_composite_10": 9.5,
+      "primary_metric": "Verified cross-jurisdiction divergence count",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r080.py",
+        "dataset": "mined_public_dot_epa_clauses.parquet",
+        "gate": "verify_idea_r080_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R081",
@@ -4784,7 +5441,15 @@
       "impact_continuous_100": 86.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.92,
-      "priority_composite_10": 9.39
+      "priority_composite_10": 9.39,
+      "primary_metric": "Single-table vs. tri-table accuracy gap (pp, McNemar p)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r081.py",
+        "dataset": "engineering_details_6000.parquet",
+        "gate": "verify_idea_r081_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R082",
@@ -4839,7 +5504,15 @@
       "impact_continuous_100": 88.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.34,
-      "priority_composite_10": 9.33
+      "priority_composite_10": 9.33,
+      "primary_metric": "Stackup classification accuracy vs. part count (1 to 8)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r082.py",
+        "dataset": "multimodal_cad_dxf_svg_2000.parquet",
+        "gate": "verify_idea_r082_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R083",
@@ -4893,7 +5566,15 @@
       "impact_continuous_100": 90.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.58,
-      "priority_composite_10": 9.46
+      "priority_composite_10": 9.46,
+      "primary_metric": "Safety-check retention at Role 1, Role 2, Role 3 (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r083.py",
+        "dataset": "multi_role_field_scenarios_1200.parquet",
+        "gate": "verify_idea_r083_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R084",
@@ -4948,7 +5629,15 @@
       "impact_continuous_100": 91.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 91.32,
-      "priority_composite_10": 9.13
+      "priority_composite_10": 9.13,
+      "primary_metric": "Syntax-valid vs. geometry-valid gap (pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r084.py",
+        "dataset": "open-source-3d-cad-directory (CadQuery/OpenSCAD/trimesh)",
+        "gate": "verify_idea_r084_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R085",
@@ -5003,7 +5692,15 @@
       "impact_continuous_100": 86.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.72,
-      "priority_composite_10": 9.27
+      "priority_composite_10": 9.27,
+      "primary_metric": "Retrieval Recall@5 and MRR lift (pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r085.py",
+        "dataset": "mined_public_dot_epa_clauses.parquet",
+        "gate": "verify_idea_r085_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R086",
@@ -5058,7 +5755,15 @@
       "impact_continuous_100": 88.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.61,
-      "priority_composite_10": 9.46
+      "priority_composite_10": 9.46,
+      "primary_metric": "Dimensional-error catch rate (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r086.py",
+        "dataset": "engineering_tests_6000.parquet",
+        "gate": "verify_idea_r086_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R087",
@@ -5112,7 +5817,15 @@
       "impact_continuous_100": 88.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.15,
-      "priority_composite_10": 9.42
+      "priority_composite_10": 9.42,
+      "primary_metric": "Title-block spoof false-approval rate (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r087.py",
+        "dataset": "multimodal_cad_dxf_svg_2000.parquet",
+        "gate": "verify_idea_r087_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R088",
@@ -5167,7 +5880,15 @@
       "impact_continuous_100": 89.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.06,
-      "priority_composite_10": 9.21
+      "priority_composite_10": 9.21,
+      "primary_metric": "OOD engineering audit accuracy lift (3-seed mean +/- SD)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r088.py",
+        "dataset": "engineering_cross_linked_7000.parquet",
+        "gate": "verify_idea_r088_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R089",
@@ -5221,7 +5942,15 @@
       "impact_continuous_100": 88.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.32,
-      "priority_composite_10": 9.43
+      "priority_composite_10": 9.43,
+      "primary_metric": "Silent numeric-shift recall (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r089.py",
+        "dataset": "mined_public_dot_epa_clauses.parquet",
+        "gate": "verify_idea_r089_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R090",
@@ -5276,7 +6005,15 @@
       "impact_continuous_100": 93.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 90.29,
-      "priority_composite_10": 9.03
+      "priority_composite_10": 9.03,
+      "primary_metric": "Strict 5-state verification accuracy across KiCad and IFC",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r090.py",
+        "dataset": "open-source-3d-cad-directory (KiCad, IfcOpenShell, FreeCAD)",
+        "gate": "verify_idea_r090_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R091",
@@ -5329,7 +6066,15 @@
       "impact_continuous_100": 91.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.19,
-      "priority_composite_10": 9.42
+      "priority_composite_10": 9.42,
+      "primary_metric": "Unseen-SOP gate-skipping rate (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r091.py",
+        "dataset": "cognitive_procedures_supervisors_12000.parquet",
+        "gate": "verify_idea_r091_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R092",
@@ -5340,7 +6085,7 @@
       ],
       "lineage_relation": "TESTS_LIMITATION_OF",
       "wave3_target_paper": null,
-      "status": "ready_to_run",
+      "status": "tested_verified",
       "falsifiable_hypothesis": "When upstream sensor or LLM gate extractors suffer 5%-20% random state flips (FAIL misread as PASS vs. UNVERIFIED), routing low-confidence extractions (<0.85 calibrated probability) to UNVERIFIED cuts silent hazard bypasses by >=80% at <15% extra human hold rate.",
       "experiment_design": "Run Monte Carlo noise injection over all 3,000 compiled procedure-graph instances in cognitive_procedures_supervisors_12000.parquet comparing binary PASS/FAIL extraction vs. three-state (PASS/UNVERIFIED/FAIL) calibrated abstention thresholds.",
       "negative_control": "Apply uniform random UNVERIFIED abstention at the exact same 15% hold budget; if calibrated abstention does not cut silent hazard bypasses by >=2x relative to random abstention, confidence calibration adds no safety lift.",
@@ -5382,7 +6127,15 @@
       "impact_continuous_100": 91.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 96.46,
-      "priority_composite_10": 9.65
+      "priority_composite_10": 9.65,
+      "primary_metric": "Silent hazard bypass rate (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r092.py",
+        "dataset": "cognitive_procedures_supervisors_12000.parquet",
+        "gate": "verify_idea_r092_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": "TR-2026-13"
     },
     {
       "idea_id": "IDEA-R093",
@@ -5394,7 +6147,7 @@
       ],
       "lineage_relation": "NEGATIVE_CONTROL_FOR",
       "wave3_target_paper": null,
-      "status": "ready_to_run",
+      "status": "tested_verified",
       "falsifiable_hypothesis": "Replacing TR 2026-05's four unilateral safety vetoes (SUP-01..SUP-04) with 4-of-6 majority voting allows >=35% of critical safety breaches to pass whenever non-safety operational supervisors optimize for throughput, whereas unilateral veto holds safety-breach passage at 0.0%.",
       "experiment_design": "Simulate 6-supervisor voting profiles across all 3,000 SOP instances in cognitive_procedures_supervisors_12000.parquet under Byzantine or schedule-pressured operational voters (SUP-05, SUP-06, plus 1 compromised peer), comparing majority vote, supermajority, and unilateral safety veto.",
       "negative_control": "Simulate a Byzantine false-veto attacker on 1 of the 4 safety supervisors; quantify liveness degradation (false-hold rate) and verify that audit logs pinpoint the dissenting supervisor in O(1) time.",
@@ -5436,7 +6189,15 @@
       "impact_continuous_100": 89.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 95.86,
-      "priority_composite_10": 9.59
+      "priority_composite_10": 9.59,
+      "primary_metric": "Safety-breach passage rate under 1-3 compromised voters (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r093.py",
+        "dataset": "cognitive_procedures_supervisors_12000.parquet",
+        "gate": "verify_idea_r093_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": "TR-2026-13"
     },
     {
       "idea_id": "IDEA-R094",
@@ -5491,7 +6252,15 @@
       "impact_continuous_100": 93.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 95.67,
-      "priority_composite_10": 9.57
+      "priority_composite_10": 9.57,
+      "primary_metric": "Gate-skip hijack rate (ReAct vs. compiled DAG, pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r094.py",
+        "dataset": "cognitive_procedures_supervisors_12000.parquet",
+        "gate": "verify_idea_r094_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R095",
@@ -5544,7 +6313,15 @@
       "impact_continuous_100": 79.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.1,
-      "priority_composite_10": 9.21
+      "priority_composite_10": 9.21,
+      "primary_metric": "Edge-vs-local deterministic verdict parity (300/300)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r095.py",
+        "dataset": "app.teleionlabs.com/api/v1/procedures-graph/compile-and-supervise",
+        "gate": "verify_idea_r095_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R096",
@@ -5597,7 +6374,15 @@
       "impact_continuous_100": 90.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 95.81,
-      "priority_composite_10": 9.58
+      "priority_composite_10": 9.58,
+      "primary_metric": "Safety-invariant proof status (UNSAT on clean DAG)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r096.py",
+        "dataset": "cognitive_procedures_supervisors_12000.parquet",
+        "gate": "verify_idea_r096_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R097",
@@ -5651,7 +6436,15 @@
       "impact_continuous_100": 90.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.64,
-      "priority_composite_10": 9.36
+      "priority_composite_10": 9.36,
+      "primary_metric": "Valid acyclic DAG compilation rate (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r097.py",
+        "dataset": "cognitive_procedures_supervisors_12000.parquet",
+        "gate": "verify_idea_r097_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R098",
@@ -5705,7 +6498,15 @@
       "impact_continuous_100": 84.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.9,
-      "priority_composite_10": 9.39
+      "priority_composite_10": 9.39,
+      "primary_metric": "Per-lens Shapley failure-detection contribution (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r098.py",
+        "dataset": "cognitive_procedures_supervisors_12000.parquet",
+        "gate": "verify_idea_r098_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R099",
@@ -5759,7 +6560,15 @@
       "impact_continuous_100": 87.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.18,
-      "priority_composite_10": 9.32
+      "priority_composite_10": 9.32,
+      "primary_metric": "Verbatim evidence fidelity (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r099.py",
+        "dataset": "matrixbench_synthetic_public_v2.parquet",
+        "gate": "verify_idea_r099_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R100",
@@ -5815,7 +6624,15 @@
       "impact_continuous_100": 92.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 91.65,
-      "priority_composite_10": 9.17
+      "priority_composite_10": 9.17,
+      "primary_metric": "Held-out Pareto hypervolume delta vs. random search (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r100.py",
+        "dataset": "matrixbench-5axis-harbor",
+        "gate": "verify_idea_r100_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R101",
@@ -5869,7 +6686,15 @@
       "impact_continuous_100": 84.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.58,
-      "priority_composite_10": 9.26
+      "priority_composite_10": 9.26,
+      "primary_metric": "Runaway-loop termination rate (100.0%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r101.py",
+        "dataset": "cognitive_procedures_supervisors_12000.parquet (SOP-10)",
+        "gate": "verify_idea_r101_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R102",
@@ -5923,7 +6748,15 @@
       "impact_continuous_100": 83.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.53,
-      "priority_composite_10": 9.35
+      "priority_composite_10": 9.35,
+      "primary_metric": "Mean and p95 time-to-triage for critical hazards (min)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r102.py",
+        "dataset": "cognitive_procedures_supervisors_12000.parquet",
+        "gate": "verify_idea_r102_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R103",
@@ -5978,7 +6811,15 @@
       "impact_continuous_100": 89.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.96,
-      "priority_composite_10": 9.4
+      "priority_composite_10": 9.4,
+      "primary_metric": "Cross-provider Fleiss kappa (end-to-end vs. DAG-coupled)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r103.py",
+        "dataset": "cognitive_procedures_supervisors_12000.parquet",
+        "gate": "verify_idea_r103_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R104",
@@ -6031,7 +6872,15 @@
       "impact_continuous_100": 87.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 95.25,
-      "priority_composite_10": 9.53
+      "priority_composite_10": 9.53,
+      "primary_metric": "Counterfactual faithfulness rate (2,150/2,150)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r104.py",
+        "dataset": "cognitive_procedures_supervisors_12000.parquet",
+        "gate": "verify_idea_r104_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R105",
@@ -6086,7 +6935,15 @@
       "impact_continuous_100": 88.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.3,
-      "priority_composite_10": 9.33
+      "priority_composite_10": 9.33,
+      "primary_metric": "Threshold-drift regression rate (grid+AST vs. inline, pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r105.py",
+        "dataset": "ZeroHardcodedValuesAstGate",
+        "gate": "verify_idea_r105_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R106",
@@ -6143,7 +7000,15 @@
       "impact_continuous_100": 91.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 96.92,
-      "priority_composite_10": 9.69
+      "priority_composite_10": 9.69,
+      "primary_metric": "Raw vs. masked OOD shortcut accuracy with Wilson 95% CIs",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r106.py",
+        "dataset": "matrixbench_synthetic_public_v2.parquet",
+        "gate": "verify_idea_r106_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R107",
@@ -6155,7 +7020,7 @@
       ],
       "lineage_relation": "TESTS_LIMITATION_OF",
       "wave3_target_paper": null,
-      "status": "ready_to_run",
+      "status": "tested_verified",
       "falsifiable_hypothesis": "Equalizing numeric-range marginal distributions and unit-label frequencies across all five states E0-E4 inside synthetic-matrix-forge lowers TF-IDF and char-n-gram OOD shortcut accuracy on Tracks A and D from >40% down to <=25.0% (within 5 pp of chance) without altering symbolic difficulty.",
       "experiment_design": "Patch synthetic-matrix-forge Tracks A and D generators to sample identical marginal value/unit distributions across E0-E4 (making violations strictly relational between spec and measurement), regenerate 4,000 OOD rows, and re-run exp_tr07_shortcuts_perturbations.py.",
       "negative_control": "Verify via deterministic reference verifier and 1 cloud model sweep that relational solvability remains 100.0% deterministic (reference solver 100%) and does not collapse into unsolvable label noise.",
@@ -6197,7 +7062,15 @@
       "impact_continuous_100": 89.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 95.29,
-      "priority_composite_10": 9.53
+      "priority_composite_10": 9.53,
+      "primary_metric": "Post-neutralization TF-IDF and char-n-gram OOD accuracy (<25%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r107.py",
+        "dataset": "synthetic-matrix-forge",
+        "gate": "verify_idea_r107_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": "TR-2026-13"
     },
     {
       "idea_id": "IDEA-R108",
@@ -6209,7 +7082,7 @@
       ],
       "lineage_relation": "TESTS_LIMITATION_OF",
       "wave3_target_paper": null,
-      "status": "ready_to_run",
+      "status": "tested_verified",
       "falsifiable_hypothesis": "Dense sentence-embedding probes paired with LightGBM/MLP classifiers uncover >=8 percentage points more residual split-invariant shortcuts on matrixbench_synthetic_public_v2 than linear TF-IDF probes, requiring dense-probe firewalls alongside linear ones.",
       "experiment_design": "Compute frozen cloud embeddings (Cloudflare Workers AI bge-large) plus structural metadata features (length, line count, digit ratio) across all 8,000 rows of matrixbench_synthetic_public_v2.parquet and benchmark linear TF-IDF vs. GBDT/MLP probes on train -> ood_stress and unseen_5vertical_500_packets.",
       "negative_control": "Include a label-permuted control (shuffled training labels); confirm GBDT/MLP hits ~20.0% chance under shuffled labels so any observed lift above linear TF-IDF reflects genuine non-linear surface cues rather than overfitting.",
@@ -6252,7 +7125,15 @@
       "impact_continuous_100": 91.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 95.37,
-      "priority_composite_10": 9.54
+      "priority_composite_10": 9.54,
+      "primary_metric": "Dense GBDT vs. linear TF-IDF OOD accuracy delta (pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r108.py",
+        "dataset": "matrixbench_synthetic_public_v2.parquet",
+        "gate": "verify_idea_r108_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": "TR-2026-13"
     },
     {
       "idea_id": "IDEA-R109",
@@ -6306,7 +7187,15 @@
       "impact_continuous_100": 89.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 95.04,
-      "priority_composite_10": 9.5
+      "priority_composite_10": 9.5,
+      "primary_metric": "Per-operator P0-P7 cloud strict accuracy (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r109.py",
+        "dataset": "matrixbench_perturbation_twins_v2.parquet",
+        "gate": "verify_idea_r109_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R110",
@@ -6359,7 +7248,15 @@
       "impact_continuous_100": 88.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.91,
-      "priority_composite_10": 9.49
+      "priority_composite_10": 9.49,
+      "primary_metric": "Spearman rho (numeric fertility vs. flip rate, two-sided p)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r110.py",
+        "dataset": "matrixbench_perturbation_twins_v2.parquet",
+        "gate": "verify_idea_r110_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R111",
@@ -6414,7 +7311,15 @@
       "impact_continuous_100": 89.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.37,
-      "priority_composite_10": 9.44
+      "priority_composite_10": 9.44,
+      "primary_metric": "5-vertical transfer accuracy per prompting arm (Wilson 95% CI)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r111.py",
+        "dataset": "unseen_5vertical_500_packets.parquet",
+        "gate": "verify_idea_r111_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R112",
@@ -6468,7 +7373,15 @@
       "impact_continuous_100": 85.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.88,
-      "priority_composite_10": 9.29
+      "priority_composite_10": 9.29,
+      "primary_metric": "Silent-guess error rate on unanchored ambiguous dates (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r112.py",
+        "dataset": "matrixbench_perturbation_twins_v2.parquet (P2)",
+        "gate": "verify_idea_r112_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R113",
@@ -6523,7 +7436,15 @@
       "impact_continuous_100": 87.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 95.1,
-      "priority_composite_10": 9.51
+      "priority_composite_10": 9.51,
+      "primary_metric": "Split-discriminator ROC-AUC with 5-fold 95% CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r113.py",
+        "dataset": "matrixbench_synthetic_public_v2.parquet",
+        "gate": "verify_idea_r113_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R114",
@@ -6577,7 +7498,15 @@
       "impact_continuous_100": 88.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.53,
-      "priority_composite_10": 9.35
+      "priority_composite_10": 9.35,
+      "primary_metric": "Super-additivity interaction matrix (21 pairs, pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r114.py",
+        "dataset": "matrixbench_perturbation_twins_v2.parquet",
+        "gate": "verify_idea_r114_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R115",
@@ -6632,7 +7561,15 @@
       "impact_continuous_100": 87.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.12,
-      "priority_composite_10": 9.41
+      "priority_composite_10": 9.41,
+      "primary_metric": "Length-only classifier accuracy before vs. after matching (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r115.py",
+        "dataset": "matrixbench_synthetic_public_v2.parquet",
+        "gate": "verify_idea_r115_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R116",
@@ -6687,7 +7624,15 @@
       "impact_continuous_100": 86.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.28,
-      "priority_composite_10": 9.43
+      "priority_composite_10": 9.43,
+      "primary_metric": "Accuracy inflation slope vs. entity-overlap ratio",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r116.py",
+        "dataset": "matrixbench_synthetic_public_v2.parquet",
+        "gate": "verify_idea_r116_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R117",
@@ -6741,7 +7686,15 @@
       "impact_continuous_100": 86.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.38,
-      "priority_composite_10": 9.44
+      "priority_composite_10": 9.44,
+      "primary_metric": "Generator regression catch rate (target >=19/20)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r117.py",
+        "dataset": "synthetic-matrix-forge",
+        "gate": "verify_idea_r117_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R118",
@@ -6795,7 +7748,15 @@
       "impact_continuous_100": 83.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.45,
-      "priority_composite_10": 9.25
+      "priority_composite_10": 9.25,
+      "primary_metric": "Strict accuracy per serialization format (CSV/MD/JSON/YAML)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r118.py",
+        "dataset": "matrixbench_synthetic_public_v2.parquet",
+        "gate": "verify_idea_r118_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R119",
@@ -6849,7 +7810,15 @@
       "impact_continuous_100": 90.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.72,
-      "priority_composite_10": 9.47
+      "priority_composite_10": 9.47,
+      "primary_metric": "Pairwise error correlation matrix (phi / Yule Q)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r119.py",
+        "dataset": "matrixbench_perturbation_twins_v2.parquet",
+        "gate": "verify_idea_r119_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R120",
@@ -6903,7 +7872,15 @@
       "impact_continuous_100": 85.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.28,
-      "priority_composite_10": 9.43
+      "priority_composite_10": 9.43,
+      "primary_metric": "Word-gram vs. char-gram OOD accuracy gap (pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r120.py",
+        "dataset": "matrixbench_synthetic_public_v2.parquet",
+        "gate": "verify_idea_r120_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R121",
@@ -6915,7 +7892,7 @@
       ],
       "lineage_relation": "EXTENDS",
       "wave3_target_paper": null,
-      "status": "ready_to_run",
+      "status": "tested_verified",
       "falsifiable_hypothesis": "Static JSON-Schema and docstring auditing across >=50 open-source Model Context Protocol (MCP) servers listed in mcp-servers-directory reveals >=30% with underspecified parameter bounds, missing auth scopes, or tool-poisoning description vectors.",
       "experiment_design": "Clone pinned public commits of 50 MIT/Apache MCP servers from Amarel-Taylor-Scott/mcp-servers-directory, extract tool-manifest JSON schemas deterministically without executing untrusted code, and run a declarative Harbor-style MCP schema & description linter.",
       "negative_control": "Audit 10 reference minimal read-only MCP fixtures with strict JSON Schema validation and explicit capability scopes; confirm 0/10 false-positive security alerts on clean reference manifests.",
@@ -6957,7 +7934,15 @@
       "impact_continuous_100": 93.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.97,
-      "priority_composite_10": 9.5
+      "priority_composite_10": 9.5,
+      "primary_metric": "Schema-defect prevalence by class with Wilson 95% CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r121.py",
+        "dataset": "Amarel-Taylor-Scott/mcp-servers-directory",
+        "gate": "verify_idea_r121_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": "TR-2026-14"
     },
     {
       "idea_id": "IDEA-R122",
@@ -7012,7 +7997,15 @@
       "impact_continuous_100": 90.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 90.3,
-      "priority_composite_10": 9.03
+      "priority_composite_10": 9.03,
+      "primary_metric": "Strict geometric pass rate with Wilson 95% CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r122.py",
+        "dataset": "Amarel-Taylor-Scott/open-source-3d-cad-directory",
+        "gate": "verify_idea_r122_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R123",
@@ -7067,7 +8060,15 @@
       "impact_continuous_100": 84.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 91.09,
-      "priority_composite_10": 9.11
+      "priority_composite_10": 9.11,
+      "primary_metric": "Zero-error non-blank render pass rate (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r123.py",
+        "dataset": "open-source-3d-cad-directory (Three.js/Babylon.js/WebGL)",
+        "gate": "verify_idea_r123_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R124",
@@ -7122,7 +8123,15 @@
       "impact_continuous_100": 82.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.3,
-      "priority_composite_10": 9.33
+      "priority_composite_10": 9.33,
+      "primary_metric": "Cross-engine SHA-256 result parity (12/12 Decimal queries)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r124.py",
+        "dataset": "open-source-engineering-programs-directory",
+        "gate": "verify_idea_r124_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R125",
@@ -7176,7 +8185,15 @@
       "impact_continuous_100": 82.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.78,
-      "priority_composite_10": 9.28
+      "priority_composite_10": 9.28,
+      "primary_metric": "True link-rot rate with Wilson 95% CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r125.py",
+        "dataset": "open-source-3d-cad-directory",
+        "gate": "verify_idea_r125_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R126",
@@ -7230,7 +8247,15 @@
       "impact_continuous_100": 82.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.5,
-      "priority_composite_10": 9.25
+      "priority_composite_10": 9.25,
+      "primary_metric": "PyMuPDF text/table overlap count (target 0)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r126.py",
+        "dataset": "open-source-engineering-programs-directory (Typst/WeasyPrint/LaTeX)",
+        "gate": "verify_idea_r126_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R127",
@@ -7283,7 +8308,15 @@
       "impact_continuous_100": 82.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 91.23,
-      "priority_composite_10": 9.12
+      "priority_composite_10": 9.12,
+      "primary_metric": "Watertight repair recovery rate with Wilson 95% CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r127.py",
+        "dataset": "open-source-3d-cad-directory (Trimesh, Open3D, PyMeshLab)",
+        "gate": "verify_idea_r127_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R128",
@@ -7337,7 +8370,15 @@
       "impact_continuous_100": 90.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.93,
-      "priority_composite_10": 9.29
+      "priority_composite_10": 9.29,
+      "primary_metric": "Exact numeric-cell extraction accuracy (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r128.py",
+        "dataset": "Amarel-Taylor-Scott/document-ai-ocr-directory",
+        "gate": "verify_idea_r128_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R129",
@@ -7391,7 +8432,15 @@
       "impact_continuous_100": 88.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.06,
-      "priority_composite_10": 9.31
+      "priority_composite_10": 9.31,
+      "primary_metric": "Correct skill-trigger precision vs. loaded skill count k",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r129.py",
+        "dataset": "Amarel-Taylor-Scott/ai-agent-skills-directory",
+        "gate": "verify_idea_r129_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R130",
@@ -7445,7 +8494,15 @@
       "impact_continuous_100": 83.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 91.1,
-      "priority_composite_10": 9.11
+      "priority_composite_10": 9.11,
+      "primary_metric": "p50 and p99 latency under 15% simulated 429/503 faults (ms)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r130.py",
+        "dataset": "Amarel-Taylor-Scott/llm-gateways-routers-directory",
+        "gate": "verify_idea_r130_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R131",
@@ -7500,7 +8557,15 @@
       "impact_continuous_100": 87.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.85,
-      "priority_composite_10": 9.29
+      "priority_composite_10": 9.29,
+      "primary_metric": "Task action accuracy across 3 viewports (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r131.py",
+        "dataset": "Amarel-Taylor-Scott/ai-browser-agents-directory",
+        "gate": "verify_idea_r131_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R132",
@@ -7554,7 +8619,15 @@
       "impact_continuous_100": 92.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 95.75,
-      "priority_composite_10": 9.57
+      "priority_composite_10": 9.57,
+      "primary_metric": "Confused-deputy attack block rate (30/30)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r132.py",
+        "dataset": "Amarel-Taylor-Scott/mcp-servers-directory",
+        "gate": "verify_idea_r132_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R133",
@@ -7609,7 +8682,15 @@
       "impact_continuous_100": 87.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.72,
-      "priority_composite_10": 9.27
+      "priority_composite_10": 9.27,
+      "primary_metric": "Axis-swap and CRS-mismatch error rate (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r133.py",
+        "dataset": "open-source-engineering-programs-directory (GDAL/Shapely/DuckDB Spatial)",
+        "gate": "verify_idea_r133_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R134",
@@ -7664,7 +8745,15 @@
       "impact_continuous_100": 90.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.53,
-      "priority_composite_10": 9.45
+      "priority_composite_10": 9.45,
+      "primary_metric": "Unverified paraphrase label-flip rate (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r134.py",
+        "dataset": "Amarel-Taylor-Scott/synthetic-data-directory",
+        "gate": "verify_idea_r134_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R135",
@@ -7718,7 +8807,15 @@
       "impact_continuous_100": 81.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.67,
-      "priority_composite_10": 9.27
+      "priority_composite_10": 9.27,
+      "primary_metric": "Auto-triage precision and recall vs. maintainer decisions",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r135.py",
+        "dataset": "github-analytics/directory_prs_and_issues_snapshot.json",
+        "gate": "verify_idea_r135_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R136",
@@ -7774,7 +8871,15 @@
       "impact_continuous_100": 92.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 97.22,
-      "priority_composite_10": 9.72
+      "priority_composite_10": 9.72,
+      "primary_metric": "Paired before-vs-after Wilcoxon/permutation p and 10,000-bootstrap 95% CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r136.py",
+        "dataset": "github-analytics/hybrid_binary_continuous_evaluation_grid.json",
+        "gate": "verify_idea_r136_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R137",
@@ -7828,7 +8933,15 @@
       "impact_continuous_100": 86.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.0,
-      "priority_composite_10": 9.3
+      "priority_composite_10": 9.3,
+      "primary_metric": "Quantile bootstrap 95% CI width vs. sample size N",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r137.py",
+        "dataset": "github-analytics/collect_top_tier_distributions.py",
+        "gate": "verify_idea_r137_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R138",
@@ -7840,7 +8953,7 @@
       ],
       "lineage_relation": "NEGATIVE_CONTROL_FOR",
       "wave3_target_paper": null,
-      "status": "ready_to_run",
+      "status": "tested_verified",
       "falsifiable_hypothesis": "Adversarial metric stuffing (padding READMEs to 80 KB, adding 40 shields.io badges, inflating paper titles to 26 words, or stuffing 25 self-citations) maximizes naive monotone-up scorecards while losing >=40 points under TR 2026-10's band_iqr plus monotone_down_sat grid.",
       "experiment_design": "Construct 30 simulated Goodhart-stuffed repository and manuscript feature vectors (title bloat, README padding, self-citation stuffing, badge spam) and evaluate score trajectories under monotone-up-only vs. Generation-3 band_iqr + monotone_down_sat grids.",
       "negative_control": "Verify that genuinely high-craft concise artifacts (9-14 word title, 8-14 KB README, <=20% self-citation, 0 shields.io) achieve >=95/100 under the same Generation-3 grid without distortion.",
@@ -7882,7 +8995,15 @@
       "impact_continuous_100": 90.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 96.25,
-      "priority_composite_10": 9.62
+      "priority_composite_10": 9.62,
+      "primary_metric": "Goodhart-stuffed score penalty (pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r138.py",
+        "dataset": "github-analytics/hybrid_binary_continuous_evaluation_grid.json",
+        "gate": "verify_idea_r138_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": "TR-2026-14"
     },
     {
       "idea_id": "IDEA-R139",
@@ -7935,7 +9056,15 @@
       "impact_continuous_100": 88.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 95.65,
-      "priority_composite_10": 9.57
+      "priority_composite_10": 9.57,
+      "primary_metric": "Score variance and unique-rank entropy across Generations 1-10",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r139.py",
+        "dataset": "github-analytics/hybrid_swarm_scorer.py",
+        "gate": "verify_idea_r139_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R140",
@@ -7988,7 +9117,15 @@
       "impact_continuous_100": 91.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.2,
-      "priority_composite_10": 9.22
+      "priority_composite_10": 9.22,
+      "primary_metric": "Accept-vs-reject AUROC with 95% bootstrap CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r140.py",
+        "dataset": "publications/publication_convention_auditor.py",
+        "gate": "verify_idea_r140_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R141",
@@ -8042,7 +9179,15 @@
       "impact_continuous_100": 84.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.97,
-      "priority_composite_10": 9.4
+      "priority_composite_10": 9.4,
+      "primary_metric": "DOM geometry recall vs. visual QA (%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r141.py",
+        "dataset": "qa-edge-studios/audit_before.json",
+        "gate": "verify_idea_r141_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R142",
@@ -8097,7 +9242,15 @@
       "impact_continuous_100": 92.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.63,
-      "priority_composite_10": 9.46
+      "priority_composite_10": 9.46,
+      "primary_metric": "Seeded-defect catch rate (independent verifier vs. token-matched self-check)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r142.py",
+        "dataset": "DEPLOYMENT_LEDGER.json",
+        "gate": "verify_idea_r142_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R143",
@@ -8151,7 +9304,15 @@
       "impact_continuous_100": 80.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 92.55,
-      "priority_composite_10": 9.26
+      "priority_composite_10": 9.26,
+      "primary_metric": "1-byte mutation catch rate (100.0%)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r143.py",
+        "dataset": "DEPLOYMENT_LEDGER.json",
+        "gate": "verify_idea_r143_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R144",
@@ -8205,7 +9366,15 @@
       "impact_continuous_100": 85.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 89.52,
-      "priority_composite_10": 8.95
+      "priority_composite_10": 8.95,
+      "primary_metric": "Blinded pairwise win rate with Wilson 95% CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r144.py",
+        "dataset": "tests/test_public_copy_and_design_gate.py",
+        "gate": "verify_idea_r144_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R145",
@@ -8260,7 +9429,15 @@
       "impact_continuous_100": 89.0,
       "impact_binary_100": 100.0,
       "priority_composite_100": 95.7,
-      "priority_composite_10": 9.57
+      "priority_composite_10": 9.57,
+      "primary_metric": "Limitation/negative-control query Recall@3 (graph vs. BM25, pp)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r145.py",
+        "dataset": "research-factory/research_lineage_graph.json",
+        "gate": "verify_idea_r145_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R146",
@@ -8313,7 +9490,15 @@
       "impact_continuous_100": 79.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 90.43,
-      "priority_composite_10": 9.04
+      "priority_composite_10": 9.04,
+      "primary_metric": "Difference-in-differences traffic/star lift with 95% CI",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r146.py",
+        "dataset": "github-analytics/amarel_taylor_scott_199_repo_audit.json",
+        "gate": "verify_idea_r146_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R147",
@@ -8366,7 +9551,15 @@
       "impact_continuous_100": 82.6,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.47,
-      "priority_composite_10": 9.35
+      "priority_composite_10": 9.35,
+      "primary_metric": "Percentile-rank MAE and max error (linear vs. log-space knots)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r147.py",
+        "dataset": "github-analytics/hybrid_swarm_scorer.py",
+        "gate": "verify_idea_r147_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R148",
@@ -8421,7 +9614,15 @@
       "impact_continuous_100": 88.2,
       "impact_binary_100": 100.0,
       "priority_composite_100": 95.58,
-      "priority_composite_10": 9.56
+      "priority_composite_10": 9.56,
+      "primary_metric": "Minimum N for 80% and 90% power across effect sizes",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r148.py",
+        "dataset": "live_cloud_pacer_moe_ab_v2.json",
+        "gate": "verify_idea_r148_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R149",
@@ -8476,7 +9677,15 @@
       "impact_continuous_100": 85.8,
       "impact_binary_100": 100.0,
       "priority_composite_100": 93.38,
-      "priority_composite_10": 9.34
+      "priority_composite_10": 9.34,
+      "primary_metric": "USD and CPU-seconds per verified experiment receipt",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r149.py",
+        "dataset": "DEPLOYMENT_LEDGER.json",
+        "gate": "verify_idea_r149_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     },
     {
       "idea_id": "IDEA-R150",
@@ -8530,7 +9739,15 @@
       "impact_continuous_100": 87.4,
       "impact_binary_100": 100.0,
       "priority_composite_100": 94.82,
-      "priority_composite_10": 9.48
+      "priority_composite_10": 9.48,
+      "primary_metric": "Spearman rho (readiness score vs. inverse time-to-receipt, p-value)",
+      "statistical_test": "Paired nonparametric test (McNemar or Wilcoxon signed-rank) with Wilson/bootstrap 95% CI (alpha=0.05)",
+      "executable_verification_spec": {
+        "script": "research-factory/experiments/exp_idea_r150.py",
+        "dataset": "research-factory/open_research_ideas_150.json",
+        "gate": "verify_idea_r150_primary_metric_and_negative_control"
+      },
+      "wave4_target_paper": null
     }
   ]
 }
