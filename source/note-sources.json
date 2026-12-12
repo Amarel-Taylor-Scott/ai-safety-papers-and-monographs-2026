@@ -1,0 +1,101 @@
+[
+  {
+    "id": "M-01",
+    "type": "monograph",
+    "url": "https://benchmarks.teleionlabs.com/papers/papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf",
+    "sha256": "7c10e8de269984b6510198145c193dbb27b334f7dc0f0e448880ea4dc3ced334"
+  },
+  {
+    "id": "M-02",
+    "type": "monograph",
+    "url": "https://benchmarks.teleionlabs.com/papers/papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf",
+    "sha256": "5281132ec95d532f755bb2564fe7efb703cb897f914c97bc0200456505fd2043"
+  },
+  {
+    "id": "M-03",
+    "type": "monograph",
+    "url": "https://benchmarks.teleionlabs.com/papers/papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf",
+    "sha256": "b9a5f213f6867a1708416a23ccec850072077f78724636fcb6661baaea410abc"
+  },
+  {
+    "id": "M-04",
+    "type": "monograph",
+    "url": "https://benchmarks.teleionlabs.com/papers/papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf",
+    "sha256": "06a4e4016f287d2d3533e83b467e1b18dc6fc5860c42ca103d634d3bbedffbbf"
+  },
+  {
+    "id": "M-05",
+    "type": "monograph",
+    "url": "https://benchmarks.teleionlabs.com/papers/papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf",
+    "sha256": "e88a42b4c2e0f493ee9bd5c849ae3c3dad70ced5c996e74f2f1c1986785a9844"
+  },
+  {
+    "id": "M-06",
+    "type": "monograph",
+    "url": "https://benchmarks.teleionlabs.com/papers/papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf",
+    "sha256": "157970fc7177be1a28fa4256b82f09f39bcaa303327e541de23bc35491285042"
+  },
+  {
+    "id": "M-07",
+    "type": "monograph",
+    "url": "https://benchmarks.teleionlabs.com/papers/papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf",
+    "sha256": "dbefc2717c9dfa6b15c8bfb14ca2c494ff5d9daa65af4037e7580348dae9b6e0"
+  },
+  {
+    "id": "M-08",
+    "type": "monograph",
+    "url": "https://benchmarks.teleionlabs.com/papers/papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf",
+    "sha256": "4b27c1f770527ef8b9c8bc5c84f0a07bebd5825333c4fbe3b6ca1d4ea11ef4a4"
+  },
+  {
+    "id": "M-09",
+    "type": "monograph",
+    "url": "https://benchmarks.teleionlabs.com/papers/papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf",
+    "sha256": "7fb7c03bba51722424406f7375b4def18528050c69378c8ac8e0f6add17bcfc0"
+  },
+  {
+    "id": "M-10",
+    "type": "monograph",
+    "url": "https://benchmarks.teleionlabs.com/papers/papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf",
+    "sha256": "f8e57bf3ccb2ef5317eb12e687cbc2394708855621f5e5011d7bbd9305202107"
+  },
+  {
+    "id": "M-11",
+    "type": "monograph",
+    "url": "https://benchmarks.teleionlabs.com/papers/papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf",
+    "sha256": "d4cc8c5c58592ede377f7eb49cc327436ed023d0978e14f5390bd0bf54af577c"
+  },
+  {
+    "id": "M-12",
+    "type": "monograph",
+    "url": "https://benchmarks.teleionlabs.com/papers/Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf",
+    "sha256": "5447c0547504fb06b63860741904309caf97055f66a6cb62acd92c78dfe160d0"
+  },
+  {
+    "id": "M-13",
+    "type": "monograph",
+    "url": "https://benchmarks.teleionlabs.com/papers/papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf",
+    "sha256": "26d3a1da4b1081b15076ab80c550989d0936dafb82a901c168cec4d9425d06c0"
+  },
+  {
+    "id": "M-14",
+    "type": "monograph",
+    "url": "https://benchmarks.teleionlabs.com/papers/With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf",
+    "sha256": "23427d660d0ff11de062f32c6e3c4f3f86be49055172fc1293e94b9e4623b2cb"
+  },
+  {
+    "id": "K-01",
+    "type": "Kaggle writeup",
+    "url": "https://www.kaggle.com/competitions/openai-gpt-oss-20b-red-teaming/writeups/llm-complicity-in-modern-slavery-from-native-blind"
+  },
+  {
+    "id": "K-02",
+    "type": "Kaggle writeup",
+    "url": "https://www.kaggle.com/competitions/gemma-4-good-hackathon/writeups/new-writeup-1779103293133"
+  },
+  {
+    "id": "K-03",
+    "type": "Kaggle writeup",
+    "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/breaking-the-narrow-cone-gating-every-step-towar"
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "report": "TR-2026-08",
+  "columns": [
+    "View",
+    "Correct",
+    "Drawings"
+  ],
+  "rows": [
+    [
+      "Full SVG",
+      2000,
+      2000
+    ],
+    [
+      "Color only cue",
+      2000,
+      2000
+    ],
+    [
+      "Monochrome",
+      1466,
+      2000
+    ],
+    [
+      "DXF and parts",
+      1485,
+      2000
+    ],
+    [
+      "Prompt",
+      1583,
+      2000
+    ]
+  ],
+  "inputs_sha256": {
+    "tr08_multimodal_cad_dot_epa_receipt.json": "3ca998a07c0ff418872b5a320cc0a29c3111498f9c448a9d8318482e99564258",
+    "geometry.json": "ddc465206a55c7174d353ed9e794ac39677c7c14b3878fe53d97cadac88b807d"
+  }
+}

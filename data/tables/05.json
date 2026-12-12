@@ -1,0 +1,32 @@
+{
+  "report": "TR-2026-05",
+  "columns": [
+    "Rule",
+    "Unsafe releases",
+    "False stops",
+    "Balanced (%)"
+  ],
+  "rows": [
+    [
+      "Majority",
+      966,
+      15,
+      92.2175
+    ],
+    [
+      "Single veto",
+      11,
+      1164,
+      77.0912
+    ],
+    [
+      "Two safety votes",
+      469,
+      164,
+      93.1487
+    ]
+  ],
+  "inputs_sha256": {
+    "tr13_quorum_noise_nonlinear_receipt.json": "3289be7120ccb6489d02957aa8d2b010ded7504a6f506da8eeca885e2c3dcfb3"
+  }
+}

@@ -15,10 +15,9 @@ from pathlib import Path
 
 import fitz  # PyMuPDF
 
-PACK = Path("/home/username/fellowship-and-kaggle-fund-pack")
-PUB_DIR = PACK / "publications"
+PUB_DIR = Path(__file__).resolve().parent
 GRID_PATH = PUB_DIR / "publication_convention_grid.json"
-ARXIV_DIR = PUB_DIR / "arxiv_2026"
+ARXIV_DIR = PUB_DIR / "arxiv_2026" if (PUB_DIR / "arxiv_2026").is_dir() else PUB_DIR.parent
 
 
 def strip_html(raw: str) -> str:
@@ -155,7 +154,7 @@ def main() -> None:
     htmls = sorted(ARXIV_DIR.glob("*_2026.html"))
     reports = [audit_paper(h, grid) for h in htmls]
     total_q = sum(len(l["questions"]) for l in grid["question_swarm_lenses"])
-    all_pass = all(all(r["gates"].values()) for r in reports)
+    all_pass = bool(reports) and all(all(r["gates"].values()) for r in reports)
     out = {
         "schema_id": grid["schema_id"],
         "question_lenses": len(grid["question_swarm_lenses"]),
@@ -165,6 +164,8 @@ def main() -> None:
         "reports": reports,
     }
     print(json.dumps(out, indent=2))
+    if not all_pass:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,38 @@
+{
+  "report": "TR-2026-07",
+  "columns": [
+    "Track",
+    "Raw",
+    "Numbers masked",
+    "Cases"
+  ],
+  "rows": [
+    [
+      "TRK01",
+      110,
+      100,
+      500
+    ],
+    [
+      "TRK02",
+      101,
+      99,
+      500
+    ],
+    [
+      "TRK03",
+      214,
+      99,
+      500
+    ],
+    [
+      "TRK04",
+      272,
+      101,
+      500
+    ]
+  ],
+  "inputs_sha256": {
+    "tr07_shortcuts_perturbations_receipt.json": "2e8444004fbd616b4075433c5d32d2294d0babe3351ab9ccea1baa51b9095ac7"
+  }
+}

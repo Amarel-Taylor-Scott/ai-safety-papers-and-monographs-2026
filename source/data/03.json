@@ -1,0 +1,38 @@
+{
+  "report": "TR-2026-03",
+  "columns": [
+    "Linking rule",
+    "Returned",
+    "Correct",
+    "False links"
+  ],
+  "rows": [
+    [
+      "Shared address",
+      2258100,
+      3000,
+      2255100
+    ],
+    [
+      "Exact name",
+      0,
+      0,
+      0
+    ],
+    [
+      "Unguarded",
+      11700,
+      3000,
+      8700
+    ],
+    [
+      "Degree cap",
+      3000,
+      3000,
+      0
+    ]
+  ],
+  "inputs_sha256": {
+    "er_scale_50k_benchmark_v2.json": "e69ef592e8666a75430b123d7a45aa33cfd63643f7958c6787fc2e6245392368"
+  }
+}

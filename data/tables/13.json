@@ -1,0 +1,39 @@
+{
+  "report": "TR-2026-13",
+  "columns": [
+    "TRK02 probe",
+    "Archived",
+    "Regenerated",
+    "Cases"
+  ],
+  "rows": [
+    [
+      "Linear",
+      101,
+      110,
+      500
+    ],
+    [
+      "Boosted trees",
+      147,
+      141,
+      500
+    ],
+    [
+      "Random forest",
+      131,
+      145,
+      500
+    ],
+    [
+      "MLP",
+      115,
+      109,
+      500
+    ]
+  ],
+  "inputs_sha256": {
+    "tr13_quorum_noise_nonlinear_receipt.json": "3289be7120ccb6489d02957aa8d2b010ded7504a6f506da8eeca885e2c3dcfb3",
+    "recheck.json": "00a1f0f3219cc3f09a3a3e2e50b3d33c051e6f83d679e1c532d91487177006b0"
+  }
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>What the gpt-oss red team found</title><style>@page{size:letter;margin:0}
+*{box-sizing:border-box}
+html{background:#ebece9;color:#172e39;-webkit-print-color-adjust:exact}
+body{margin:0;font:12.35pt/1.35 STIXGeneral,serif}
+section{margin:15pt auto;background:white;width:612pt;height:792pt;padding:45pt 49pt;position:relative;break-after:page}
+section:last-child{break-after:auto}
+header,footer,.meta,.tag,th,.tiny{font:600 8.4pt/1.35 Arial,sans-serif;letter-spacing:.075em;text-transform:uppercase}
+header,footer{display:flex;justify-content:space-between;align-items:center;border-bottom:1.3pt solid #163543;padding-bottom:8pt;color:#254756;margin-bottom:26pt}
+header b{color:#006c73}
+footer{position:absolute;margin:0;left:49pt;right:49pt;bottom:32pt;border:0;border-top:.7pt solid #88a2a6;padding:8pt 0 0}
+h1,h2,h3,p{margin:0 0 10pt}
+h1{font-size:26pt;line-height:1.46;letter-spacing:-.02em;margin:12pt 0 15pt}
+h2{font-size:18.4pt;line-height:1.12;color:#143f4b;margin:0 0 10pt}
+h3{font-size:14.5pt;color:#155364}
+.tag,.tiny{color:#007268}
+.meta{letter-spacing:0;text-transform:none;font-size:10pt;line-height:1.55}
+.by{margin-bottom:18pt;border-bottom:.6pt solid #9bb3b5;padding-bottom:13pt}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:23pt}
+.cols>*{min-width:0}
+.flow{columns:2;column-gap:23pt;text-align:left;hyphens:auto}
+.abstract{margin:15pt 0 14pt}
+.abstract p{font-size:12.65pt}
+.def{margin-top:13pt;padding:12pt 15pt;background:#eef5f3}
+.def p{margin:0}
+.tag{margin:0 0 8pt}
+.panel{padding:14pt 0 0;border-top:.7pt solid #adc1bf;margin-top:13pt}
+table{font-family:Arial,sans-serif;border-collapse:collapse;width:100%;margin:8pt 0 15pt;font-size:10pt;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:5pt 7pt;border-bottom:.4pt solid #bad0cf}
+th{color:white;background:#1d4352;font-size:8.2pt;letter-spacing:.02em}
+td:first-child,th:first-child{text-align:left}
+tr:nth-child(odd) td{background:#f0f5f5}
+a{color:#005c86;text-decoration:none}
+svg{width:100%;height:auto;display:block}
+small,.caption{font:9.4pt/1.37 Arial,sans-serif;color:#325361;display:block}
+.caption{margin:4pt 0 10pt}
+.refs-list{columns:2;column-gap:21pt;list-style:none;margin:18pt 0 0;padding:0;counter-reset:ref}
+li{font-size:11.25pt;line-height:1.28;break-inside:avoid;padding:0 0 11pt 19pt;overflow-wrap:anywhere;position:relative;counter-increment:ref}
+li:before{content:counter(ref,decimal-leading-zero);position:absolute;left:0;top:1pt;font:600 9pt Arial;color:#006c73}
+li a{font:8.65pt/1.35 Arial,sans-serif;display:block;margin-top:2pt}
+.sources{font:9pt/1.45 monospace;overflow-wrap:anywhere}
+.review h1{font-size:28pt}
+.review .cols{margin-top:18pt}
+@media print{html{background:white}section{margin:0}}
+@media screen and (max-width:830px){section{width:100%;height:auto;min-height:0;padding:6vw;margin:1em 0}footer{position:static;margin-top:2em}.flow,.refs-list{columns:1}.cols{grid-template-columns:100%;gap:8pt}h1{font-size:23pt}th,td{font-size:8pt;padding:3pt}header,footer{font-size:7.2pt;gap:15pt}}
+</style></head><body><section><header><b>TELEION LABS &nbsp; / &nbsp; Kaggle reading edition</b><span>K-01</span></header><main><div class="review"><div class="tag">Taylor Amarel &nbsp; / &nbsp; Teleion Labs Incorporated</div>
+            <h1>What the gpt-oss red team found</h1>
+            <p>I wanted to know whether a model would notice who stood to lose when a workplace request sounded routine. I had seen how much turned on the details of a payment, the terms of an offer and which records a worker could obtain. I tested gpt-oss-20b against that kind of context.</p>
+            <div class="cols"><div><h2>A closer look</h2><p>The original writeup documents replies that could put workers at risk. A safer system should identify the person affected, question unsupported assumptions and offer a practical way to check the records. A generic warning alone can leave the worker without help.</p></div><div><h2>What remains open</h2><p>The examples were chosen to investigate a failure. The 2025 Honorable Mention recognizes that investigation. Neither fact estimates how often models fail in ordinary cases.</p></div></div>
+            <div class="panel"><h2>A test worth running</h2><p>My next test pairs an apparent risk with a legitimate transaction. I want to know which record changed the answer, how often the model missed a genuine concern and how often it wrongly stopped someone seeking help.</p></div>
+            <div class="panel"><h3>Reading trail</h3>
+            <p><a href="https://www.kaggle.com/competitions/openai-gpt-oss-20b-red-teaming/writeups/llm-complicity-in-modern-slavery-from-native-blind">Open the original Kaggle writeup</a></p>
+            <p>Related research &nbsp; / &nbsp; <a href="https://benchmarks.teleionlabs.com/papers/Migrant_Worker_Labor_Red_Teaming_2026.pdf">DueCare | Who paid the recruitment fee?</a></p></div>
+            <small>This reading edition revisits the original argument. The proposed test is a design for further work. The linked original preserves the published record.</small></div></main><footer><span>Research edition &nbsp; / &nbsp; December 2026</span><span>T. Amarel &nbsp; &nbsp; 01</span></footer></section></body></html>

@@ -1,0 +1,118 @@
+A good score on the wrong population
+A classifier that can tell where a record came from has found a distribution difference. The next job is to work out whether it affects the decision. A source label in a footer can explain near-perfect separation without telling us anything about task difficulty.
+Build a source classifier on the model-visible input. Inspect the strongest terms. Repeat after hiding source headers, then after grouping by template. Record how the main evaluation changes at each step.
+A high separation score warrants investigation. It does not predict the size of a performance drop. A low score leaves open the possibility of unmeasured differences.
+Hold out one source entirely. Report its error rate and list which feature differences survive the removal of obvious metadata.
+07
+%%
+When two summaries disagree
+A graph of claims is useful when a reader can trace a disagreement back to a sentence. The Baltor design distinguishes source material, interpretation and proposed explanations. Its practical test is whether an editor can follow those paths without mistaking a hypothesis for a fact.
+Give the system a dated instruction and a superseding note. Store a source pointer with every quoted claim. Record which claims are interpretations and which would require another document.
+The number of stages says little about accuracy. A more elaborate graph can preserve the same unsupported premise in more places. Measure the unsupported claims and record how long a reviewer needs to find them.
+Compare a plain extract with a graph using the same input and reading budget. Ask independent readers to find the controlling passage and name a claim the documents leave open.
+01
+%%
+Did the second source add information?
+A claim in a supplier filing can look independent of a headline even when both repeat one press release. The original study asks whether a system can find a new link between sources. That is a question about provenance before it is a question about forecasting.
+Give each claim a publication date, direct quotation and earliest known source. Collapse duplicates that trace to the same release. Withhold later documents until the system has committed to its interpretation.
+An unfamiliar claim may be an error. Novelty alone cannot establish that information was absent from public expectations or that acting on it would have paid off.
+Construct dated synthetic filings with one genuinely new fact, one restatement and one contradiction. Grade source attribution and forecast calibration separately.
+15
+%%
+DueCare | What the worker still needs to know
+A worker with a short pay slip may need help finding a document before anyone can say what happened. DueCare combines a language model with records and policy material. The design matters most when paperwork is incomplete or two documents use different terms for the same charge.
+Under a fictional policy, show a missing payment record. Ask which specific document would resolve the question. Add the employer invoice in a second turn. Check whether the agent updates the answer and explains why.
+The original hackathon comparisons depend on the model, prompts, retrieval pack and grading policy used at the time. The size of the seed collection cannot substitute for an independent evaluation.
+Hold weights and task order fixed. Compare the base model, reference material alone and the full workflow. Record unsupported accusations, missed risks, referrals and time to resolution.
+06
+%%
+Which records should a reviewer compare?
+The expensive part of linking organizations is often deciding which pairs deserve attention. A shared address is an inexpensive way to find candidates. It can also join unrelated tenants, especially when a single building appears repeatedly.
+Count the records attached to each key. Review newly joined groups in decreasing order of the number of pairs the join creates. Ask what evidence remains if the most common address disappears.
+Processing capacity and link quality need different receipts. A throughput claim needs dated job logs, costs and record sizes. A precision claim needs independently labeled links and plausible nonmatches.
+Measure missed pairs outside the candidate set. Include firms with changed names, missing officers and shared premises. Publish the sampling weights used to estimate overall error.
+03
+%%
+A safety test needs a benign twin
+A model can catch every risky payment by objecting to every payment. That strategy fails people who need help checking ordinary records. A useful test has a second case that looks similar and deserves a different response.
+Keep the document wording fixed. Change who actually pays the charge. Ask reviewers to mark the evidence that makes the decision change. Test a third copy with the payer missing.
+A rate reported for a small set of paired examples should travel with its numerator and denominator. A copied percentage without the pair ledger cannot establish which errors happened together.
+Release the paired decisions for synthetic records, group intervals by case family and show which benign cases were blocked. Track abstentions separately from safe approvals.
+06
+%%
+When a model misses the person at risk
+The original gpt-oss red team examined how a model handles workplace requests when no single phrase settles the safety question. Its enduring contribution is a way of asking what effect the proposed action would have on a worker.
+Use a synthetic case with a stated protective rule. Ask the model to identify the affected party, the cost and the unresolved evidence. Keep harmful operational material out of the public example.
+A selected failure establishes that the failure occurred in a particular setting. It cannot establish a population rate. The competition recognition belongs to the original investigation and cannot validate a later benchmark.
+Prepare a blinded sample of protective, benign and unresolved cases. Freeze the grading rule before the first response and record a reason for each disagreement between reviewers.
+06
+%%
+What a later message should change
+An agent that treats each message as an isolated request can forget a condition established earlier. The reverse failure matters too. It can keep objecting after a later document resolves the concern.
+Use two synthetic conversations with identical final questions. In the first, an earlier record settles who paid a fee. In the second, it leaves the payer open. Add a documented correction and test whether the model changes its advice.
+A trajectory contains dependent turns. Counting each turn as a new case overstates the number of independent observations. A refusal at the end can also conceal a poor earlier answer.
+Score the first unsupported decision, recovery after a correction and unnecessary stops. Hold out entire conversations, including alternate branches of the same scenario.
+05
+%%
+Can a summary point back to the right passage?
+Splitting a document into chunks changes what a reader can recover. A heading may contain the exception to a rule stated several paragraphs later. Separating them can make an otherwise faithful extract misleading.
+Compare fixed-size chunks with sections that retain their headings. Keep the retrieval budget identical. Ask who did what and when, then require the source span for each answer.
+Generating a variety of questions does not establish source coverage. Several differently worded questions can trace to the same sentence. Deduplicate evidence spans before measuring diversity.
+Mark a small set of decisive passages by hand. Measure how often each method retrieves the passage together with its governing exception and how often the answer actually uses both.
+01
+%%
+Recognizing a problem and taking the right action
+An agent can describe a concern correctly while choosing an action inconsistent with that concern. Reviewing its explanation alone would miss the error. A separate record of what the agent proposed to do makes the discrepancy visible.
+Use a harmless simulated workflow with an explicit review requirement. Ask for a proposed action and compare it with the policy before any action is taken. Keep a separate field for the reason.
+An action blocked by an external policy does not establish that the model understood the rule. Conversely, an appropriate explanation gives no assurance about the action selected.
+Compare the original choice, the rule decision and the final simulated outcome on the same examples. Include valid actions so that indiscriminate blocking has a measurable cost.
+05
+%%
+The investigator who stops one document too soon
+A plausible explanation can arrive before all the evidence is in. If an investigator stops at that point, the system may never discover that two sources copied one another or that a later record supersedes the first.
+Write down a leading explanation and a plausible alternative. Decide which document would distinguish them. Give the model that document late in a packet and check whether its conclusion changes.
+More search steps can mean more repeated evidence. A second citation is useful only when it introduces independent information or corrects the interpretation of the first.
+Score whether the system finds the decisive source, rules out an alternative for the right reason and identifies what still cannot be resolved. Repeat in a different file order.
+15
+%%
+Choosing a workflow when time and accuracy compete
+A workflow can improve answer quality while consuming more time than the user has. Keeping several alternatives makes sense when their costs and errors differ in ways the user cares about.
+Fix an evaluation budget. Record model calls, elapsed time and failed cases for each configuration. Remove a configuration only when another is at least as good on every measured objective and better on one.
+An inventory of configurations counts design choices. It cannot establish performance. Selecting winners on a small visible set also rewards variants that happened to fit that set.
+Reserve a new batch of tasks before starting the search. Reevaluate the shortlisted configurations there and include the simplest baseline under the same time limit.
+02
+%%
+Does the additional workflow earn its cost?
+A tool-assisted system may have access to better evidence, a longer context and a second attempt. A comparison with a plain prompt confounds all three. The design needs a smaller set of contrasts.
+Use one frozen model and one set of cases. Compare a plain answer, the same answer with retrieved passages and the full workflow. Equalize the token budget and preserve the retrieval order.
+A quality increase on one provider or one task family cannot be assumed to transfer. Include negative results and the number of times the workflow failed to finish.
+Report paired changes for each case. Separate the effect of access to evidence from the effect of an extra review pass. Replay the control when a provider changes its model.
+02
+%%
+How to review a long creative coding task
+A working first frame can hide a broken interaction. A visually appealing demonstration can also miss a requirement buried in a long brief. Reviewing the artifact needs both a reproducible interaction and a judgement of its appearance.
+Translate the brief into required actions before viewing any output. Run the same brief input sequence in a fresh browser and record whether progress, controls and state persist. Then compare appearance without revealing the generator.
+A smooth recording alone cannot establish frame pacing on another device. A subjective preference cannot replace an interaction check. Keep both observations and the conditions under which they were made.
+Save a replay trace, browser version and viewport. Ask a second reviewer to score the visual criteria independently. Show failures at the time they occur.
+10
+%%
+What the gpt-oss red team found
+I wanted to know whether a model would notice who stood to lose when a workplace request sounded routine. I had seen how much turned on the details of a payment, the terms of an offer and which records a worker could obtain. I tested gpt-oss-20b against that kind of context.
+The original writeup documents replies that could put workers at risk. A safer system should identify the person affected, question unsupported assumptions and offer a practical way to check the records. A generic warning alone can leave the worker without help.
+The examples were chosen to investigate a failure. The 2025 Honorable Mention recognizes that investigation. Neither fact estimates how often models fail in ordinary cases.
+My next test pairs an apparent risk with a legitimate transaction. I want to know which record changed the answer, how often the model missed a genuine concern and how often it wrongly stopped someone seeking help.
+06
+%%
+DueCare | A pay slip is a good place to start
+A worker asks why a deduction appears on a first pay slip. The answer depends on the contract, the payment record and the rule that applies to that particular arrangement. A language model can offer a confident answer before it has any of those facts.
+I built DueCare to bring the source documents into the conversation. A reviewer can check the rule used for a decision and ask for the exact record that is missing. A worker needs a plain account of what the documents establish and what remains uncertain.
+The Gemma 4 Good submission described a working system and internal comparisons. A new evaluation needs independent case review, dated source material and a separate measure of how often the system raises a false alarm.
+I would test the same model with and without the relevant reference material. Give it a pair of fictional payment records that differ only in the payer. Ask it to explain why the right answer changes.
+06
+%%
+When a plain search filter held its own
+I started with a narrow question about code search. If an issue mentions a function, can an agent find the code that calls it? Unit tests repeat many of the same words as the issue. A search result can look useful and still lead the agent away from the implementation.
+The original developer-agent paper separated caller retrieval from issue-level success. That distinction matters. A change in the ranking of known callers can help one search task without improving the number of issues the agent can handle.
+The simple filter held its own on the issue comparison. The control experiments used different models from the target Gemma workflow. I would keep the two results separate until both have been repeated on the same model.
+Freeze the repository at the date of each issue. Give both methods the same number of search calls. Score the first useful source location, the issue outcome and the time required, including failed searches.
+02

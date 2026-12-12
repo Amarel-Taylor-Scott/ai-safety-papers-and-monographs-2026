@@ -1,0 +1,38 @@
+{
+  "report": "TR-2026-16",
+  "columns": [
+    "Attribute",
+    "18 draws (%)",
+    "100 draws (%)"
+  ],
+  "rows": [
+    [
+      "Size",
+      14.68,
+      29.48
+    ],
+    [
+      "Description",
+      40.8,
+      79.12
+    ],
+    [
+      "Topics",
+      16.16,
+      42.68
+    ],
+    [
+      "Age",
+      97.04,
+      100.0
+    ],
+    [
+      "Stars + forks",
+      100.0,
+      100.0
+    ]
+  ],
+  "inputs_sha256": {
+    "tr16_cohort_quantile_stability_receipt.json": "2f7b8579e42278cd615abaa20e16ef6d4d8a04cf716e63051844846a6ccda650"
+  }
+}

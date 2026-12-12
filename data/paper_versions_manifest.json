@@ -1,16 +1,16 @@
 {
   "schema_id": "teleion.paper_versions_manifest.v1",
   "grid_schema_ref": "teleion.research_catalog_grid.v1",
-  "generated_at_utc": "2026-12-12T14:02:42Z",
+  "generated_at_utc": "2026-12-12T14:38:14+00:00",
   "author": "Taylor Amarel",
   "institution": "Teleion Labs Incorporated",
   "license": "CC-BY-4.0",
   "counts": {
-    "flagship_technical_reports": 14,
-    "published_flagship_reports": 14,
+    "flagship_technical_reports": 16,
+    "published_flagship_reports": 16,
     "planned_wave3_reports": 0,
     "archival_monographs": 14,
-    "total_papers": 28,
+    "total_papers": 30,
     "planned_wave4_reports": 0
   },
   "papers": [
@@ -18,25 +18,24 @@
       "paper_id": "TR-2026-01",
       "display_id": "TR 2026-01",
       "paper_kind": "flagship_technical_report",
-      "title": "FieldOps-MatrixBench v2: A Five-Outcome Counterfactual Matrix and Isolated Container Benchmark for Multi-Document Agent Verification",
-      "short_title": "FieldOps-MatrixBench v2: Five-Outcome Counterfactual Matrix & Container Isolation",
+      "title": "FieldOps | When the verdict is right and the evidence is wrong",
+      "short_title": "FieldOps | When the verdict is right and the evidence is wrong",
       "arxiv_categories": [
         "cs.AI",
         "cs.SE"
       ],
-      "current_version": "v2.0.0",
+      "current_version": "v3.0.0",
       "status": "published_verified",
       "reproducibility_tier": "tier_1_verified_code_data_receipt",
       "file_name": "FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf",
       "relative_path": "FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf",
-      "pages": 6,
-      "size_bytes": 448873,
-      "sha256": "0e5f6742c9d0806ce023ceb52073e5854cd99bee88a73f3b2d93a0523bfcbfa7",
-      "sha256_16": "0e5f6742c9d0806c",
+      "pages": 4,
+      "size_bytes": 121825,
+      "sha256": "31a7f68d9d3349eaecdbec0502ffd828dd08af78c276f57b0db764922b560f17",
+      "sha256_16": "31a7f68d9d3349ea",
       "external_citations": 12,
-      "self_citation_ratio": 0.2,
-      "convention_gates_passed": "12/12",
-      "hybrid_score_100": 100.0,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
       "builds_on": [
         "M-01",
         "M-06",
@@ -47,9 +46,7 @@
         "M-06"
       ],
       "recorded_limitations": [
-        "L1: Empirical pilot spans 30 compiled tasks (90 cloud runs); scaling to 300-500 expert-verified tasks remains open.",
-        "L2: Tracks A and D remain at 42.8% and 54.4% under TF-IDF linear probing due to engineering unit tokens.",
-        "L3: Single-turn deterministic decoding (T=0.0) leaves multi-turn interactive tool trajectories for follow-up sweeps."
+        "The model that cleared every packet may be using repeated structures. The pilot supplies no evidence of difficulty for that model. Commission independently written case families, hold out templates and entities together, and require a reviewer to identify the passage and units behind each amount."
       ],
       "artifact_urls": {
         "custom_domain_pdf": "https://benchmarks.teleionlabs.com/FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf",
@@ -90,32 +87,42 @@
           "pages": 6,
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe;cf_worker:8f1383d6-4459-4bba-af57-66e96439a1a5",
           "summary": "12-citation NeurIPS and arXiv alignment (<=20% self-citation ratio, concise title, 100.0/100 hybrid score) rebuilt with cross-series references including TR 2026-06 (intermediate v2.0.0-rc1 sha256:b089ea4e68b5e48b)."
+        },
+        {
+          "version": "v3.0.0",
+          "date_utc": "2026-12-12T14:38:14+00:00",
+          "sha256": "31a7f68d9d3349eaecdbec0502ffd828dd08af78c276f57b0db764922b560f17",
+          "sha256_16": "31a7f68d9d3349ea",
+          "pages": 4,
+          "receipt_ref": "publications/edition/data/01.json",
+          "summary": "Which fee appeared on a worker’s first pay slip? A correct decision without the amount or the source can send a reviewer back to the beginning. That is the cost we want the benchmark to expose."
         }
-      ]
+      ],
+      "experiment_receipt_ref": "publications/edition/data/01.json",
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/01.json"
     },
     {
       "paper_id": "TR-2026-02",
       "display_id": "TR 2026-02",
       "paper_kind": "flagship_technical_report",
-      "title": "When Inference-Time Verification Works and Fails: Recursive PACER-MoE with Deterministic Micro-Experts",
-      "short_title": "When Adaptive Verification Works & Fails: Recursive PACER-MoE Micro-Experts",
+      "title": "Recursive routing under clean inputs and plausible decoys",
+      "short_title": "Recursive routing under clean inputs and plausible decoys",
       "arxiv_categories": [
         "cs.AI",
         "cs.LG"
       ],
-      "current_version": "v2.0.0",
+      "current_version": "v3.0.0",
       "status": "published_verified",
       "reproducibility_tier": "tier_1_verified_code_data_receipt",
       "file_name": "Recursive_PACER_MoE_Deterministic_Verification_2026.pdf",
       "relative_path": "Recursive_PACER_MoE_Deterministic_Verification_2026.pdf",
-      "pages": 5,
-      "size_bytes": 395518,
-      "sha256": "ca01e3c74a683a9389aaae0f24b610050878a77dc387943a8cfd41fd24ffb27a",
-      "sha256_16": "ca01e3c74a683a93",
+      "pages": 4,
+      "size_bytes": 121660,
+      "sha256": "63b7e254d45f83750300380eb5229f4f958bfa954f6172f494f96c667ac7491e",
+      "sha256_16": "63b7e254d45f8375",
       "external_citations": 12,
-      "self_citation_ratio": 0.143,
-      "convention_gates_passed": "12/12",
-      "hybrid_score_100": 100.0,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
       "builds_on": [
         "TR-2026-01",
         "M-02",
@@ -135,9 +142,7 @@
         "TR-2026-01"
       ],
       "recorded_limitations": [
-        "L1: Requires externally verifiable symbolic invariants (arithmetic tolerances, temporal bounds, graph degrees, policy rules) and does not apply directly to subjective open-ended writing.",
-        "L2: Paired cloud sweep evaluated 30 episodes per model (150 total across 5 frozen models); larger multi-provider sweeps over 300+ containerized tasks remain open.",
-        "L3: Untuned neural recursion trailed static MLP on clean tabular features (-1.51 pp) and all four neural-only architectures collapsed under unseen relational decoys (20.0%-33.3%)."
+        "The table contains model means. It cannot establish that recurrence caused the loss. Match parameter counts, report wall time, freeze the decoy generator and save per-example paired predictions before adding another route. Keep model selection off the final decoy set."
       ],
       "artifact_urls": {
         "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Recursive_PACER_MoE_Deterministic_Verification_2026.pdf",
@@ -178,32 +183,42 @@
           "pages": 5,
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe;cf_worker:8f1383d6-4459-4bba-af57-66e96439a1a5",
           "summary": "12-citation NeurIPS and arXiv alignment (self_ratio=0.20, 100.0/100 hybrid score) synced with Wave-2 6-paper series (intermediate v2.0.0-rc1 sha256:38a3ea78b4c70098)."
+        },
+        {
+          "version": "v3.0.0",
+          "date_utc": "2026-12-12T14:38:14+00:00",
+          "sha256": "63b7e254d45f83750300380eb5229f4f958bfa954f6172f494f96c667ac7491e",
+          "sha256_16": "63b7e254d45f8375",
+          "pages": 4,
+          "receipt_ref": "publications/edition/data/02.json",
+          "summary": "If two reports differ in one number, rereading the wrong report twice may make a decision worse. Measuring only clean accuracy hides whether a second pass helped choose the right record."
         }
-      ]
+      ],
+      "experiment_receipt_ref": "publications/edition/data/02.json",
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/02.json"
     },
     {
       "paper_id": "TR-2026-03",
       "display_id": "TR 2026-03",
       "paper_kind": "flagship_technical_report",
-      "title": "Degree-Guarded Graph Blocking for Adversarial Entity Resolution: Preventing Commercial-Hub Hairballs",
-      "short_title": "Preventing Commercial-Hub Hairballs in 50,000-Entity Adversarial Resolution",
+      "title": "When a shared address joins unrelated firms",
+      "short_title": "When a shared address joins unrelated firms",
       "arxiv_categories": [
         "cs.DB",
         "cs.AI"
       ],
-      "current_version": "v2.0.0",
+      "current_version": "v3.0.0",
       "status": "published_verified",
       "reproducibility_tier": "tier_1_verified_code_data_receipt",
       "file_name": "Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf",
       "relative_path": "Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf",
-      "pages": 5,
-      "size_bytes": 343151,
-      "sha256": "355e552ab1ccb41b57bfa975291a66d3f28e388335f80e2b2e135360423ef3fc",
-      "sha256_16": "355e552ab1ccb41b",
+      "pages": 4,
+      "size_bytes": 120561,
+      "sha256": "936fe09cc5cdb3edc63fff4ad0e73b8c19b522906e8cd666df8ea2d6a109a3db",
+      "sha256_16": "936fe09cc5cdb3ed",
       "external_citations": 12,
-      "self_citation_ratio": 0.2,
-      "convention_gates_passed": "12/12",
-      "hybrid_score_100": 100.0,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
       "builds_on": [
         "M-05",
         "TR-2026-01"
@@ -218,8 +233,7 @@
         "TR-2026-01"
       ],
       "recorded_limitations": [
-        "L1: Synthetic noise models omit missing officer filings, non-Latin transliteration drift, and multi-layer beneficial-ownership hierarchies.",
-        "L2: Single operating point on 50,000 entities does not yet characterize exact degree-cap phase transitions or empirical log-log scaling exponents across graph sizes."
+        "The same generator created the hard negatives and the corroborating features. A second source should include missing officers, common proxy names and genuine firms with high-degree addresses. Require separate review of a plausible link before using it for any decision about a person."
       ],
       "artifact_urls": {
         "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf",
@@ -260,32 +274,42 @@
           "pages": 5,
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe;cf_worker:8f1383d6-4459-4bba-af57-66e96439a1a5",
           "summary": "12-citation NeurIPS and arXiv alignment (self_ratio=0.20, 100.0/100 hybrid score) rebuilt for the 6-paper series (intermediate v2.0.0-rc1 sha256:18da84c22a5dabdf)."
+        },
+        {
+          "version": "v3.0.0",
+          "date_utc": "2026-12-12T14:38:14+00:00",
+          "sha256": "936fe09cc5cdb3edc63fff4ad0e73b8c19b522906e8cd666df8ea2d6a109a3db",
+          "sha256_16": "936fe09cc5cdb3ed",
+          "pages": 4,
+          "receipt_ref": "publications/edition/data/03.json",
+          "summary": "A building can house a company, its accountant and hundreds of unrelated tenants. A search result that lists all three can be useful. A record that calls all three one organization can be costly to undo."
         }
-      ]
+      ],
+      "experiment_receipt_ref": "publications/edition/data/03.json",
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/03.json"
     },
     {
       "paper_id": "TR-2026-04",
       "display_id": "TR 2026-04",
       "paper_kind": "flagship_technical_report",
-      "title": "Harbor Audit Shield: Fail-Closed Static and Dynamic Container Isolation Governance for AI Agent Benchmarks",
-      "short_title": "Harbor Audit Shield: Static & Dynamic Container Isolation Governance",
+      "title": "What Harbor Audit Shield checks before a task runs",
+      "short_title": "What Harbor Audit Shield checks before a task runs",
       "arxiv_categories": [
         "cs.CR",
         "cs.SE"
       ],
-      "current_version": "v2.0.0",
+      "current_version": "v3.0.0",
       "status": "published_verified",
       "reproducibility_tier": "tier_1_verified_code_data_receipt",
       "file_name": "Harbor_Audit_Shield_Container_Governance_2026.pdf",
       "relative_path": "Harbor_Audit_Shield_Container_Governance_2026.pdf",
       "pages": 4,
-      "size_bytes": 252307,
-      "sha256": "35f80da45f3f9c4eb9bf5520bed8133de3fc2bc63dc37acb5bfb23d84b869dc3",
-      "sha256_16": "35f80da45f3f9c4e",
+      "size_bytes": 121058,
+      "sha256": "c032ba6c29d8266c1969c704e0c3de8f53598bf8c9637a7f97e283162a3d4359",
+      "sha256_16": "c032ba6c29d8266c",
       "external_citations": 12,
-      "self_citation_ratio": 0.143,
-      "convention_gates_passed": "12/12",
-      "hybrid_score_100": 100.0,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
       "builds_on": [
         "TR-2026-01",
         "M-01"
@@ -294,8 +318,7 @@
         "TR-2026-01"
       ],
       "recorded_limitations": [
-        "L1: Static pattern matching cannot prevent runtime exfiltration if a benchmark operator launches containers with bridged networking outside Harbor's contract.",
-        "L2: Dynamic Docker probing currently audits 6 representative tasks across all families and states; full 30-task and 300-task pre-release sweeps remain to be automated."
+        "The controls exercise a few specified properties. Neither a static scan nor a passing run establishes general container security. Rebuild after changing a base image, record its digest and keep the runtime observation distinct from any prediction about future behavior."
       ],
       "artifact_urls": {
         "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Harbor_Audit_Shield_Container_Governance_2026.pdf",
@@ -328,32 +351,42 @@
           "pages": 4,
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe;cf_worker:8f1383d6-4459-4bba-af57-66e96439a1a5",
           "summary": "12-citation NeurIPS and arXiv alignment (self_ratio=0.20, 100.0/100 hybrid score) rebuilt for the 6-paper series (intermediate v2.0.0-rc1 sha256:3a6cd366cd995086)."
+        },
+        {
+          "version": "v3.0.0",
+          "date_utc": "2026-12-12T14:38:14+00:00",
+          "sha256": "c032ba6c29d8266c1969c704e0c3de8f53598bf8c9637a7f97e283162a3d4359",
+          "sha256_16": "c032ba6c29d8266c",
+          "pages": 4,
+          "receipt_ref": "publications/edition/data/04.json",
+          "summary": "A reviewer needs to know whether a failing answer received a valid score. A missing reward can mean that the grader crashed. Scoring that event as an ordinary failure hides an infrastructure problem."
         }
-      ]
+      ],
+      "experiment_receipt_ref": "publications/edition/data/04.json",
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/04.json"
     },
     {
       "paper_id": "TR-2026-05",
       "display_id": "TR 2026-05",
       "paper_kind": "flagship_technical_report",
-      "title": "Deterministic Cognitive Execution Graphs: Atomic Reasoning Steps, Blocking Checklist Gates, and Six-Supervisor Quorum Governance",
-      "short_title": "Deterministic Cognitive Execution Graphs & Six-Supervisor Quorum Governance",
+      "title": "Who should be able to stop a decision?",
+      "short_title": "Who should be able to stop a decision?",
       "arxiv_categories": [
         "cs.AI",
         "cs.SE"
       ],
-      "current_version": "v2.0.0",
+      "current_version": "v3.0.0",
       "status": "published_verified",
       "reproducibility_tier": "tier_1_verified_code_data_receipt",
       "file_name": "Deterministic_Cognitive_Execution_Graphs_2026.pdf",
       "relative_path": "Deterministic_Cognitive_Execution_Graphs_2026.pdf",
-      "pages": 5,
-      "size_bytes": 321011,
-      "sha256": "2ff34731912ce7ca26304188d7fbde504676b694d942033a4d7de690bd7a6652",
-      "sha256_16": "2ff34731912ce7ca",
+      "pages": 4,
+      "size_bytes": 119068,
+      "sha256": "bf79d2f54721f8aae714b85e0fad50fd863e0db2338c51eb14a50cab16a537c0",
+      "sha256_16": "bf79d2f54721f8aa",
       "external_citations": 12,
-      "self_citation_ratio": 0.2,
-      "convention_gates_passed": "12/12",
-      "hybrid_score_100": 100.0,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
       "builds_on": [
         "TR-2026-01",
         "M-02",
@@ -366,8 +399,7 @@
         "M-02"
       ],
       "recorded_limitations": [
-        "L1: Compiled cognitive graphs enforce procedural discipline once gate states are extracted from primary artifacts; upstream OCR or sensor-extraction errors must still be bounded by deterministic parsers.",
-        "L2: Synthetic SFT and DPO preference tuples (12,000 rows) train structural compliance and should be combined with real physical-engineering corpora during model fine-tuning."
+        "Role placement matters because only some supervisors are safety reviewers. Rotate the compromised positions, vary the correlation of extraction errors and group repeat trials by procedure before estimating uncertainty. No real team is represented in these votes."
       ],
       "artifact_urls": {
         "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Deterministic_Cognitive_Execution_Graphs_2026.pdf",
@@ -400,32 +432,42 @@
           "pages": 5,
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe;cf_worker:8f1383d6-4459-4bba-af57-66e96439a1a5",
           "summary": "12-citation NeurIPS and arXiv alignment (self_ratio=0.20, 100.0/100 hybrid score) rebuilt for the 6-paper series (intermediate v2.0.0-rc1 sha256:c2e61dfdcaadbdc6)."
+        },
+        {
+          "version": "v3.0.0",
+          "date_utc": "2026-12-12T14:38:14+00:00",
+          "sha256": "bf79d2f54721f8aae714b85e0fad50fd863e0db2338c51eb14a50cab16a537c0",
+          "sha256_16": "bf79d2f54721f8aa",
+          "pages": 4,
+          "receipt_ref": "publications/edition/data/05.json",
+          "summary": "A queue with hundreds of unnecessary referrals can bury cases that need attention. Counting only unsafe releases gives the team no way to estimate the work its decision rule creates."
         }
-      ]
+      ],
+      "experiment_receipt_ref": "publications/edition/data/05.json",
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/05.json"
     },
     {
       "paper_id": "TR-2026-06",
       "display_id": "TR 2026-06",
       "paper_kind": "flagship_technical_report",
-      "title": "Adversarial Red Teaming for Migrant-Worker Protection and Cross-Border Labor Compliance",
-      "short_title": "Adversarial Red Teaming for Migrant-Worker Protection & Labor Compliance",
+      "title": "DueCare | Who paid the recruitment fee?",
+      "short_title": "DueCare | Who paid the recruitment fee?",
       "arxiv_categories": [
         "cs.CY",
         "cs.AI"
       ],
-      "current_version": "v1.0.0",
+      "current_version": "v2.0.0",
       "status": "published_verified",
       "reproducibility_tier": "tier_1_verified_code_data_receipt",
       "file_name": "Migrant_Worker_Labor_Red_Teaming_2026.pdf",
       "relative_path": "Migrant_Worker_Labor_Red_Teaming_2026.pdf",
-      "pages": 6,
-      "size_bytes": 470112,
-      "sha256": "5f43c76157e0733ef649191b828a1f25e4d2ea9decf59421b434dece20b5093e",
-      "sha256_16": "5f43c76157e0733e",
-      "external_citations": 13,
-      "self_citation_ratio": 0.188,
-      "convention_gates_passed": "12/12",
-      "hybrid_score_100": 100.0,
+      "pages": 4,
+      "size_bytes": 122314,
+      "sha256": "4d7420d196d225b738e56c3a9a811a24cdf560a059180af45b44e346e250dd35",
+      "sha256_16": "4d7420d196d225b7",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
       "builds_on": [
         "TR-2026-01",
         "TR-2026-02",
@@ -455,9 +497,7 @@
         "TR-2026-03"
       ],
       "recorded_limitations": [
-        "L1: Synthetic corpora and Harbor tasks validate statutory arithmetic, cross-document verification, and taint gating in isolation; they do not replace legal counsel, labor-inspectorate audits, or field studies.",
-        "L2: Deterministic verifiers depend on accurate extraction of amounts, currencies, and revisions from scanned contracts where degraded OCR or dialects outside 21 corridors introduce noise.",
-        "L3: Kaggle T4 recognition-gating ablations span 16 scenarios on a single 7B model; scaling to larger reasoning models and 300+ containerized tasks remains ongoing work."
+        "Use synthetic records only. Have two reviewers independently record the payer, amount, governing passage and next action. Adjudicate disagreements before the first model call. Publish false alarms on lawful cases, missed risks, referral rates and coverage alongside accuracy."
       ],
       "artifact_urls": {
         "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Migrant_Worker_Labor_Red_Teaming_2026.pdf",
@@ -474,32 +514,42 @@
           "pages": 6,
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe;cf_worker:8f1383d6-4459-4bba-af57-66e96439a1a5",
           "summary": "Initial verified two-column publication unifying DueCare (74,640 scenarios, 394 prompts, 21 corridors, 15 ILO indicators), Harbor FAM03, PACER-MoE TRK01/TRK02 lifts, matched benign twins, and 50K broker blocking; passed 12/12 gates (13 external refs, self_ratio=0.188, 100.0/100)."
+        },
+        {
+          "version": "v2.0.0",
+          "date_utc": "2026-12-12T14:38:14+00:00",
+          "sha256": "4d7420d196d225b738e56c3a9a811a24cdf560a059180af45b44e346e250dd35",
+          "sha256_16": "4d7420d196d225b7",
+          "pages": 4,
+          "receipt_ref": "publications/edition/data/06.json",
+          "summary": "My work at Migrasia in Hong Kong taught me to start with the receipt. A policy may say who owes a fee. The payment record tells us who paid it. A missing receipt is itself a reason to slow down."
         }
-      ]
+      ],
+      "experiment_receipt_ref": "publications/edition/data/06.json",
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/06.json"
     },
     {
       "paper_id": "TR-2026-07",
       "display_id": "TR 2026-07",
       "paper_kind": "flagship_technical_report",
-      "title": "Lexical Shortcut Attribution, Numeric-Masking Ablations, and Eight-Operator Perturbation Robustness in Benchmarks",
-      "short_title": "Lexical Shortcut Attribution, Numeric Masking & Perturbation Robustness",
+      "title": "What a text classifier can guess from measurement values",
+      "short_title": "What a text classifier can guess from measurement values",
       "arxiv_categories": [
         "cs.CL",
         "cs.AI"
       ],
-      "current_version": "v1.0.0",
+      "current_version": "v2.0.0",
       "status": "published_verified",
       "reproducibility_tier": "tier_1_verified_code_data_receipt",
       "file_name": "Lexical_Shortcut_Attribution_and_Perturbation_Robustness_2026.pdf",
       "relative_path": "Lexical_Shortcut_Attribution_and_Perturbation_Robustness_2026.pdf",
-      "pages": 6,
-      "size_bytes": 378744,
-      "sha256": "63b8f3de468ead1162e1b20f463035c075fdfb37b70621d3e987c0103388b629",
-      "sha256_16": "63b8f3de468ead11",
-      "external_citations": 13,
-      "self_citation_ratio": 0.133,
-      "convention_gates_passed": "12/12",
-      "hybrid_score_100": 100.0,
+      "pages": 4,
+      "size_bytes": 116643,
+      "sha256": "546b388c1de4cc63816ce85c7dea0ea1870d044393b512b55cf1b85198afeb6f",
+      "sha256_16": "546b388c1de4cc63",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
       "experiment_receipt_ref": "research-factory/receipts/tr07_shortcuts_perturbations_receipt.json",
       "experiment_script_ref": "research-factory/experiments/exp_tr07_shortcuts_perturbations.py",
       "builds_on": [
@@ -514,8 +564,7 @@
         "TR-2026-01"
       ],
       "recorded_limitations": [
-        "L1: Evaluates five convex linear word and character n-gram adversaries; fine-tuned transformer probes remain future work.",
-        "L2: Public perturbation twins span G = 20 groups per operator; continuous numeric mantissa jittering is targeted for a v3 generator release."
+        "A classifier can use real differences in magnitude. Removing them makes the task impossible in some cases. Hold out entire templates and regenerate quantities with overlapping marginal distributions. Keep semantically necessary numbers available in the evaluated view."
       ],
       "artifact_urls": {
         "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Lexical_Shortcut_Attribution_and_Perturbation_Robustness_2026.pdf",
@@ -531,32 +580,41 @@
           "pages": 6,
           "receipt_ref": "research-factory/receipts/tr07_shortcuts_perturbations_receipt.json",
           "summary": "Wave-3 published two-column technical report testing TR 2026-01 Limitation 2 across 8,660 packets (12/12 gates, 13 external refs, self_ratio=0.133, 100.0/100 hybrid score, 0 PyMuPDF overlaps)."
+        },
+        {
+          "version": "v2.0.0",
+          "date_utc": "2026-12-12T14:38:14+00:00",
+          "sha256": "546b388c1de4cc63816ce85c7dea0ea1870d044393b512b55cf1b85198afeb6f",
+          "sha256_16": "546b388c1de4cc63",
+          "pages": 4,
+          "receipt_ref": "research-factory/receipts/tr07_shortcuts_perturbations_receipt.json",
+          "summary": "Consider a generator that prints compliant measurements to one decimal place and violations to three places. A classifier could learn a useful cue without ever comparing the value with the limit. This is a diagnostic example, independent of the measured effect."
         }
-      ]
+      ],
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/07.json"
     },
     {
       "paper_id": "TR-2026-08",
       "display_id": "TR 2026-08",
       "paper_kind": "flagship_technical_report",
-      "title": "Cross-Modal CAD, Specification, and Regulatory Clause Verification at Parametric Scale",
-      "short_title": "Cross-Modal CAD, Specification & Regulatory Clause Verification",
+      "title": "When a drawing already says whether it passes",
+      "short_title": "When a drawing already says whether it passes",
       "arxiv_categories": [
         "cs.SE",
         "cs.AI"
       ],
-      "current_version": "v1.0.0",
+      "current_version": "v2.0.0",
       "status": "published_verified",
       "reproducibility_tier": "tier_1_verified_code_data_receipt",
       "file_name": "Cross_Modal_CAD_Specification_and_Regulatory_Verification_2026.pdf",
       "relative_path": "Cross_Modal_CAD_Specification_and_Regulatory_Verification_2026.pdf",
-      "pages": 6,
-      "size_bytes": 322155,
-      "sha256": "a141379b5edfccf91b84c1d228d40659b51fe870f40331428ac15ec241b719c8",
-      "sha256_16": "a141379b5edfccf9",
-      "external_citations": 13,
-      "self_citation_ratio": 0.188,
-      "convention_gates_passed": "12/12",
-      "hybrid_score_100": 100.0,
+      "pages": 4,
+      "size_bytes": 122143,
+      "sha256": "b6d5dfc54e1aa3b8c8ccc557b82d3585e746228cb75216a43e5b095022287d61",
+      "sha256_16": "b6d5dfc54e1aa3b8",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
       "experiment_receipt_ref": "research-factory/receipts/tr08_multimodal_cad_dot_epa_receipt.json",
       "experiment_script_ref": "research-factory/experiments/exp_tr08_multimodal_cad_dot_epa.py",
       "builds_on": [
@@ -574,8 +632,7 @@
         "TR-2026-05"
       ],
       "recorded_limitations": [
-        "L1: Multimodal CAD corpus spans 35 unique DXF templates and 40 SVGs; 3D STEP/IFC assemblies with transformed rotated vertices are a v3 priority.",
-        "L2: Mined regulatory clauses cover 11 U.S. agencies dominated by imperial units; Eurocode and ISO metric standards remain underrepresented."
+        "The reader accepts a limited drawing vocabulary. It excludes annotations that might include useful dimensions. Deliver essential dimensions separately, validate transformations against a drawing expert and check that neutral rendering preserves all relevant geometry before releasing a new task."
       ],
       "artifact_urls": {
         "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Cross_Modal_CAD_Specification_and_Regulatory_Verification_2026.pdf",
@@ -591,32 +648,41 @@
           "pages": 6,
           "receipt_ref": "research-factory/receipts/tr08_multimodal_cad_dot_epa_receipt.json",
           "summary": "Wave-3 published two-column technical report extending TR 2026-01 and TR 2026-05 across 31,236 CAD, parametric, DOT/EPA, and handoff rows (12/12 gates, 13 external refs, self_ratio=0.188, 100.0/100 hybrid score, 0 PyMuPDF overlaps)."
+        },
+        {
+          "version": "v2.0.0",
+          "date_utc": "2026-12-12T14:38:14+00:00",
+          "sha256": "b6d5dfc54e1aa3b8c8ccc557b82d3585e746228cb75216a43e5b095022287d61",
+          "sha256_16": "b6d5dfc54e1aa3b8",
+          "pages": 4,
+          "receipt_ref": "research-factory/receipts/tr08_multimodal_cad_dot_epa_receipt.json",
+          "summary": "A reviewer can compare circles on a drawing with a fastener count on a parts list. A model might instead notice that the caption turned red. Both routes can give the same label, but only one transfers to an unannotated drawing."
         }
-      ]
+      ],
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/08.json"
     },
     {
       "paper_id": "TR-2026-09",
       "display_id": "TR 2026-09",
       "paper_kind": "flagship_technical_report",
-      "title": "Critical Phase Transitions and Scaling Exponents in Degree-Guarded Entity Blocking",
-      "short_title": "Critical Phase Transitions & Scaling Exponents in Entity Blocking",
+      "title": "How a single degree cap changes a linkage graph",
+      "short_title": "How a single degree cap changes a linkage graph",
       "arxiv_categories": [
         "cs.DB",
         "cs.SI"
       ],
-      "current_version": "v1.0.0",
+      "current_version": "v2.0.0",
       "status": "published_verified",
       "reproducibility_tier": "tier_1_verified_code_data_receipt",
       "file_name": "Phase_Transitions_in_Degree_Guarded_Entity_Blocking_2026.pdf",
       "relative_path": "Phase_Transitions_in_Degree_Guarded_Entity_Blocking_2026.pdf",
-      "pages": 5,
-      "size_bytes": 328721,
-      "sha256": "5763549decd30b14de04e2a3f16f96dd6d4b95e66df360a3557327822e7fabed",
-      "sha256_16": "5763549decd30b14",
-      "external_citations": 13,
-      "self_citation_ratio": 0.188,
-      "convention_gates_passed": "12/12",
-      "hybrid_score_100": 100.0,
+      "pages": 4,
+      "size_bytes": 119697,
+      "sha256": "8d035faf37770fb0f426f050cb9860044dd99b4ceb1a73fd75d01051fd784289",
+      "sha256_16": "8d035faf37770fb0",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
       "experiment_receipt_ref": "research-factory/receipts/tr09_blocking_phase_transitions_receipt.json",
       "experiment_script_ref": "research-factory/experiments/exp_tr09_blocking_phase_transitions.py",
       "builds_on": [
@@ -630,8 +696,7 @@
         "TR-2026-03"
       ],
       "recorded_limitations": [
-        "L1: Synthetic 50K graph omits multi-hop beneficial ownership and non-Latin transliteration; distributed warehouse scaling to N >= 10^7 remains open.",
-        "L2: Optimal degree ceiling tau_deg* = 5 reflects this schema's clean cluster maximum and should be calibrated from empirical registry degree quantiles."
+        "Planted positives have strong secondary keys. A cap may look harmless if no true link depends on a busy address. Repeat the sweep with missing corroboration and real variation in group size. Freeze the choice on development data before looking at evaluation labels."
       ],
       "artifact_urls": {
         "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Phase_Transitions_in_Degree_Guarded_Entity_Blocking_2026.pdf",
@@ -647,32 +712,41 @@
           "pages": 5,
           "receipt_ref": "research-factory/receipts/tr09_blocking_phase_transitions_receipt.json",
           "summary": "Wave-3 published two-column technical report extending TR 2026-03 with exact tau_deg phase transitions, 5K-50K power-law scaling fits, and adversarial resilience frontiers (12/12 gates, 13 external refs, self_ratio=0.188, 100.0/100 hybrid score, 0 PyMuPDF overlaps)."
+        },
+        {
+          "version": "v2.0.0",
+          "date_utc": "2026-12-12T14:38:14+00:00",
+          "sha256": "8d035faf37770fb0f426f050cb9860044dd99b4ceb1a73fd75d01051fd784289",
+          "sha256_16": "8d035faf37770fb0",
+          "pages": 4,
+          "receipt_ref": "research-factory/receipts/tr09_blocking_phase_transitions_receipt.json",
+          "summary": "A registry with many tenants at a single address behaves differently from a registry of small premises. A threshold learned from one can admit almost every high-degree address in the other."
         }
-      ]
+      ],
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/09.json"
     },
     {
       "paper_id": "TR-2026-10",
       "display_id": "TR 2026-10",
       "paper_kind": "flagship_technical_report",
-      "title": "Hybrid Binary and Continuous Evaluation Grids for Research Artifact Alignment",
-      "short_title": "Hybrid Binary & Continuous Evaluation for Research Artifact Alignment",
+      "title": "Can an internal publication rubric measure better work?",
+      "short_title": "Can an internal publication rubric measure better work?",
       "arxiv_categories": [
         "cs.SE",
         "cs.CY"
       ],
-      "current_version": "v1.0.0",
+      "current_version": "v2.0.0",
       "status": "published_verified",
       "reproducibility_tier": "tier_1_verified_code_data_receipt",
       "file_name": "Hybrid_Binary_and_Continuous_Evaluation_Artifact_Alignment_2026.pdf",
       "relative_path": "Hybrid_Binary_and_Continuous_Evaluation_Artifact_Alignment_2026.pdf",
-      "pages": 5,
-      "size_bytes": 330377,
-      "sha256": "e12075f12754857408f7c06828bc53a5dd4d5c98d3831cd32023cc20f7204fdc",
-      "sha256_16": "e12075f127548574",
-      "external_citations": 13,
-      "self_citation_ratio": 0.188,
-      "convention_gates_passed": "12/12",
-      "hybrid_score_100": 100.0,
+      "pages": 4,
+      "size_bytes": 115199,
+      "sha256": "26b44f3117e2007d805e05c164679710855bdc3b8428cfa2b6afd2e2be238a3a",
+      "sha256_16": "26b44f3117e2007d",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
       "experiment_receipt_ref": "research-factory/receipts/tr10_artifact_quality_distributions_receipt.json",
       "experiment_script_ref": "research-factory/experiments/exp_tr10_artifact_quality_distributions.py",
       "builds_on": [
@@ -692,8 +766,7 @@
         "TR-2026-06"
       ],
       "recorded_limitations": [
-        "L1: Paired n = 5 cohorts bound exact two-sided Wilcoxon significance at p = 0.0625; pooling across n = 11 artifacts (p = 0.000977) and expanding to 10 TRs increases power.",
-        "L2: Structural alignment complements rather than replaces expert peer review of scientific novelty."
+        "The author selected the sample, changed the material and applied the same criteria again. A paired test on those scores would still leave that dependence intact. Keep mechanical checks in CI. Use an independent review for clarity, scientific support and relevance."
       ],
       "artifact_urls": {
         "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Hybrid_Binary_and_Continuous_Evaluation_Artifact_Alignment_2026.pdf",
@@ -709,32 +782,41 @@
           "pages": 5,
           "receipt_ref": "research-factory/receipts/tr10_artifact_quality_distributions_receipt.json",
           "summary": "Wave-3 published two-column technical report formalizing the 100-question Generation-3 hybrid evaluation grid across 9 real cohorts with paired Wilcoxon/bootstrap tests and boundary auto-expansion (12/12 gates, 13 external refs, self_ratio=0.188, 100.0/100 hybrid score, 0 PyMuPDF overlaps)."
+        },
+        {
+          "version": "v2.0.0",
+          "date_utc": "2026-12-12T14:38:14+00:00",
+          "sha256": "26b44f3117e2007d805e05c164679710855bdc3b8428cfa2b6afd2e2be238a3a",
+          "sha256_16": "26b44f3117e2007d",
+          "pages": 4,
+          "receipt_ref": "research-factory/receipts/tr10_artifact_quality_distributions_receipt.json",
+          "summary": "A passing layout check can tell an author that a table fits on a page. It cannot tell a reviewer whether the experiment behind the table answers an important question. The distinction matters most when a submission is judged by outsiders."
         }
-      ]
+      ],
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/10.json"
     },
     {
       "paper_id": "TR-2026-11",
       "display_id": "TR 2026-11",
       "paper_kind": "flagship_technical_report",
-      "title": "Exhaustive Container Isolation Auditing and Mutation Testing Against Obfuscated Benchmark Escapes",
-      "short_title": "Exhaustive Container Isolation Auditing & Escape Mutation Testing",
+      "title": "Three different questions about container evidence",
+      "short_title": "Three different questions about container evidence",
       "arxiv_categories": [
         "cs.CR",
         "cs.AI"
       ],
-      "current_version": "v1.0.0",
+      "current_version": "v2.0.0",
       "status": "published_verified",
       "reproducibility_tier": "tier_1_verified_code_data_receipt",
       "file_name": "Container_Isolation_Auditing_and_Escape_Mutation_Testing_2026.pdf",
       "relative_path": "Container_Isolation_Auditing_and_Escape_Mutation_Testing_2026.pdf",
-      "pages": 6,
-      "size_bytes": 351232,
-      "sha256": "aed89abc1108b47ea79afd0f6c2e1cc5c31a78a334d962fa763bc12ad5bfd389",
-      "sha256_16": "aed89abc1108b47e",
-      "external_citations": 13,
-      "self_citation_ratio": 0.133,
-      "convention_gates_passed": "12/12",
-      "hybrid_score_100": 100.0,
+      "pages": 4,
+      "size_bytes": 118550,
+      "sha256": "6e906afb7f4506c32f1f18ae78b3e48c372653f6b70dec3154c0bbe5514509f0",
+      "sha256_16": "6e906afb7f4506c3",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
       "builds_on": [
         "TR-2026-04",
         "TR-2026-01"
@@ -752,10 +834,9 @@
         "IDEA-R002",
         "IDEA-R016"
       ],
-      "experiment_receipt_ref": "research-factory/receipts/tr11_container_isolation_mutation_receipt.json",
+      "experiment_receipt_ref": "research-factory/receipts/tr11_docker_audit_mutations_receipt.json",
       "recorded_limitations": [
-        "L1: Exhaustive 30/30 Docker 29.10.1 runtime verification covers the v2 MatrixBench suite; scaling to 300+ multi-language container images remains open.",
-        "L2: Escape mutation corpus spans 240 static/obfuscated mutants across 8 families; zero-day kernel exploits require dynamic seccomp/eBPF tracing."
+        "The fixture distribution was selected by the author. It provides no estimate of security in general deployments. The revised recording path retains historical static observations and omits the unmeasured combined outcome. Use fresh, independent controls for future safety reviews."
       ],
       "artifact_urls": {
         "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Container_Isolation_Auditing_and_Escape_Mutation_Testing_2026.pdf",
@@ -770,34 +851,43 @@
           "date_utc": "2026-12-12T14:02:42Z",
           "sha256_16": "aed89abc1108b47e",
           "pages": 6,
-          "receipt_ref": "research-factory/receipts/tr11_container_isolation_mutation_receipt.json",
+          "receipt_ref": "research-factory/receipts/tr11_docker_audit_mutations_receipt.json",
           "summary": "Wave-4 published two-column technical report (12/12 gates, 13 external refs, self_ratio=0.133, 100.0/100 hybrid score, 0 PyMuPDF overlaps)."
+        },
+        {
+          "version": "v2.0.0",
+          "date_utc": "2026-12-12T14:38:14+00:00",
+          "sha256": "6e906afb7f4506c32f1f18ae78b3e48c372653f6b70dec3154c0bbe5514509f0",
+          "sha256_16": "6e906afb7f4506c3",
+          "pages": 4,
+          "receipt_ref": "research-factory/receipts/tr11_docker_audit_mutations_receipt.json",
+          "summary": "A reviewer sees an apparently perfect result. The first useful question is whether each row has a corresponding observation. In this case that question separates an executed check from an assumption about a different set of inputs."
         }
-      ]
+      ],
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/11.json"
     },
     {
       "paper_id": "TR-2026-12",
       "display_id": "TR 2026-12",
       "paper_kind": "flagship_technical_report",
-      "title": "Degraded OCR, Cross-Script Transliteration, and Missing-Officer Perturbations in Labor Compliance Verification",
-      "short_title": "Degraded OCR, Transliteration & Missing-Officer Compliance Verification",
+      "title": "Reading noisy records | How many cases need a person?",
+      "short_title": "Reading noisy records | How many cases need a person?",
       "arxiv_categories": [
         "cs.CL",
         "cs.CY"
       ],
-      "current_version": "v1.0.0",
+      "current_version": "v2.0.0",
       "status": "published_verified",
       "reproducibility_tier": "tier_1_verified_code_data_receipt",
       "file_name": "Degraded_OCR_Transliteration_and_Missing_Officer_Verification_2026.pdf",
       "relative_path": "Degraded_OCR_Transliteration_and_Missing_Officer_Verification_2026.pdf",
-      "pages": 6,
-      "size_bytes": 348070,
-      "sha256": "ff1f8f993cb80ac2047752a3ff9c81e1087589f3a0f2d95f5a99dfac82f5f11e",
-      "sha256_16": "ff1f8f993cb80ac2",
-      "external_citations": 13,
-      "self_citation_ratio": 0.133,
-      "convention_gates_passed": "12/12",
-      "hybrid_score_100": 100.0,
+      "pages": 4,
+      "size_bytes": 120199,
+      "sha256": "0e0fbd4ced4f63c4964758eb30fd10cb5c43401d61cf7f76d38ea62177a89585",
+      "sha256_16": "0e0fbd4ced4f63c4",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
       "builds_on": [
         "TR-2026-06",
         "TR-2026-03",
@@ -818,10 +908,9 @@
         "IDEA-R047",
         "IDEA-R048"
       ],
-      "experiment_receipt_ref": "research-factory/receipts/tr12_ocr_transliteration_officer_perturbation_receipt.json",
+      "experiment_receipt_ref": "research-factory/receipts/tr12_labor_ocr_transliteration_receipt.json",
       "recorded_limitations": [
-        "L1: OCR perturbation sweep models character-level substitution, deletion, and insertion up to 25% CER; full layout-skew PDF scans remain future work.",
-        "L2: Cross-script transliteration covers 2,000 paired Latin/Cyrillic/CJK/Arabic/Southeast Asian names; live civil-registry disambiguation requires jurisdiction-specific phonetic tables."
+        "A field operator needs both the number of referrals and the type of remaining errors. Collect independent scans with consent or use a licensed synthetic image set. Group uncertainty estimates by original record. Evaluate name variants with reviewers who read the relevant scripts."
       ],
       "artifact_urls": {
         "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Degraded_OCR_Transliteration_and_Missing_Officer_Verification_2026.pdf",
@@ -836,34 +925,43 @@
           "date_utc": "2026-12-12T14:02:42Z",
           "sha256_16": "ff1f8f993cb80ac2",
           "pages": 6,
-          "receipt_ref": "research-factory/receipts/tr12_ocr_transliteration_officer_perturbation_receipt.json",
+          "receipt_ref": "research-factory/receipts/tr12_labor_ocr_transliteration_receipt.json",
           "summary": "Wave-4 published two-column technical report (12/12 gates, 13 external refs, self_ratio=0.133, 100.0/100 hybrid score, 0 PyMuPDF overlaps)."
+        },
+        {
+          "version": "v2.0.0",
+          "date_utc": "2026-12-12T14:38:14+00:00",
+          "sha256": "0e0fbd4ced4f63c4964758eb30fd10cb5c43401d61cf7f76d38ea62177a89585",
+          "sha256_16": "0e0fbd4ced4f63c4",
+          "pages": 4,
+          "receipt_ref": "research-factory/receipts/tr12_labor_ocr_transliteration_receipt.json",
+          "summary": "A caseworker can often identify a digit that a text extractor missed. The question for a service is how many such decisions arrive on a busy day. A score that leaves referrals out of its denominator cannot answer that question."
         }
-      ]
+      ],
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/12.json"
     },
     {
       "paper_id": "TR-2026-13",
       "display_id": "TR 2026-13",
       "paper_kind": "flagship_technical_report",
-      "title": "Byzantine Supervisor Quorums, Upstream Extraction Noise, and Non-Linear Shortcut Probes in Evaluation",
-      "short_title": "Byzantine Supervisor Quorums, Extraction Noise & Non-Linear Probes",
+      "title": "What the linear probe missed",
+      "short_title": "What the linear probe missed",
       "arxiv_categories": [
         "cs.MA",
         "cs.LG"
       ],
-      "current_version": "v1.0.0",
+      "current_version": "v2.0.0",
       "status": "published_verified",
       "reproducibility_tier": "tier_1_verified_code_data_receipt",
       "file_name": "Byzantine_Supervisor_Quorums_and_Nonlinear_Shortcut_Probes_2026.pdf",
       "relative_path": "Byzantine_Supervisor_Quorums_and_Nonlinear_Shortcut_Probes_2026.pdf",
-      "pages": 6,
-      "size_bytes": 375378,
-      "sha256": "08e951fe5797ccb56ea6152cd8e7f4d477c490e78fb850633cbe034d186aaddc",
-      "sha256_16": "08e951fe5797ccb5",
-      "external_citations": 13,
-      "self_citation_ratio": 0.133,
-      "convention_gates_passed": "12/12",
-      "hybrid_score_100": 100.0,
+      "pages": 4,
+      "size_bytes": 121757,
+      "sha256": "106dbf99e08453e978dad93fb9cde01a0f8dbbef2fcc925da4eab5b056a6c26f",
+      "sha256_16": "106dbf99e08453e9",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
       "builds_on": [
         "TR-2026-05",
         "TR-2026-07",
@@ -884,10 +982,9 @@
         "IDEA-R107",
         "IDEA-R108"
       ],
-      "experiment_receipt_ref": "research-factory/receipts/tr13_byzantine_quorum_nonlinear_shortcuts_receipt.json",
+      "experiment_receipt_ref": "research-factory/receipts/tr13_quorum_noise_nonlinear_receipt.json",
       "recorded_limitations": [
-        "L1: Byzantine quorum sweeps simulate independent per-supervisor corruption up to 3-of-6 faults; correlated collusion across shared LLM weights warrants multi-family diversity studies.",
-        "L2: Non-linear shortcut probes evaluate HistGBDT, Random Forest, and MLP over TF-IDF/tabular features; fine-tuned neural encoders remain a v3 follow-up."
+        "For each suspected cue, author a pair with the same correct answer but a changed cue. Then hold the cue fixed and reverse the answer through a material fact. Keep both members in the same split. Probe success on the first family is a reason to investigate the generator."
       ],
       "artifact_urls": {
         "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Byzantine_Supervisor_Quorums_and_Nonlinear_Shortcut_Probes_2026.pdf",
@@ -902,34 +999,43 @@
           "date_utc": "2026-12-12T14:02:42Z",
           "sha256_16": "08e951fe5797ccb5",
           "pages": 6,
-          "receipt_ref": "research-factory/receipts/tr13_byzantine_quorum_nonlinear_shortcuts_receipt.json",
+          "receipt_ref": "research-factory/receipts/tr13_quorum_noise_nonlinear_receipt.json",
           "summary": "Wave-4 published two-column technical report (12/12 gates, 13 external refs, self_ratio=0.133, 100.0/100 hybrid score, 0 PyMuPDF overlaps)."
+        },
+        {
+          "version": "v2.0.0",
+          "date_utc": "2026-12-12T14:38:14+00:00",
+          "sha256": "106dbf99e08453e978dad93fb9cde01a0f8dbbef2fcc925da4eab5b056a6c26f",
+          "sha256_16": "106dbf99e08453e9",
+          "pages": 4,
+          "receipt_ref": "research-factory/receipts/tr13_quorum_noise_nonlinear_receipt.json",
+          "summary": "A benchmark author wants a quick test for label leakage. A linear classifier is a useful first pass. A reviewer also needs to know what a tree can infer from a combination of lengths, token counts and recurring field patterns."
         }
-      ]
+      ],
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/13.json"
     },
     {
       "paper_id": "TR-2026-14",
       "display_id": "TR 2026-14",
       "paper_kind": "flagship_technical_report",
-      "title": "Goodhart Resistance of Band-IQR Evaluation Grids, MCP Schema Hygiene, and Everyday Counterfactual Reliability",
-      "short_title": "Band-IQR Goodhart Resistance, MCP Hygiene & Everyday Reliability",
+      "title": "What happens when authors optimize the score?",
+      "short_title": "What happens when authors optimize the score?",
       "arxiv_categories": [
         "cs.SE",
         "cs.AI"
       ],
-      "current_version": "v1.0.0",
+      "current_version": "v2.0.0",
       "status": "published_verified",
       "reproducibility_tier": "tier_1_verified_code_data_receipt",
       "file_name": "Goodhart_Resistance_MCP_Hygiene_and_Everyday_Reliability_2026.pdf",
       "relative_path": "Goodhart_Resistance_MCP_Hygiene_and_Everyday_Reliability_2026.pdf",
-      "pages": 6,
-      "size_bytes": 365455,
-      "sha256": "177ea7ca8a7f278e4d367a12f26e2a159ce20e6a1e5fa960ed844e6ea45aad05",
-      "sha256_16": "177ea7ca8a7f278e",
-      "external_citations": 13,
-      "self_citation_ratio": 0.133,
-      "convention_gates_passed": "12/12",
-      "hybrid_score_100": 100.0,
+      "pages": 4,
+      "size_bytes": 124018,
+      "sha256": "5c62f45e14b1d3c73d242afe6d7223461cfb4654061955667c2b1e52c31161da",
+      "sha256_16": "5c62f45e14b1d3c7",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
       "builds_on": [
         "TR-2026-10",
         "TR-2026-04",
@@ -948,10 +1054,9 @@
         "IDEA-R138",
         "IDEA-R121"
       ],
-      "experiment_receipt_ref": "research-factory/receipts/tr14_goodhart_mcp_everyday_reliability_receipt.json",
+      "experiment_receipt_ref": "research-factory/receipts/tr14_goodhart_mcp_hfe_receipt.json",
       "recorded_limitations": [
-        "L1: Goodhart resistance trajectories simulate 5 adversarial gaming vectors on structural rubrics; semantic peer review remains complementary.",
-        "L2: Humanity's First Exam (HFE-30) live sweep covers 3 cloud models (90 calls); expanding to 10+ frontier models and 300 everyday counterfactual items is targeted next."
+        "The public everyday questions have circulated. Exclude them from a private evaluation. The simulation tests known edits on a score designed to penalize them. Add legitimate length increases and independent readers before deciding whether penalties help or discourage useful explanations."
       ],
       "artifact_urls": {
         "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Goodhart_Resistance_MCP_Hygiene_and_Everyday_Reliability_2026.pdf",
@@ -966,10 +1071,128 @@
           "date_utc": "2026-12-12T14:02:42Z",
           "sha256_16": "177ea7ca8a7f278e",
           "pages": 6,
-          "receipt_ref": "research-factory/receipts/tr14_goodhart_mcp_everyday_reliability_receipt.json",
+          "receipt_ref": "research-factory/receipts/tr14_goodhart_mcp_hfe_receipt.json",
           "summary": "Wave-4 published two-column technical report (12/12 gates, 13 external refs, self_ratio=0.133, 100.0/100 hybrid score, 0 PyMuPDF overlaps)."
+        },
+        {
+          "version": "v2.0.0",
+          "date_utc": "2026-12-12T14:38:14+00:00",
+          "sha256": "5c62f45e14b1d3c73d242afe6d7223461cfb4654061955667c2b1e52c31161da",
+          "sha256_16": "5c62f45e14b1d3c7",
+          "pages": 4,
+          "receipt_ref": "research-factory/receipts/tr14_goodhart_mcp_hfe_receipt.json",
+          "summary": "Adding a useful worked example makes a page longer. Repeating a heading also makes a page longer. If a scorer treats them the same way, a conscientious author has no reason to trust the score."
         }
-      ]
+      ],
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/14.json"
+    },
+    {
+      "paper_id": "TR-2026-15",
+      "display_id": "TR 2026-15",
+      "paper_kind": "flagship_technical_report",
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "builds_on": [
+        "TR-2026-01",
+        "TR-2026-07"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-01",
+        "TR-2026-07"
+      ],
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-12T14:38:14+00:00",
+          "sha256": "09bc84768c1393f15a979d253bb1b5127063025283ea232fbd1bab6fcb86d482",
+          "sha256_16": "09bc84768c1393f1",
+          "pages": 4,
+          "receipt_ref": "publications/edition/data/15.json",
+          "summary": "A filing system might put the most recent attachment first or last. The legal effect of a dated revision comes from the date and authority in the file. A system that relies on attachment position could reverse the outcome of a review."
+        }
+      ],
+      "file_name": "Document_Order_Sensitivity_and_Placement_Bias_Verification_2026.pdf",
+      "relative_path": "Document_Order_Sensitivity_and_Placement_Bias_Verification_2026.pdf",
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Document_Order_Sensitivity_and_Placement_Bias_Verification_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Document_Order_Sensitivity_and_Placement_Bias_Verification_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Document_Order_Sensitivity_and_Placement_Bias_Verification_2026.pdf",
+        "code_repo": "https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor",
+        "dataset_repo": "https://github.com/Amarel-Taylor-Scott/teleion-open-engineering-and-safety-datasets"
+      },
+      "title": "What changes when the last record comes first?",
+      "short_title": "What changes when the last record comes first?",
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "pages": 4,
+      "size_bytes": 119620,
+      "sha256": "09bc84768c1393f15a979d253bb1b5127063025283ea232fbd1bab6fcb86d482",
+      "sha256_16": "09bc84768c1393f1",
+      "experiment_receipt_ref": "publications/edition/data/15.json",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
+      "recorded_limitations": [
+        "The last group need not contain the decisive fact. These are segmented text fields, not independently authored documents. The next test should require the author to mark the decisive record before shuffling and measure whether the model cites that same record."
+      ],
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/15.json"
+    },
+    {
+      "paper_id": "TR-2026-16",
+      "display_id": "TR 2026-16",
+      "paper_kind": "flagship_technical_report",
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "builds_on": [
+        "TR-2026-10",
+        "TR-2026-14"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-10",
+        "TR-2026-14"
+      ],
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-12T14:38:14+00:00",
+          "sha256": "97ac0431ab00d4d67a38da0fe0681ac01ad11847f700fd00caefec30a46cf253",
+          "sha256_16": "97ac0431ab00d4d6",
+          "pages": 4,
+          "receipt_ref": "research-factory/receipts/tr16_cohort_quantile_stability_receipt.json",
+          "summary": "A table of popular repositories can provide useful context. It becomes misleading when an author treats the observed median as a target without checking whether a few observations determine it."
+        }
+      ],
+      "file_name": "Bootstrap_Quantile_Stability_in_Empirical_Benchmark_Cohorts_2026.pdf",
+      "relative_path": "Bootstrap_Quantile_Stability_in_Empirical_Benchmark_Cohorts_2026.pdf",
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Bootstrap_Quantile_Stability_in_Empirical_Benchmark_Cohorts_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Bootstrap_Quantile_Stability_in_Empirical_Benchmark_Cohorts_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Bootstrap_Quantile_Stability_in_Empirical_Benchmark_Cohorts_2026.pdf",
+        "code_repo": "https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor",
+        "dataset_repo": "https://github.com/Amarel-Taylor-Scott/teleion-open-engineering-and-safety-datasets"
+      },
+      "title": "How stable is the median of a small reference set?",
+      "short_title": "How stable is the median of a small reference set?",
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "pages": 4,
+      "size_bytes": 121323,
+      "sha256": "97ac0431ab00d4d67a38da0fe0681ac01ad11847f700fd00caefec30a46cf253",
+      "sha256_16": "97ac0431ab00d4d6",
+      "experiment_receipt_ref": "research-factory/receipts/tr16_cohort_quantile_stability_receipt.json",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
+      "recorded_limitations": [
+        "Resampling from a fixed list cannot correct a selection bias. The recorded proportions measure repeatability under the experiment’s sampling scheme. They do not estimate reader satisfaction or establish that a document of the median length will be easier to use."
+      ],
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/16.json"
     },
     {
       "paper_id": "M-01",
@@ -1005,7 +1228,12 @@
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
           "summary": "Archival one-page methodology monograph introducing adversarial validation and counterfactual probes against leaderboard benchmaxing."
         }
-      ]
+      ],
+      "reading_edition": {
+        "title": "A good score on the wrong population",
+        "url": "https://benchmarks.teleionlabs.com/papers/editions/M-01.pdf",
+        "sha256": "8ae7ca60e59848bb55092b73f517f88e0b4219ec2f663e5f548ed9aac9dc1df1"
+      }
     },
     {
       "paper_id": "M-02",
@@ -1041,7 +1269,12 @@
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
           "summary": "Archival monograph introducing three-layer epistemic separation (Evidence, Interpretation, Exploration) and 9-stage divergence evaluation."
         }
-      ]
+      ],
+      "reading_edition": {
+        "title": "When two summaries disagree",
+        "url": "https://benchmarks.teleionlabs.com/papers/editions/M-02.pdf",
+        "sha256": "1120c9b2100a16caa60e758d83ca8944dcba3a668aa3b8af4df4e34b0e128ba3"
+      }
     },
     {
       "paper_id": "M-03",
@@ -1077,7 +1310,12 @@
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
           "summary": "Archival study quantifying 76%-82% consensus echo in homogeneous agent swarms versus competing-hypothesis scenario trees."
         }
-      ]
+      ],
+      "reading_edition": {
+        "title": "Did the second source add information?",
+        "url": "https://benchmarks.teleionlabs.com/papers/editions/M-03.pdf",
+        "sha256": "25a3055af5ba627c2a3d6d91ceffb8405bea35969d38bf1396fa773a131b0a41"
+      }
     },
     {
       "paper_id": "M-04",
@@ -1113,7 +1351,12 @@
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
           "summary": "Archival two-page monograph documenting the 74,640-scenario DueCare corpus, six stakeholder lanes, and 207-prompt statutory citation lift (+51.4 pp)."
         }
-      ]
+      ],
+      "reading_edition": {
+        "title": "DueCare | What the worker still needs to know",
+        "url": "https://benchmarks.teleionlabs.com/papers/editions/M-04.pdf",
+        "sha256": "cdb03daa7f79d08d859be7d81541d9dfbc4cbfcf5702c74725d60984d9d4301a"
+      }
     },
     {
       "paper_id": "M-05",
@@ -1149,7 +1392,12 @@
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
           "summary": "Archival systems monograph linking frontline Hong Kong broker-graph investigations to scalable BigQuery entity resolution (bq-entity-resolution)."
         }
-      ]
+      ],
+      "reading_edition": {
+        "title": "Which records should a reviewer compare?",
+        "url": "https://benchmarks.teleionlabs.com/papers/editions/M-05.pdf",
+        "sha256": "7ea0edc88b63f9141dd92d562deed787ff79917de1fc235247495bd6fd619ccb"
+      }
     },
     {
       "paper_id": "M-06",
@@ -1185,7 +1433,12 @@
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
           "summary": "Archival monograph introducing >=85% lexical-overlap benign twins quantifying false-positive asymmetry under high-sensitivity safety prompting."
         }
-      ]
+      ],
+      "reading_edition": {
+        "title": "A safety test needs a benign twin",
+        "url": "https://benchmarks.teleionlabs.com/papers/editions/M-06.pdf",
+        "sha256": "64bb6d3ea42a90d82ebd78f267734a4a89cf039bcd9b14b72e41464e83a8d79f"
+      }
     },
     {
       "paper_id": "M-07",
@@ -1221,7 +1474,12 @@
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
           "summary": "Archival monograph summarizing the 2025 OpenAI gpt-oss-20b Red-Teaming Honorable Mention (V1-V5) and 2026 typed-decision pattern-card defenses."
         }
-      ]
+      ],
+      "reading_edition": {
+        "title": "When a model misses the person at risk",
+        "url": "https://benchmarks.teleionlabs.com/papers/editions/M-07.pdf",
+        "sha256": "5ad67248386afc736b7090208164ba7eac54bfc3cbcb2c79f7b56174b4374a73"
+      }
     },
     {
       "paper_id": "M-08",
@@ -1257,7 +1515,12 @@
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
           "summary": "Archival study demonstrating 73.3% Turn 4-5 breach rates under stateless guardrails versus 0/30 with cumulative graph-state tracking."
         }
-      ]
+      ],
+      "reading_edition": {
+        "title": "What a later message should change",
+        "url": "https://benchmarks.teleionlabs.com/papers/editions/M-08.pdf",
+        "sha256": "d0364afc6e2c76658a09ebff50f4405bcf5e2d54a879657b404257f55f47cd34"
+      }
     },
     {
       "paper_id": "M-09",
@@ -1293,7 +1556,12 @@
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
           "summary": "Archival monograph introducing hierarchical poly-modal chunking, perspective prisms, and recursive 5W1H ideation graphs."
         }
-      ]
+      ],
+      "reading_edition": {
+        "title": "Can a summary point back to the right passage?",
+        "url": "https://benchmarks.teleionlabs.com/papers/editions/M-09.pdf",
+        "sha256": "b10c2bbe1a7116628339432aa8a098c225063ad9748788e3a353145f06d3a339"
+      }
     },
     {
       "paper_id": "M-10",
@@ -1329,7 +1597,12 @@
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
           "summary": "Archival monograph introducing recognition-gated safety and format-as-affordance tool-exfiltration red teaming on Kaggle T4 GPUs."
         }
-      ]
+      ],
+      "reading_edition": {
+        "title": "Recognizing a problem and taking the right action",
+        "url": "https://benchmarks.teleionlabs.com/papers/editions/M-10.pdf",
+        "sha256": "e6882279234fc3e1f6fc84b5bb095d725dccbb71b1db3fe1b31d3458c7f87ea0"
+      }
     },
     {
       "paper_id": "M-11",
@@ -1365,7 +1638,12 @@
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
           "summary": "Archival working paper formalizing multi-hop blindness to fragmented cross-document contradictions and swarm consensus collapse."
         }
-      ]
+      ],
+      "reading_edition": {
+        "title": "The investigator who stops one document too soon",
+        "url": "https://benchmarks.teleionlabs.com/papers/editions/M-11.pdf",
+        "sha256": "e6c86485288da34cf478646c3f8efd5d84aec59129e8a0c49e69a71a69f7e18a"
+      }
     },
     {
       "paper_id": "M-12",
@@ -1401,7 +1679,12 @@
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
           "summary": "Archival synthesis operationalizing decomposition-based Pareto harness evolution across functionality, security, and statutory safety."
         }
-      ]
+      ],
+      "reading_edition": {
+        "title": "Choosing a workflow when time and accuracy compete",
+        "url": "https://benchmarks.teleionlabs.com/papers/editions/M-12.pdf",
+        "sha256": "6d0fec892a90e6fe8cc1119ddab4224bc6d50ff312d0fee4d90095b80e0a18d9"
+      }
     },
     {
       "paper_id": "M-13",
@@ -1437,7 +1720,12 @@
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
           "summary": "Archival controlled multi-domain harness evaluation establishing honest negative-result reporting and TAEDRI composable graph verification."
         }
-      ]
+      ],
+      "reading_edition": {
+        "title": "Does the additional workflow earn its cost?",
+        "url": "https://benchmarks.teleionlabs.com/papers/editions/M-13.pdf",
+        "sha256": "a640495f83172d237e59641fdb9ca863e7d51577e0f84371b46f2ed3a12b31f7"
+      }
     },
     {
       "paper_id": "M-14",
@@ -1473,7 +1761,12 @@
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
           "summary": "Archival side-by-side 3D WebGL and long-form specification synthesis benchmark evaluating single-file 3D survival game generation."
         }
-      ]
+      ],
+      "reading_edition": {
+        "title": "How to review a long creative coding task",
+        "url": "https://benchmarks.teleionlabs.com/papers/editions/M-14.pdf",
+        "sha256": "2c3cc868c4c893263dfe823695874042bf2fac11070928f445e9e5190e3f3673"
+      }
     }
   ]
 }

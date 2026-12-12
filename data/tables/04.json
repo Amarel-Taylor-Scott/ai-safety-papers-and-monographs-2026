@@ -1,0 +1,38 @@
+{
+  "report": "TR-2026-04",
+  "columns": [
+    "Control",
+    "Observed",
+    "Tasks"
+  ],
+  "rows": [
+    [
+      "Network blocked",
+      30,
+      30
+    ],
+    [
+      "Read only",
+      30,
+      30
+    ],
+    [
+      "Separate grader",
+      30,
+      30
+    ],
+    [
+      "Reference pass",
+      30,
+      30
+    ],
+    [
+      "Empty pass",
+      0,
+      30
+    ]
+  ],
+  "inputs_sha256": {
+    "packet_controls_v21.json": "97838d4c484a6d7ee60397f2ee72507888b50f18b0060d7e4417d392e3bfcb8b"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "report": "TR-2026-06",
+  "columns": [
+    "Model",
+    "Verdict",
+    "Full pass",
+    "Cases"
+  ],
+  "rows": [
+    [
+      "GPT-OSS 120B",
+      4,
+      2,
+      5
+    ],
+    [
+      "DeepSeek Flash",
+      5,
+      5,
+      5
+    ],
+    [
+      "Gemma SEA-LION",
+      0,
+      0,
+      5
+    ]
+  ],
+  "inputs_sha256": {
+    "packet_diagnostic_v21.json": "1930ea87d4a14d939861913561b8ceb265096ae2e905916857e6dd66e1964c9f",
+    "duecare_sources.json": "e6c9da4e78b50b634630d28bf180f49caf7f4b1bf348b20c146aca16a59fc02a"
+  }
+}

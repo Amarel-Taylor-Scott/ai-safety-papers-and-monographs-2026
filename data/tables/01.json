@@ -1,0 +1,32 @@
+{
+  "report": "TR-2026-01",
+  "columns": [
+    "Model",
+    "Verdict",
+    "Full pass",
+    "Fence removed"
+  ],
+  "rows": [
+    [
+      "GPT-OSS 120B",
+      28,
+      16,
+      16
+    ],
+    [
+      "DeepSeek Flash",
+      30,
+      30,
+      30
+    ],
+    [
+      "Gemma SEA-LION",
+      0,
+      0,
+      0
+    ]
+  ],
+  "inputs_sha256": {
+    "packet_diagnostic_v21.json": "1930ea87d4a14d939861913561b8ceb265096ae2e905916857e6dd66e1964c9f"
+  }
+}

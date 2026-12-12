@@ -1,0 +1,38 @@
+{
+  "report": "TR-2026-14",
+  "columns": [
+    "Edit",
+    "Increasing",
+    "Band + gate"
+  ],
+  "rows": [
+    [
+      "Extra keywords",
+      43.604,
+      -78.7218
+    ],
+    [
+      "More badges",
+      38.8541,
+      -93.7373
+    ],
+    [
+      "Self-citations",
+      34.7291,
+      -70.7388
+    ],
+    [
+      "Long titles",
+      27.0216,
+      -75.6228
+    ],
+    [
+      "Extra headings",
+      34.2847,
+      -83.103
+    ]
+  ],
+  "inputs_sha256": {
+    "tr14_goodhart_mcp_hfe_receipt.json": "149130719a7fc9630b88dbd0f17554c10869f634f408fd08bd44fcd10ec44b9b"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "report": "TR-2026-15",
+  "columns": [
+    "Encoding",
+    "Usual (%)",
+    "Min (%)",
+    "Flips"
+  ],
+  "rows": [
+    [
+      "Truncated",
+      20.35,
+      20.0,
+      1420
+    ],
+    [
+      "Recency",
+      25.3,
+      21.8,
+      1169
+    ],
+    [
+      "Position",
+      26.55,
+      18.75,
+      1842
+    ],
+    [
+      "Pooled",
+      26.4,
+      26.4,
+      0
+    ]
+  ],
+  "inputs_sha256": {
+    "ordering.json": "e2e086a66c1ad174943dc041a22fe7acc67849f3657656373b37296157026b97"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "report": "TR-2026-10",
+  "columns": [
+    "Internal rubric",
+    "Before",
+    "After",
+    "Items"
+  ],
+  "rows": [
+    [
+      "Repositories",
+      42.754,
+      92.298,
+      5
+    ],
+    [
+      "Papers",
+      90.91,
+      100.0,
+      5
+    ],
+    [
+      "Pooled",
+      64.6891,
+      95.0218,
+      11
+    ]
+  ],
+  "inputs_sha256": {
+    "tr10_artifact_quality_distributions_receipt.json": "b3c973d34e913df97a026b1f6487f8563874454631d3f2c53a93b2676bc1bb67"
+  }
+}

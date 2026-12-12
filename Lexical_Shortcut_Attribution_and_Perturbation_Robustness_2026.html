@@ -1,0 +1,1015 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>What a text classifier can guess from measurement values</title><style>@page{size:letter;margin:0}
+*{box-sizing:border-box}
+html{background:#ebece9;color:#172e39;-webkit-print-color-adjust:exact}
+body{margin:0;font:12.35pt/1.35 STIXGeneral,serif}
+section{margin:15pt auto;background:white;width:612pt;height:792pt;padding:45pt 49pt;position:relative;break-after:page}
+section:last-child{break-after:auto}
+header,footer,.meta,.tag,th,.tiny{font:600 8.4pt/1.35 Arial,sans-serif;letter-spacing:.075em;text-transform:uppercase}
+header,footer{display:flex;justify-content:space-between;align-items:center;border-bottom:1.3pt solid #163543;padding-bottom:8pt;color:#254756;margin-bottom:26pt}
+header b{color:#006c73}
+footer{position:absolute;margin:0;left:49pt;right:49pt;bottom:32pt;border:0;border-top:.7pt solid #88a2a6;padding:8pt 0 0}
+h1,h2,h3,p{margin:0 0 10pt}
+h1{font-size:26pt;line-height:1.46;letter-spacing:-.02em;margin:12pt 0 15pt}
+h2{font-size:18.4pt;line-height:1.12;color:#143f4b;margin:0 0 10pt}
+h3{font-size:14.5pt;color:#155364}
+.tag,.tiny{color:#007268}
+.meta{letter-spacing:0;text-transform:none;font-size:10pt;line-height:1.55}
+.by{margin-bottom:18pt;border-bottom:.6pt solid #9bb3b5;padding-bottom:13pt}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:23pt}
+.cols>*{min-width:0}
+.flow{columns:2;column-gap:23pt;text-align:left;hyphens:auto}
+.abstract{margin:15pt 0 14pt}
+.abstract p{font-size:12.65pt}
+.def{margin-top:13pt;padding:12pt 15pt;background:#eef5f3}
+.def p{margin:0}
+.tag{margin:0 0 8pt}
+.panel{padding:14pt 0 0;border-top:.7pt solid #adc1bf;margin-top:13pt}
+table{font-family:Arial,sans-serif;border-collapse:collapse;width:100%;margin:8pt 0 15pt;font-size:10pt;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:5pt 7pt;border-bottom:.4pt solid #bad0cf}
+th{color:white;background:#1d4352;font-size:8.2pt;letter-spacing:.02em}
+td:first-child,th:first-child{text-align:left}
+tr:nth-child(odd) td{background:#f0f5f5}
+a{color:#005c86;text-decoration:none}
+svg{width:100%;height:auto;display:block}
+small,.caption{font:9.4pt/1.37 Arial,sans-serif;color:#325361;display:block}
+.caption{margin:4pt 0 10pt}
+.refs-list{columns:2;column-gap:21pt;list-style:none;margin:18pt 0 0;padding:0;counter-reset:ref}
+li{font-size:11.25pt;line-height:1.28;break-inside:avoid;padding:0 0 11pt 19pt;overflow-wrap:anywhere;position:relative;counter-increment:ref}
+li:before{content:counter(ref,decimal-leading-zero);position:absolute;left:0;top:1pt;font:600 9pt Arial;color:#006c73}
+li a{font:8.65pt/1.35 Arial,sans-serif;display:block;margin-top:2pt}
+.sources{font:9pt/1.45 monospace;overflow-wrap:anywhere}
+.review h1{font-size:28pt}
+.review .cols{margin-top:18pt}
+@media print{html{background:white}section{margin:0}}
+@media screen and (max-width:830px){section{width:100%;height:auto;min-height:0;padding:6vw;margin:1em 0}footer{position:static;margin-top:2em}.flow,.refs-list{columns:1}.cols{grid-template-columns:100%;gap:8pt}h1{font-size:23pt}th,td{font-size:8pt;padding:3pt}header,footer{font-size:7.2pt;gap:15pt}}
+</style></head><body><section><header><b>TELEION LABS &nbsp; / &nbsp; Technical report</b><span>TR 2026-07</span></header><main><div class="tag">Research series &nbsp; / &nbsp; TR 2026-07</div><h1>What a text classifier can guess from measurement values</h1>
+    <div class="by"><strong>Taylor Amarel</strong> &nbsp; / &nbsp; Teleion Labs Incorporated
+    <div class="meta">Correspondence &nbsp; <a href="mailto:taylor@teleionlabs.com">taylor@teleionlabs.com</a></div></div>
+    <div class="abstract"><h2>Abstract</h2><div class="flow"><p>A classifier may predict an inspection outcome from the way a quantity is written. We fitted word-based linear probes to four generated tracks and compared the original text with copies whose numeric tokens were masked. Each track has 500 stress examples. In the two measurement tracks the raw probes got 214 and 272 cases right. With numbers masked the counts fell to 99 and 101, close to the expectation for a uniform five-class guess. The other two tracks changed much less. A masking experiment can remove the evidence a competent reviewer needs, so a lower score cannot certify an improved task. We use the difference to locate where to inspect the generator. The useful follow-up is a matched pair with the same units and similar values on either side of a threshold. We also show how the conclusion changes when the probe sees a different representation.</p></div></div>
+    <div class="panel"><div class="cols"><div><h2>1 &nbsp; Introduction</h2><p>Consider a generator that prints compliant measurements to one decimal place and violations to three places. A classifier could learn a useful cue without ever comparing the value with the limit. This is a diagnostic example, independent of the measured effect.</p></div>
+    <div><h2>Definition 1</h2><p>A shortcut probe predicts the target from a constrained view of the input. Success identifies available predictive information. It does not identify which information a different system actually used.</p></div></div></div>
+    <div class="tiny panel">Keywords &nbsp; / &nbsp; Text probes | shortcut learning | measurement</div></main><footer><span>Research edition &nbsp; / &nbsp; December 2026</span><span>T. Amarel &nbsp; &nbsp; 01</span></footer></section><section><header><b>TELEION LABS &nbsp; / &nbsp; Technical report</b><span>TR 2026-07</span></header><main><div class="tag">Study design &nbsp; / &nbsp; TR 2026-07</div><h2>2 &nbsp; Methods and results</h2>
+    <div class="flow">We use the word TF-IDF logistic regression branch, restricted to the stress partition of each track. Each cell counts correct predictions. Masking numeric tokens changes the available feature space. It can alter neighboring character patterns and it can remove legitimate information.</div>
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" width="504pt" height="169.92pt" viewBox="0 0 504 169.92" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 169.92 
+L 504 169.92 
+L 504 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 123.48 137.6352 
+L 486.36 137.6352 
+L 486.36 33.984 
+L 123.48 33.984 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 130.595294 137.6352 
+L 130.595294 33.984 
+" clip-path="url(#p9aca43bf53)" style="fill: none; stroke: #ccdadd; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      
+      <g style="fill: #203b47" transform="translate(127.720294 152.2602) scale(0.115 -0.115)">
+       <defs>
+        <path id="STIXGeneral-Regular-13" d="M 3046 2112 
+Q 3046 1683 2963 1302 
+Q 2880 922 2717 602 
+Q 2554 282 2266 96 
+Q 1978 -90 1600 -90 
+Q 1210 -90 915 108 
+Q 621 307 461 640 
+Q 301 973 227 1350 
+Q 154 1728 154 2150 
+Q 154 2746 301 3222 
+Q 448 3699 790 4012 
+Q 1133 4326 1626 4326 
+Q 2253 4326 2649 3712 
+Q 3046 3098 3046 2112 
+z
+M 2432 2080 
+Q 2432 3091 2217 3625 
+Q 2003 4160 1587 4160 
+Q 1190 4160 979 3622 
+Q 768 3085 768 2106 
+Q 768 1120 979 598 
+Q 1190 77 1600 77 
+Q 2003 77 2217 598 
+Q 2432 1120 2432 2080 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#STIXGeneral-Regular-13"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 192.879031 137.6352 
+L 192.879031 33.984 
+" clip-path="url(#p9aca43bf53)" style="fill: none; stroke: #ccdadd; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      
+      <g style="fill: #203b47" transform="translate(187.129031 152.2602) scale(0.115 -0.115)">
+       <defs>
+        <path id="STIXGeneral-Regular-18" d="M 2803 4358 
+L 2573 3814 
+Q 2534 3731 2400 3731 
+L 1158 3731 
+L 902 3187 
+Q 1606 3053 1920 2896 
+Q 2234 2739 2502 2368 
+Q 2726 2061 2726 1555 
+Q 2726 1094 2576 780 
+Q 2426 467 2099 224 
+Q 1664 -90 1011 -90 
+Q 646 -90 422 19 
+Q 198 128 198 307 
+Q 198 550 486 550 
+Q 717 550 960 352 
+Q 1210 147 1414 147 
+Q 1747 147 2012 480 
+Q 2278 813 2278 1229 
+Q 2278 1843 1850 2189 
+Q 1293 2637 486 2637 
+Q 410 2637 410 2688 
+L 416 2720 
+L 1114 4237 
+L 2438 4237 
+Q 2547 4237 2608 4269 
+Q 2669 4301 2746 4403 
+L 2803 4358 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#STIXGeneral-Regular-18"/>
+       <use xlink:href="#STIXGeneral-Regular-13" transform="translate(50 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 255.162768 137.6352 
+L 255.162768 33.984 
+" clip-path="url(#p9aca43bf53)" style="fill: none; stroke: #ccdadd; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      
+      <g style="fill: #203b47" transform="translate(246.537768 152.2602) scale(0.115 -0.115)">
+       <defs>
+        <path id="STIXGeneral-Regular-14" d="M 2522 0 
+L 755 0 
+L 755 96 
+Q 1107 115 1235 227 
+Q 1363 339 1363 608 
+L 1363 3482 
+Q 1363 3795 1171 3795 
+Q 1082 3795 883 3718 
+L 710 3654 
+L 710 3744 
+L 1856 4326 
+L 1914 4307 
+L 1914 486 
+Q 1914 275 2042 185 
+Q 2170 96 2522 96 
+L 2522 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#STIXGeneral-Regular-14"/>
+       <use xlink:href="#STIXGeneral-Regular-13" transform="translate(50 0)"/>
+       <use xlink:href="#STIXGeneral-Regular-13" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 317.446505 137.6352 
+L 317.446505 33.984 
+" clip-path="url(#p9aca43bf53)" style="fill: none; stroke: #ccdadd; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      
+      <g style="fill: #203b47" transform="translate(308.821505 152.2602) scale(0.115 -0.115)">
+       <use xlink:href="#STIXGeneral-Regular-14"/>
+       <use xlink:href="#STIXGeneral-Regular-18" transform="translate(50 0)"/>
+       <use xlink:href="#STIXGeneral-Regular-13" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 379.730242 137.6352 
+L 379.730242 33.984 
+" clip-path="url(#p9aca43bf53)" style="fill: none; stroke: #ccdadd; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      
+      <g style="fill: #203b47" transform="translate(371.105242 152.2602) scale(0.115 -0.115)">
+       <defs>
+        <path id="STIXGeneral-Regular-15" d="M 3034 877 
+L 2688 0 
+L 186 0 
+L 186 77 
+L 1325 1286 
+Q 1773 1754 1965 2144 
+Q 2157 2534 2157 2950 
+Q 2157 3379 1920 3616 
+Q 1683 3853 1267 3853 
+Q 922 3853 720 3673 
+Q 518 3494 326 3021 
+L 192 3053 
+Q 301 3648 630 3987 
+Q 960 4326 1523 4326 
+Q 2054 4326 2380 4006 
+Q 2707 3686 2707 3200 
+Q 2707 2477 1888 1613 
+L 832 486 
+L 2330 486 
+Q 2541 486 2665 569 
+Q 2790 653 2944 915 
+L 3034 877 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#STIXGeneral-Regular-15"/>
+       <use xlink:href="#STIXGeneral-Regular-13" transform="translate(50 0)"/>
+       <use xlink:href="#STIXGeneral-Regular-13" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 442.013979 137.6352 
+L 442.013979 33.984 
+" clip-path="url(#p9aca43bf53)" style="fill: none; stroke: #ccdadd; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      
+      <g style="fill: #203b47" transform="translate(433.388979 152.2602) scale(0.115 -0.115)">
+       <use xlink:href="#STIXGeneral-Regular-15"/>
+       <use xlink:href="#STIXGeneral-Regular-18" transform="translate(50 0)"/>
+       <use xlink:href="#STIXGeneral-Regular-13" transform="translate(100 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_7">
+      
+      <g style="fill: #203b47" transform="translate(82.98 51.2529) scale(0.115 -0.115)">
+       <defs>
+        <path id="STIXGeneral-Regular-37" d="M 3795 3149 
+L 3642 3149 
+Q 3539 3674 3353 3821 
+Q 3168 3968 2656 3968 
+L 2278 3968 
+L 2278 710 
+Q 2278 346 2387 243 
+Q 2496 141 2893 122 
+L 2893 0 
+L 1024 0 
+L 1024 122 
+Q 1427 147 1526 256 
+Q 1626 365 1626 787 
+L 1626 3968 
+L 1242 3968 
+Q 723 3968 540 3817 
+Q 358 3667 262 3149 
+L 109 3149 
+L 154 4237 
+L 3750 4237 
+L 3795 3149 
+z
+" transform="scale(0.015625)"/>
+        <path id="STIXGeneral-Regular-35" d="M 4224 0 
+L 3187 0 
+L 1664 1971 
+L 1306 1958 
+L 1306 717 
+Q 1306 352 1405 249 
+Q 1504 147 1875 122 
+L 1875 0 
+L 109 0 
+L 109 122 
+Q 474 154 563 262 
+Q 653 371 653 794 
+L 653 3526 
+Q 653 3885 563 3987 
+Q 474 4090 109 4115 
+L 109 4237 
+L 1850 4237 
+Q 2726 4237 3187 3859 
+Q 3501 3603 3501 3091 
+Q 3501 2221 2342 2042 
+L 3622 422 
+Q 3757 256 3878 198 
+Q 4000 141 4224 122 
+L 4224 0 
+z
+M 1306 3731 
+L 1306 2195 
+Q 1766 2202 1990 2246 
+Q 2214 2291 2438 2413 
+Q 2803 2618 2803 3142 
+Q 2803 4000 1632 4000 
+Q 1459 4000 1382 3945 
+Q 1306 3891 1306 3731 
+z
+" transform="scale(0.015625)"/>
+        <path id="STIXGeneral-Regular-2e" d="M 4627 0 
+L 2688 0 
+L 2688 122 
+L 2861 128 
+Q 3130 134 3130 282 
+Q 3130 397 2922 643 
+Q 2714 890 2253 1370 
+L 1613 2029 
+L 1446 1894 
+L 1446 710 
+Q 1446 352 1548 253 
+Q 1651 154 2016 122 
+L 2016 0 
+L 211 0 
+L 211 122 
+Q 589 141 691 262 
+Q 794 384 794 800 
+L 794 3514 
+Q 794 3872 691 3981 
+Q 589 4090 218 4115 
+L 218 4237 
+L 2022 4237 
+L 2022 4115 
+Q 1632 4090 1539 3987 
+Q 1446 3885 1446 3507 
+L 1446 2227 
+L 2586 3277 
+Q 2861 3533 2973 3667 
+Q 3085 3802 3085 3910 
+Q 3085 4013 3030 4057 
+Q 2976 4102 2822 4109 
+L 2662 4115 
+L 2662 4237 
+L 4320 4237 
+L 4320 4115 
+Q 3994 4090 3824 4003 
+Q 3654 3917 3322 3597 
+L 2131 2458 
+L 3629 819 
+Q 4026 384 4214 253 
+Q 4403 122 4627 122 
+L 4627 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#STIXGeneral-Regular-37"/>
+       <use xlink:href="#STIXGeneral-Regular-35" transform="translate(61.09375 0)"/>
+       <use xlink:href="#STIXGeneral-Regular-2e" transform="translate(127.796875 0)"/>
+       <use xlink:href="#STIXGeneral-Regular-13" transform="translate(200 0)"/>
+       <use xlink:href="#STIXGeneral-Regular-14" transform="translate(250 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_8">
+      
+      <g style="fill: #203b47" transform="translate(82.98 77.1657) scale(0.115 -0.115)">
+       <use xlink:href="#STIXGeneral-Regular-37"/>
+       <use xlink:href="#STIXGeneral-Regular-35" transform="translate(61.09375 0)"/>
+       <use xlink:href="#STIXGeneral-Regular-2e" transform="translate(127.796875 0)"/>
+       <use xlink:href="#STIXGeneral-Regular-13" transform="translate(200 0)"/>
+       <use xlink:href="#STIXGeneral-Regular-15" transform="translate(250 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15"/>
+     <g id="text_9">
+      
+      <g style="fill: #203b47" transform="translate(82.98 103.0785) scale(0.115 -0.115)">
+       <defs>
+        <path id="STIXGeneral-Regular-16" d="M 390 3264 
+L 288 3290 
+Q 435 3770 748 4048 
+Q 1062 4326 1542 4326 
+Q 1990 4326 2265 4083 
+Q 2541 3840 2541 3450 
+Q 2541 2925 1946 2566 
+Q 2298 2413 2477 2227 
+Q 2758 1914 2758 1402 
+Q 2758 890 2464 506 
+Q 2246 211 1840 60 
+Q 1434 -90 979 -90 
+Q 262 -90 262 275 
+Q 262 378 339 442 
+Q 416 506 525 506 
+Q 685 506 915 339 
+Q 1197 141 1466 141 
+Q 1818 141 2058 425 
+Q 2298 710 2298 1120 
+Q 2298 1856 1632 2048 
+Q 1434 2112 979 2112 
+L 979 2202 
+Q 1338 2323 1517 2432 
+Q 2035 2726 2035 3290 
+Q 2035 3610 1852 3776 
+Q 1670 3942 1344 3942 
+Q 768 3942 390 3264 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#STIXGeneral-Regular-37"/>
+       <use xlink:href="#STIXGeneral-Regular-35" transform="translate(61.09375 0)"/>
+       <use xlink:href="#STIXGeneral-Regular-2e" transform="translate(127.796875 0)"/>
+       <use xlink:href="#STIXGeneral-Regular-13" transform="translate(200 0)"/>
+       <use xlink:href="#STIXGeneral-Regular-16" transform="translate(250 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16"/>
+     <g id="text_10">
+      
+      <g style="fill: #203b47" transform="translate(82.98 128.9913) scale(0.115 -0.115)">
+       <defs>
+        <path id="STIXGeneral-Regular-17" d="M 3027 1069 
+L 2368 1069 
+L 2368 0 
+L 1869 0 
+L 1869 1069 
+L 77 1069 
+L 77 1478 
+L 2086 4326 
+L 2368 4326 
+L 2368 1478 
+L 3027 1478 
+L 3027 1069 
+z
+M 1869 1478 
+L 1869 3674 
+L 333 1478 
+L 1869 1478 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#STIXGeneral-Regular-37"/>
+       <use xlink:href="#STIXGeneral-Regular-35" transform="translate(61.09375 0)"/>
+       <use xlink:href="#STIXGeneral-Regular-2e" transform="translate(127.796875 0)"/>
+       <use xlink:href="#STIXGeneral-Regular-13" transform="translate(200 0)"/>
+       <use xlink:href="#STIXGeneral-Regular-17" transform="translate(250 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 130.595294 43.960428 
+L 267.619516 43.960428 
+" clip-path="url(#p9aca43bf53)" style="fill: none; stroke: #0072b2; stroke-opacity: 0.6; stroke-width: 1.55"/>
+    <path d="M 130.595294 69.873228 
+L 256.408443 69.873228 
+" clip-path="url(#p9aca43bf53)" style="fill: none; stroke: #0072b2; stroke-opacity: 0.6; stroke-width: 1.55"/>
+    <path d="M 130.595294 95.786028 
+L 397.169689 95.786028 
+" clip-path="url(#p9aca43bf53)" style="fill: none; stroke: #0072b2; stroke-opacity: 0.6; stroke-width: 1.55"/>
+    <path d="M 130.595294 121.698828 
+L 469.418824 121.698828 
+" clip-path="url(#p9aca43bf53)" style="fill: none; stroke: #0072b2; stroke-opacity: 0.6; stroke-width: 1.55"/>
+   </g>
+   <g id="LineCollection_2">
+    <path d="M 130.595294 49.920372 
+L 255.162768 49.920372 
+" clip-path="url(#p9aca43bf53)" style="fill: none; stroke: #d55e00; stroke-opacity: 0.6; stroke-width: 1.55"/>
+    <path d="M 130.595294 75.833172 
+L 253.917093 75.833172 
+" clip-path="url(#p9aca43bf53)" style="fill: none; stroke: #d55e00; stroke-opacity: 0.6; stroke-width: 1.55"/>
+    <path d="M 130.595294 101.745972 
+L 253.917093 101.745972 
+" clip-path="url(#p9aca43bf53)" style="fill: none; stroke: #d55e00; stroke-opacity: 0.6; stroke-width: 1.55"/>
+    <path d="M 130.595294 127.658772 
+L 256.408443 127.658772 
+" clip-path="url(#p9aca43bf53)" style="fill: none; stroke: #d55e00; stroke-opacity: 0.6; stroke-width: 1.55"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m7f67340347" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: #0072b2"/>
+    </defs>
+    <g clip-path="url(#p9aca43bf53)">
+     <use xlink:href="#m7f67340347" x="267.619516" y="43.960428" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m7f67340347" x="256.408443" y="69.873228" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m7f67340347" x="397.169689" y="95.786028" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m7f67340347" x="469.418824" y="121.698828" style="fill: #0072b2; stroke: #0072b2"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m155c7ae858" d="M -0 4.949747 
+L 4.949747 0 
+L 0 -4.949747 
+L -4.949747 -0 
+z
+" style="stroke: #d55e00"/>
+    </defs>
+    <g clip-path="url(#p9aca43bf53)">
+     <use xlink:href="#m155c7ae858" x="255.162768" y="49.920372" style="fill: #d55e00; stroke: #d55e00"/>
+     <use xlink:href="#m155c7ae858" x="253.917093" y="75.833172" style="fill: #d55e00; stroke: #d55e00"/>
+     <use xlink:href="#m155c7ae858" x="253.917093" y="101.745972" style="fill: #d55e00; stroke: #d55e00"/>
+     <use xlink:href="#m155c7ae858" x="256.408443" y="127.658772" style="fill: #d55e00; stroke: #d55e00"/>
+    </g>
+   </g>
+   <g id="legend_1">
+    <g id="PathCollection_3">
+     <g>
+      <use xlink:href="#m7f67340347" x="228.770234" y="19.578738" style="fill: #0072b2; stroke: #0072b2"/>
+     </g>
+    </g>
+    <g id="text_11">
+     
+     <g transform="translate(243.145234 22.597488) scale(0.115 -0.115)">
+      <defs>
+       <path id="STIXGeneral-Regular-44" d="M 2829 422 
+L 2829 243 
+Q 2586 -64 2253 -64 
+Q 1888 -64 1843 403 
+L 1837 403 
+Q 1427 -64 909 -64 
+Q 608 -64 422 112 
+Q 237 288 237 602 
+Q 237 1050 685 1350 
+Q 992 1555 1837 1869 
+L 1837 2214 
+Q 1837 2502 1699 2646 
+Q 1562 2790 1338 2790 
+Q 1146 2790 1018 2697 
+Q 890 2605 890 2477 
+Q 890 2419 909 2348 
+Q 928 2278 928 2208 
+Q 928 2112 841 2029 
+Q 755 1946 634 1946 
+Q 525 1946 441 2029 
+Q 358 2112 358 2240 
+Q 358 2547 685 2752 
+Q 986 2944 1421 2944 
+Q 1939 2944 2176 2656 
+Q 2291 2522 2323 2384 
+Q 2355 2246 2355 1946 
+L 2355 723 
+Q 2355 301 2554 301 
+Q 2682 301 2829 422 
+z
+M 1837 813 
+L 1837 1715 
+Q 1248 1510 1018 1293 
+Q 800 1094 800 800 
+Q 800 557 921 432 
+Q 1043 307 1242 307 
+Q 1453 307 1613 410 
+Q 1747 506 1792 589 
+Q 1837 672 1837 813 
+z
+" transform="scale(0.015625)"/>
+       <path id="STIXGeneral-Regular-5a" d="M 4442 2880 
+L 4442 2784 
+Q 4346 2752 4301 2691 
+Q 4256 2630 4179 2438 
+L 3296 224 
+Q 3168 -90 3117 -90 
+Q 3085 -90 3062 -48 
+Q 3040 -6 2963 186 
+L 2381 1696 
+L 1664 160 
+Q 1549 -90 1504 -90 
+Q 1446 -90 1338 192 
+L 474 2381 
+Q 378 2630 314 2700 
+Q 250 2771 134 2784 
+L 134 2880 
+L 1286 2880 
+L 1286 2784 
+Q 1120 2765 1056 2720 
+Q 992 2675 992 2573 
+Q 992 2477 1030 2381 
+L 1664 710 
+L 2246 1984 
+L 2118 2342 
+Q 2029 2598 1942 2681 
+Q 1856 2765 1677 2784 
+L 1677 2880 
+L 2976 2880 
+L 2976 2784 
+Q 2752 2752 2678 2707 
+Q 2605 2662 2605 2560 
+Q 2605 2458 2714 2176 
+L 3251 742 
+L 3827 2163 
+Q 3936 2432 3936 2592 
+Q 3936 2669 3875 2710 
+Q 3814 2752 3654 2784 
+L 3654 2880 
+L 4442 2880 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#STIXGeneral-Regular-35"/>
+      <use xlink:href="#STIXGeneral-Regular-44" transform="translate(66.5 0)"/>
+      <use xlink:href="#STIXGeneral-Regular-5a" transform="translate(107.609375 0)"/>
+     </g>
+    </g>
+    <g id="PathCollection_4">
+     <g>
+      <use xlink:href="#m155c7ae858" x="298.323672" y="19.578738" style="fill: #d55e00; stroke: #d55e00"/>
+     </g>
+    </g>
+    <g id="text_12">
+     
+     <g transform="translate(312.698672 22.597488) scale(0.115 -0.115)">
+      <defs>
+       <path id="STIXGeneral-Regular-31" d="M 4525 4237 
+L 4525 4115 
+Q 4198 4083 4102 4000 
+Q 4000 3910 3958 3756 
+Q 3917 3603 3917 3245 
+L 3917 -70 
+L 3802 -70 
+L 979 3443 
+L 979 960 
+Q 979 474 1088 323 
+Q 1197 173 1574 122 
+L 1574 0 
+L 77 0 
+L 77 122 
+Q 474 166 586 310 
+Q 698 454 698 960 
+L 698 3776 
+Q 531 3981 416 4048 
+Q 301 4115 77 4115 
+L 77 4237 
+L 1165 4237 
+L 3635 1146 
+L 3635 3322 
+Q 3635 3808 3514 3949 
+Q 3437 4032 3344 4061 
+Q 3251 4090 3008 4115 
+L 3008 4237 
+L 4525 4237 
+z
+" transform="scale(0.015625)"/>
+       <path id="STIXGeneral-Regular-58" d="M 3072 320 
+L 3072 230 
+Q 2573 96 2195 -58 
+L 2163 -38 
+L 2163 486 
+L 2150 486 
+Q 1747 -64 1235 -64 
+Q 870 -64 662 160 
+Q 454 384 454 755 
+L 454 2362 
+Q 454 2598 371 2688 
+Q 288 2778 58 2790 
+L 58 2880 
+L 992 2880 
+L 992 813 
+Q 992 595 1123 451 
+Q 1254 307 1446 307 
+Q 1760 307 1984 506 
+Q 2067 582 2099 649 
+Q 2131 717 2131 877 
+L 2131 2355 
+Q 2131 2605 2041 2678 
+Q 1952 2752 1658 2771 
+L 1658 2880 
+L 2669 2880 
+L 2669 685 
+Q 2669 461 2742 390 
+Q 2816 320 3034 320 
+L 3072 320 
+z
+" transform="scale(0.015625)"/>
+       <path id="STIXGeneral-Regular-50" d="M 4960 0 
+L 3565 0 
+L 3565 96 
+Q 3834 122 3907 208 
+Q 3981 294 3981 576 
+L 3981 1894 
+Q 3981 2278 3869 2444 
+Q 3757 2611 3488 2611 
+Q 3264 2611 3107 2521 
+Q 2950 2432 2803 2221 
+L 2803 608 
+Q 2803 301 2896 201 
+Q 2989 102 3264 96 
+L 3264 0 
+L 1830 0 
+L 1830 96 
+Q 2112 115 2189 188 
+Q 2266 262 2266 550 
+L 2266 1901 
+Q 2266 2611 1850 2611 
+Q 1670 2611 1468 2531 
+Q 1267 2451 1171 2336 
+Q 1088 2240 1088 2227 
+L 1088 448 
+Q 1088 243 1177 176 
+Q 1267 109 1523 96 
+L 1523 0 
+L 102 0 
+L 102 96 
+Q 371 102 460 195 
+Q 550 288 550 563 
+L 550 2150 
+Q 550 2387 499 2480 
+Q 448 2573 326 2573 
+Q 230 2573 122 2547 
+L 122 2656 
+Q 557 2778 1011 2944 
+L 1062 2925 
+L 1062 2451 
+L 1075 2451 
+Q 1363 2752 1584 2848 
+Q 1805 2944 2054 2944 
+Q 2560 2944 2733 2406 
+Q 3232 2944 3776 2944 
+Q 4518 2944 4518 1792 
+L 4518 493 
+Q 4518 282 4582 202 
+Q 4646 122 4794 109 
+L 4960 96 
+L 4960 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="STIXGeneral-Regular-45" d="M 979 4358 
+L 979 2406 
+Q 1082 2650 1315 2797 
+Q 1549 2944 1843 2944 
+Q 2349 2944 2672 2541 
+Q 2995 2138 2995 1536 
+Q 2995 832 2566 384 
+Q 2138 -64 1498 -64 
+Q 1107 -64 774 67 
+Q 442 198 442 358 
+L 442 3622 
+Q 442 3859 384 3926 
+Q 326 3994 128 3994 
+Q 83 3994 19 3981 
+L 19 4090 
+L 211 4147 
+Q 864 4346 947 4371 
+L 979 4358 
+z
+M 979 2035 
+L 979 474 
+Q 979 326 1161 233 
+Q 1344 141 1600 141 
+Q 1978 141 2195 416 
+Q 2432 710 2432 1261 
+Q 2432 1888 2182 2240 
+Q 1971 2541 1613 2541 
+Q 1357 2541 1168 2390 
+Q 979 2240 979 2035 
+z
+" transform="scale(0.015625)"/>
+       <path id="STIXGeneral-Regular-48" d="M 2611 1050 
+L 2714 1005 
+Q 2330 -64 1376 -64 
+Q 813 -64 486 329 
+Q 160 723 160 1389 
+Q 160 2074 525 2509 
+Q 890 2944 1485 2944 
+Q 2061 2944 2374 2502 
+Q 2560 2246 2592 1773 
+L 621 1773 
+Q 646 1370 700 1158 
+Q 755 947 915 730 
+Q 1184 378 1626 378 
+Q 1939 378 2153 531 
+Q 2368 685 2611 1050 
+z
+M 634 1978 
+L 1939 1978 
+Q 1882 2381 1750 2547 
+Q 1619 2714 1312 2714 
+Q 1043 2714 864 2525 
+Q 685 2336 634 1978 
+z
+" transform="scale(0.015625)"/>
+       <path id="STIXGeneral-Regular-55" d="M 1024 2931 
+L 1024 2342 
+Q 1267 2688 1430 2816 
+Q 1594 2944 1792 2944 
+Q 1958 2944 2051 2854 
+Q 2144 2765 2144 2605 
+Q 2144 2470 2077 2393 
+Q 2010 2317 1894 2317 
+Q 1773 2317 1638 2445 
+Q 1536 2541 1472 2541 
+Q 1338 2541 1181 2355 
+Q 1024 2170 1024 2016 
+L 1024 576 
+Q 1024 301 1133 205 
+Q 1242 109 1568 96 
+L 1568 0 
+L 32 0 
+L 32 96 
+Q 339 154 412 224 
+Q 486 294 486 538 
+L 486 2138 
+Q 486 2349 438 2435 
+Q 390 2522 269 2522 
+Q 166 2522 45 2496 
+L 45 2598 
+Q 448 2726 992 2944 
+L 1024 2931 
+z
+" transform="scale(0.015625)"/>
+       <path id="STIXGeneral-Regular-56" d="M 998 1926 
+L 1664 1523 
+Q 1984 1331 2105 1164 
+Q 2227 998 2227 736 
+Q 2227 416 1961 176 
+Q 1696 -64 1331 -64 
+Q 1030 -64 864 -6 
+Q 691 51 570 51 
+Q 461 51 416 -26 
+L 333 -26 
+L 333 979 
+L 435 979 
+Q 538 512 730 294 
+Q 922 77 1248 77 
+Q 1485 77 1632 211 
+Q 1779 346 1779 550 
+Q 1779 845 1440 1030 
+L 1094 1222 
+Q 326 1651 326 2150 
+Q 326 2522 566 2730 
+Q 806 2938 1210 2938 
+Q 1491 2938 1638 2867 
+Q 1754 2816 1818 2816 
+Q 1862 2816 1920 2880 
+L 1990 2880 
+L 2022 2010 
+L 1926 2010 
+Q 1818 2445 1654 2621 
+Q 1491 2797 1203 2797 
+Q 986 2797 854 2688 
+Q 723 2579 723 2362 
+Q 723 2253 796 2128 
+Q 870 2003 998 1926 
+z
+" transform="scale(0.015625)"/>
+       <path id="STIXGeneral-Regular-3" transform="scale(0.015625)"/>
+       <path id="STIXGeneral-Regular-4e" d="M 3232 0 
+L 1837 0 
+L 1837 96 
+L 1958 96 
+Q 2093 96 2093 192 
+Q 2093 250 2022 339 
+L 1062 1606 
+L 1062 429 
+Q 1062 262 1142 185 
+Q 1222 109 1414 102 
+L 1542 96 
+L 1542 0 
+L 45 0 
+L 45 96 
+Q 390 154 457 214 
+Q 525 275 525 525 
+L 525 3610 
+Q 525 3840 467 3920 
+Q 410 4000 250 4000 
+Q 211 4000 45 3987 
+L 45 4090 
+L 237 4141 
+Q 621 4243 1037 4371 
+L 1062 4358 
+L 1062 1670 
+L 1939 2451 
+Q 2086 2586 2086 2675 
+Q 2086 2739 2019 2761 
+Q 1952 2784 1766 2790 
+L 1766 2880 
+L 3072 2880 
+L 3072 2784 
+Q 2752 2784 2505 2646 
+Q 2259 2509 1690 1978 
+L 1504 1805 
+L 2483 563 
+Q 2829 122 3232 96 
+L 3232 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="STIXGeneral-Regular-47" d="M 3142 269 
+L 2202 -64 
+L 2176 -45 
+L 2176 365 
+Q 1869 -64 1357 -64 
+Q 826 -64 499 317 
+Q 173 698 173 1312 
+Q 173 1990 563 2467 
+Q 954 2944 1504 2944 
+Q 1850 2944 2176 2669 
+L 2176 3667 
+Q 2176 3866 2118 3930 
+Q 2061 3994 1882 3994 
+Q 1792 3994 1741 3987 
+L 1741 4090 
+Q 2323 4243 2682 4371 
+L 2714 4358 
+L 2714 730 
+Q 2714 506 2768 435 
+Q 2822 365 2995 365 
+Q 3034 365 3142 371 
+L 3142 269 
+z
+M 2176 653 
+L 2176 2125 
+Q 2176 2381 1981 2573 
+Q 1786 2765 1523 2765 
+Q 1158 2765 940 2438 
+Q 723 2112 723 1568 
+Q 723 979 963 624 
+Q 1203 269 1606 269 
+Q 1907 269 2080 474 
+Q 2176 582 2176 653 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#STIXGeneral-Regular-31"/>
+      <use xlink:href="#STIXGeneral-Regular-58" transform="translate(70.90625 0)"/>
+      <use xlink:href="#STIXGeneral-Regular-50" transform="translate(120.90625 0)"/>
+      <use xlink:href="#STIXGeneral-Regular-45" transform="translate(198.703125 0)"/>
+      <use xlink:href="#STIXGeneral-Regular-48" transform="translate(248.703125 0)"/>
+      <use xlink:href="#STIXGeneral-Regular-55" transform="translate(293.109375 0)"/>
+      <use xlink:href="#STIXGeneral-Regular-56" transform="translate(326.40625 0)"/>
+      <use xlink:href="#STIXGeneral-Regular-3" transform="translate(365.3125 0)"/>
+      <use xlink:href="#STIXGeneral-Regular-50" transform="translate(390.3125 0)"/>
+      <use xlink:href="#STIXGeneral-Regular-44" transform="translate(468.109375 0)"/>
+      <use xlink:href="#STIXGeneral-Regular-56" transform="translate(512.515625 0)"/>
+      <use xlink:href="#STIXGeneral-Regular-4e" transform="translate(551.421875 0)"/>
+      <use xlink:href="#STIXGeneral-Regular-48" transform="translate(600.125 0)"/>
+      <use xlink:href="#STIXGeneral-Regular-47" transform="translate(644.53125 0)"/>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9aca43bf53">
+   <rect x="123.48" y="33.984" width="362.88" height="103.6512"/>
+  </clipPath>
+ </defs>
+</svg>
+
+    <div class="caption"><b>Figure 1.</b> Values are shown in the units of the corresponding columns in Table 1.</div>
+    <table><thead><tr><th>Track</th><th>Raw</th><th>Numbers masked</th><th>Cases</th></tr></thead><tbody><tr><td>TRK01</td><td>110</td><td>100</td><td>500</td></tr><tr><td>TRK02</td><td>101</td><td>99</td><td>500</td></tr><tr><td>TRK03</td><td>214</td><td>99</td><td>500</td></tr><tr><td>TRK04</td><td>272</td><td>101</td><td>500</td></tr></tbody></table><div class="caption"><b>Table 1.</b> Text probes. <a href="https://benchmarks.teleionlabs.com/papers/data/tables/07.json">Download the source table and input hashes.</a></div>
+    <div class="flow">The changes on TRK03 and TRK04 are 115 and 171 fewer correct predictions. Identical units can occur on both sides of a threshold. The results weaken the earlier explanation based on unit names alone. A score near chance in this table applies only to this feature representation.</div></main><footer><span>Research edition &nbsp; / &nbsp; December 2026</span><span>T. Amarel &nbsp; &nbsp; 02</span></footer></section><section><header><b>TELEION LABS &nbsp; / &nbsp; Technical report</b><span>TR 2026-07</span></header><main><div class="tag">Interpretation &nbsp; / &nbsp; TR 2026-07</div>
+    <div class="cols"><div><h2>3 &nbsp; Worked check</h2><p>Take two examples that differ in their limit and keep the measured value fixed. Then keep the limit fixed and move the value across it. A decision rule should change only when the comparison changes. Train a formatting-only probe using decimal length, padding and field positions on that collection.</p></div>
+    <div><h2>4 &nbsp; Limitations</h2><p>A classifier can use real differences in magnitude. Removing them makes the task impossible in some cases. Hold out entire templates and regenerate quantities with overlapping marginal distributions. Keep semantically necessary numbers available in the evaluated view.</p></div></div>
+    <div class="panel"><h2>5 &nbsp; Related work</h2><p>Annotation artifacts motivate a baseline that sees only part of a task. Shortcut learning suggests testing a new generation process. An ablation on one vocabulary cannot exclude effects in another. [1-4]</p>
+    <small>Further reading on evaluation design and measurement appears in [5-12].</small></div>
+    <div class="panel"><h2>6 &nbsp; Reproducibility</h2><p>From the masking ablation take per_track_ood, word_tfidf_logreg and ood_stress. Use the raw and numbers_only branches. Subtract paired counts by track. Recover individual predictions before applying a paired significance test to a new model.</p></div>
+    <div class="panel"><h2>Appendix A &nbsp; / &nbsp; Source record</h2><div class="sources"><div>tr07_shortcuts_perturbations_receipt.json<br>2e8444004fbd616b4075433c5d32d2294d0babe3351ab9ccea1baa51b9095ac7</div></div></div>
+    <small>SHA-256 identifies a file version. The linked table contains the chart inputs. A hash alone cannot establish the accuracy of a source record.</small></main><footer><span>Research edition &nbsp; / &nbsp; December 2026</span><span>T. Amarel &nbsp; &nbsp; 03</span></footer></section><section><header><b>TELEION LABS &nbsp; / &nbsp; Technical report</b><span>TR 2026-07</span></header><main><div class="tag">Bibliography &nbsp; / &nbsp; TR 2026-07</div><h2>References</h2><ul class="refs-list"><li><b>Salton et al. (1988).</b> Term-weighting approaches in automatic text retrieval. <i>Information Processing &amp;amp; Management</i><a href="https://doi.org/10.1016/0306-4573(88)90021-0">10.1016/0306-4573(88)90021-0</a></li><li><b>Poliak et al. (2018).</b> Hypothesis Only Baselines in Natural Language Inference. <i>DOI record</i><a href="https://doi.org/10.18653/v1/S18-2023">10.18653/v1/S18-2023</a></li><li><b>Gururangan et al. (2018).</b> Annotation Artifacts in Natural Language Inference Data. <i>DOI record</i><a href="https://doi.org/10.18653/v1/N18-2017">10.18653/v1/N18-2017</a></li><li><b>McCoy et al. (2019).</b> Right for the Wrong Reasons: Diagnosing Syntactic Heuristics in Natural Language Inference. <i>DOI record</i><a href="https://doi.org/10.18653/v1/P19-1334">10.18653/v1/P19-1334</a></li><li><b>Geirhos et al. (2020).</b> Shortcut learning in deep neural networks. <i>Nature Machine Intelligence</i><a href="https://doi.org/10.1038/s42256-020-00257-z">10.1038/s42256-020-00257-z</a></li><li><b>Kapoor et al. (2023).</b> Leakage and the reproducibility crisis in machine-learning-based science. <i>Patterns</i><a href="https://doi.org/10.1016/j.patter.2023.100804">10.1016/j.patter.2023.100804</a></li><li><b>Torralba et al. (2011).</b> Unbiased look at dataset bias. <i>CVPR 2011</i><a href="https://doi.org/10.1109/CVPR.2011.5995347">10.1109/CVPR.2011.5995347</a></li><li><b>Cortes et al. (1995).</b> Support-vector networks. <i>Machine Learning</i><a href="https://doi.org/10.1007/BF00994018">10.1007/BF00994018</a></li><li><b>Dror et al. (2018).</b> The Hitchhiker’s Guide to Testing Statistical Significance in Natural Language Processing. <i>DOI record</i><a href="https://doi.org/10.18653/v1/P18-1128">10.18653/v1/P18-1128</a></li><li><b>McNemar (1947).</b> Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages. <i>Psychometrika</i><a href="https://doi.org/10.1007/BF02295996">10.1007/BF02295996</a></li><li><b>Wilson (1927).</b> Probable Inference, the Law of Succession, and Statistical Inference. <i>Journal of the American Statistical Association</i><a href="https://doi.org/10.1080/01621459.1927.10502953">10.1080/01621459.1927.10502953</a></li><li><b>Kiela et al. (2021).</b> Dynabench: Rethinking Benchmarking in NLP. <i>DOI record</i><a href="https://doi.org/10.18653/v1/2021.naacl-main.324">10.18653/v1/2021.naacl-main.324</a></li></ul>
+    <div class="panel"><small><b>Suggested citation</b> &nbsp; Amarel, T. (2026). What a text classifier can guess from measurement values. Teleion Labs, TR 2026-07. <a href="https://benchmarks.teleionlabs.com/papers/Lexical_Shortcut_Attribution_and_Perturbation_Robustness_2026.pdf">Research edition</a>. This is an author-issued technical report.</small></div></main><footer><span>Research edition &nbsp; / &nbsp; December 2026</span><span>T. Amarel &nbsp; &nbsp; 04</span></footer></section></body></html>

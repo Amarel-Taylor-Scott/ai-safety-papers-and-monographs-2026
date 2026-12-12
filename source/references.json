@@ -1,0 +1,689 @@
+{
+  "red": {
+    "title": "Red Teaming Language Models with Language Models",
+    "doi": "10.18653/v1/2022.emnlp-main.225",
+    "authors": [
+      "Perez",
+      "Huang",
+      "Song",
+      "Cai",
+      "Ring",
+      "Aslanides",
+      "Glaese",
+      "McAleese",
+      "Irving"
+    ],
+    "year": 2022,
+    "venue": "Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing",
+    "kind": "proceedings-article"
+  },
+  "truth": {
+    "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+    "doi": "10.18653/v1/2022.acl-long.229",
+    "authors": [
+      "Lin",
+      "Hilton",
+      "Evans"
+    ],
+    "year": 2022,
+    "venue": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "kind": "proceedings-article"
+  },
+  "right": {
+    "title": "Right for the Wrong Reasons: Diagnosing Syntactic Heuristics in Natural Language Inference",
+    "doi": "10.18653/v1/P19-1334",
+    "authors": [
+      "McCoy",
+      "Pavlick",
+      "Linzen"
+    ],
+    "year": 2019,
+    "venue": "Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics",
+    "kind": "proceedings-article"
+  },
+  "hyp": {
+    "title": "Hypothesis Only Baselines in Natural Language Inference",
+    "doi": "10.18653/v1/S18-2023",
+    "authors": [
+      "Poliak",
+      "Naradowsky",
+      "Haldar",
+      "Rudinger",
+      "Van Durme"
+    ],
+    "year": 2018,
+    "venue": "Proceedings of the Seventh Joint Conference on Lexical and\n          Computational Semantics",
+    "kind": "proceedings-article"
+  },
+  "data": {
+    "title": "Data Statements for Natural Language Processing: Toward Mitigating System Bias and Enabling Better Science",
+    "doi": "10.1162/tacl_a_00041",
+    "authors": [
+      "Bender",
+      "Friedman"
+    ],
+    "year": 2018,
+    "venue": "Transactions of the Association for Computational Linguistics",
+    "kind": "journal-article"
+  },
+  "bugs": {
+    "title": "Hate Speech Detection Based on Sentiment Knowledge Sharing",
+    "doi": "10.18653/v1/2021.acl-long.556",
+    "authors": [
+      "Zhou",
+      "Yong",
+      "Fan",
+      "Ren",
+      "Song",
+      "Diao",
+      "Yang",
+      "Lin"
+    ],
+    "year": 2021,
+    "venue": "Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers)",
+    "kind": "proceedings-article"
+  },
+  "dyn": {
+    "title": "Dynabench: Rethinking Benchmarking in NLP",
+    "doi": "10.18653/v1/2021.naacl-main.324",
+    "authors": [
+      "Kiela",
+      "Bartolo",
+      "Nie",
+      "Kaushik",
+      "Geiger",
+      "Wu",
+      "Vidgen",
+      "Prasad",
+      "Singh",
+      "Ringshia",
+      "Ma",
+      "Thrush",
+      "Riedel",
+      "Waseem",
+      "Stenetorp",
+      "Jia",
+      "Bansal",
+      "Potts",
+      "Williams"
+    ],
+    "year": 2021,
+    "venue": "Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies",
+    "kind": "proceedings-article"
+  },
+  "artifact": {
+    "title": "Annotation Artifacts in Natural Language Inference Data",
+    "doi": "10.18653/v1/N18-2017",
+    "authors": [
+      "Gururangan",
+      "Swayamdipta",
+      "Levy",
+      "Schwartz",
+      "Bowman",
+      "Smith"
+    ],
+    "year": 2018,
+    "venue": "Proceedings of the 2018 Conference of the North American Chapter of\n          the Association for Computational Linguistics: Human Language\n          Technologies, Volume 2 (Short Papers)",
+    "kind": "proceedings-article"
+  },
+  "counter": {
+    "title": "Predicting Degrees of Technicality in Automatic Terminology Extraction",
+    "doi": "10.18653/v1/2020.acl-main.258",
+    "authors": [
+      "Hätty",
+      "Schlechtweg",
+      "Dorna",
+      "Schulte im Walde"
+    ],
+    "year": 2020,
+    "venue": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+    "kind": "proceedings-article"
+  },
+  "bench": {
+    "title": "MIRACL\n                    : A Multilingual Retrieval Dataset Covering 18 Diverse Languages",
+    "doi": "10.1162/tacl_a_00595",
+    "authors": [
+      "Zhang",
+      "Thakur",
+      "Ogundepo",
+      "Kamalloo",
+      "Alfonso-Hermelo",
+      "Li",
+      "Liu",
+      "Rezagholizadeh",
+      "Lin"
+    ],
+    "year": 2023,
+    "venue": "Transactions of the Association for Computational Linguistics",
+    "kind": "journal-article"
+  },
+  "fair": {
+    "title": "Model Cards for Model Reporting",
+    "doi": "10.1145/3287560.3287596",
+    "authors": [
+      "Mitchell",
+      "Wu",
+      "Zaldivar",
+      "Barnes",
+      "Vasserman",
+      "Hutchinson",
+      "Spitzer",
+      "Raji",
+      "Gebru"
+    ],
+    "year": 2019,
+    "venue": "Proceedings of the Conference on Fairness, Accountability, and Transparency",
+    "kind": "proceedings-article"
+  },
+  "sheets": {
+    "title": "Datasheets for datasets",
+    "doi": "10.1145/3458723",
+    "authors": [
+      "Gebru",
+      "Morgenstern",
+      "Vecchione",
+      "Vaughan",
+      "Wallach",
+      "III",
+      "Crawford"
+    ],
+    "year": 2021,
+    "venue": "Communications of the ACM",
+    "kind": "journal-article"
+  },
+  "model": {
+    "title": "Model Cards for Model Reporting",
+    "doi": "10.1145/3287560.3287596",
+    "authors": [
+      "Mitchell",
+      "Wu",
+      "Zaldivar",
+      "Barnes",
+      "Vasserman",
+      "Hutchinson",
+      "Spitzer",
+      "Raji",
+      "Gebru"
+    ],
+    "year": 2019,
+    "venue": "Proceedings of the Conference on Fairness, Accountability, and Transparency",
+    "kind": "proceedings-article"
+  },
+  "mut": {
+    "title": "An Analysis and Survey of the Development of Mutation Testing",
+    "doi": "10.1109/TSE.2010.62",
+    "authors": [
+      "Jia",
+      "Harman"
+    ],
+    "year": 2011,
+    "venue": "IEEE Transactions on Software Engineering",
+    "kind": "journal-article"
+  },
+  "oracle": {
+    "title": "The Oracle Problem in Software Testing: A Survey",
+    "doi": "10.1109/TSE.2014.2372785",
+    "authors": [
+      "Barr",
+      "Harman",
+      "McMinn",
+      "Shahbaz",
+      "Yoo"
+    ],
+    "year": 2015,
+    "venue": "IEEE Transactions on Software Engineering",
+    "kind": "journal-article"
+  },
+  "link": {
+    "title": "A Theory for Record Linkage",
+    "doi": "10.1080/01621459.1969.10501049",
+    "authors": [
+      "Fellegi",
+      "Sunter"
+    ],
+    "year": 1969,
+    "venue": "Journal of the American Statistical Association",
+    "kind": "journal-article"
+  },
+  "block": {
+    "title": "Blocking and Filtering Techniques for Entity Resolution",
+    "doi": "10.1145/3377455",
+    "authors": [
+      "Papadakis",
+      "Skoutas",
+      "Thanos",
+      "Palpanas"
+    ],
+    "year": 2020,
+    "venue": "ACM Computing Surveys",
+    "kind": "journal-article"
+  },
+  "index": {
+    "title": "A Survey of Indexing Techniques for Scalable Record Linkage and Deduplication",
+    "doi": "10.1109/TKDE.2011.127",
+    "authors": [
+      "Christen"
+    ],
+    "year": 2012,
+    "venue": "IEEE Transactions on Knowledge and Data Engineering",
+    "kind": "journal-article"
+  },
+  "dup": {
+    "title": "Duplicate Record Detection: A Survey",
+    "doi": "10.1109/TKDE.2007.250581",
+    "authors": [
+      "Elmagarmid",
+      "Ipeirotis",
+      "Verykios"
+    ],
+    "year": 2007,
+    "venue": "IEEE Transactions on Knowledge and Data Engineering",
+    "kind": "journal-article"
+  },
+  "edit": {
+    "title": "The String-to-String Correction Problem",
+    "doi": "10.1145/321796.321811",
+    "authors": [
+      "Wagner",
+      "Fischer"
+    ],
+    "year": 1974,
+    "venue": "Journal of the ACM",
+    "kind": "journal-article"
+  },
+  "risk": {
+    "title": "On optimum recognition error and reject tradeoff",
+    "doi": "10.1109/TIT.1970.1054406",
+    "authors": [
+      "Chow"
+    ],
+    "year": 1970,
+    "venue": "IEEE Transactions on Information Theory",
+    "kind": "journal-article"
+  },
+  "forest": {
+    "title": "Random Forests",
+    "doi": "10.1023/A:1010933404324",
+    "authors": [
+      "Breiman"
+    ],
+    "year": 2001,
+    "venue": "Machine Learning",
+    "kind": "journal-article"
+  },
+  "boost": {
+    "title": "Greedy function approximation: A gradient boosting machine.",
+    "doi": "10.1214/aos/1013203451",
+    "authors": [
+      "Friedman"
+    ],
+    "year": 2001,
+    "venue": "The Annals of Statistics",
+    "kind": "journal-article"
+  },
+  "svm": {
+    "title": "Support-vector networks",
+    "doi": "10.1007/BF00994018",
+    "authors": [
+      "Cortes",
+      "Vapnik"
+    ],
+    "year": 1995,
+    "venue": "Machine Learning",
+    "kind": "journal-article"
+  },
+  "bias": {
+    "title": "Unbiased look at dataset bias",
+    "doi": "10.1109/CVPR.2011.5995347",
+    "authors": [
+      "Torralba",
+      "Efros"
+    ],
+    "year": 2011,
+    "venue": "CVPR 2011",
+    "kind": "proceedings-article"
+  },
+  "short": {
+    "title": "Shortcut learning in deep neural networks",
+    "doi": "10.1038/s42256-020-00257-z",
+    "authors": [
+      "Geirhos",
+      "Jacobsen",
+      "Michaelis",
+      "Zemel",
+      "Brendel",
+      "Bethge",
+      "Wichmann"
+    ],
+    "year": 2020,
+    "venue": "Nature Machine Intelligence",
+    "kind": "journal-article"
+  },
+  "leak": {
+    "title": "Leakage and the reproducibility crisis in machine-learning-based science",
+    "doi": "10.1016/j.patter.2023.100804",
+    "authors": [
+      "Kapoor",
+      "Narayanan"
+    ],
+    "year": 2023,
+    "venue": "Patterns",
+    "kind": "journal-article"
+  },
+  "pr": {
+    "title": "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets",
+    "doi": "10.1371/journal.pone.0118432",
+    "authors": [
+      "Saito",
+      "Rehmsmeier"
+    ],
+    "year": 2015,
+    "venue": "PLOS ONE",
+    "kind": "journal-article"
+  },
+  "auc": {
+    "title": "An introduction to ROC analysis",
+    "doi": "10.1016/j.patrec.2005.10.010",
+    "authors": [
+      "Fawcett"
+    ],
+    "year": 2006,
+    "venue": "Pattern Recognition Letters",
+    "kind": "journal-article"
+  },
+  "wilson": {
+    "title": "Probable Inference, the Law of Succession, and Statistical Inference",
+    "doi": "10.1080/01621459.1927.10502953",
+    "authors": [
+      "Wilson"
+    ],
+    "year": 1927,
+    "venue": "Journal of the American Statistical Association",
+    "kind": "journal-article"
+  },
+  "ranks": {
+    "title": "A New Measure of Rank Correlation",
+    "doi": "10.2307/2332226",
+    "authors": [
+      "Kendall"
+    ],
+    "year": 1938,
+    "venue": "Biometrika",
+    "kind": "journal-article"
+  },
+  "paired": {
+    "title": "Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages",
+    "doi": "10.1007/BF02295996",
+    "authors": [
+      "McNemar"
+    ],
+    "year": 1947,
+    "venue": "Psychometrika",
+    "kind": "journal-article"
+  },
+  "wilcox": {
+    "title": "Individual Comparisons by Ranking Methods",
+    "doi": "10.2307/3001968",
+    "authors": [
+      "Wilcoxon"
+    ],
+    "year": 1945,
+    "venue": "Biometrics Bulletin",
+    "kind": "journal-article"
+  },
+  "compare": {
+    "title": "The Hitchhiker’s Guide to Testing Statistical Significance in Natural Language Processing",
+    "doi": "10.18653/v1/P18-1128",
+    "authors": [
+      "Dror",
+      "Baumer",
+      "Shlomov",
+      "Reichart"
+    ],
+    "year": 2018,
+    "venue": "Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "kind": "proceedings-article"
+  },
+  "agree": {
+    "title": "A Coefficient of Agreement for Nominal Scales",
+    "doi": "10.1177/001316446002000104",
+    "authors": [
+      "Cohen"
+    ],
+    "year": 1960,
+    "venue": "Educational and Psychological Measurement",
+    "kind": "journal-article"
+  },
+  "bag": {
+    "title": "Bagging predictors",
+    "doi": "10.1007/BF00058655",
+    "authors": [
+      "Breiman"
+    ],
+    "year": 1996,
+    "venue": "Machine Learning",
+    "kind": "journal-article"
+  },
+  "vote": {
+    "title": "Propagation of Probabilities, Means, and Variances in Mixed Graphical Association Models",
+    "doi": "10.1080/01621459.1992.10476265",
+    "authors": [
+      "Lauritzen"
+    ],
+    "year": 1992,
+    "venue": "Journal of the American Statistical Association",
+    "kind": "journal-article"
+  },
+  "byz": {
+    "title": "The Byzantine Generals Problem",
+    "doi": "10.1145/357172.357176",
+    "authors": [
+      "Lamport",
+      "Shostak",
+      "Pease"
+    ],
+    "year": 1982,
+    "venue": "ACM Transactions on Programming Languages and Systems",
+    "kind": "journal-article"
+  },
+  "fence": {
+    "title": "Protection and the control of information sharing in multics",
+    "doi": "10.1145/361011.361067",
+    "authors": [
+      "Saltzer"
+    ],
+    "year": 1974,
+    "venue": "Communications of the ACM",
+    "kind": "journal-article"
+  },
+  "protect": {
+    "title": "The protection of information in computer systems",
+    "doi": "10.1109/PROC.1975.9939",
+    "authors": [
+      "Saltzer",
+      "Schroeder"
+    ],
+    "year": 1975,
+    "venue": "Proceedings of the IEEE",
+    "kind": "journal-article"
+  },
+  "vm": {
+    "title": "Terra",
+    "doi": "10.1145/1165389.945464",
+    "authors": [
+      "Garfinkel",
+      "Pfaff",
+      "Chow",
+      "Rosenblum",
+      "Boneh"
+    ],
+    "year": 2003,
+    "venue": "ACM SIGOPS Operating Systems Review",
+    "kind": "journal-article"
+  },
+  "good": {
+    "title": "Assessing the impact of planned social change",
+    "doi": "10.1016/0149-7189(79)90048-X",
+    "authors": [
+      "Campbell"
+    ],
+    "year": 1979,
+    "venue": "Evaluation and Program Planning",
+    "kind": "journal-article"
+  },
+  "trans": {
+    "title": "On the Dangers of Stochastic Parrots",
+    "doi": "10.1145/3442188.3445922",
+    "authors": [
+      "Bender",
+      "Gebru",
+      "McMillan-Major",
+      "Shmitchell"
+    ],
+    "year": 2021,
+    "venue": "Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency",
+    "kind": "proceedings-article"
+  },
+  "life": {
+    "title": "Towards Accountability for Machine Learning Datasets: Practices from Software Engineering and Infrastructure",
+    "doi": "10.1145/3442188.3445918",
+    "authors": [
+      "Hutchinson",
+      "Smart",
+      "Hanna",
+      "Denton",
+      "Greer",
+      "Kjartansson",
+      "Barnes",
+      "Mitchell"
+    ],
+    "year": 2021,
+    "venue": "Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency",
+    "kind": "proceedings-article"
+  },
+  "report": {
+    "title": "UNION: An Unreferenced Metric for Evaluating Open-ended Story Generation",
+    "doi": "10.18653/v1/2020.emnlp-main.736",
+    "authors": [
+      "Guan",
+      "Huang"
+    ],
+    "year": 2020,
+    "venue": "Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "kind": "proceedings-article"
+  },
+  "comp": {
+    "title": "BanditMTL: Bandit-based Multi-task Learning for Text Classification",
+    "doi": "10.18653/v1/2021.acl-long.428",
+    "authors": [
+      "Mao",
+      "Wang",
+      "Liu",
+      "Lin",
+      "Hu"
+    ],
+    "year": 2021,
+    "venue": "Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers)",
+    "kind": "proceedings-article"
+  },
+  "name": {
+    "title": "Advances in Record-Linkage Methodology as Applied to Matching the 1985 Census of Tampa, Florida",
+    "doi": "10.1080/01621459.1989.10478785",
+    "authors": [
+      "Jaro"
+    ],
+    "year": 1989,
+    "venue": "Journal of the American Statistical Association",
+    "kind": "journal-article"
+  },
+  "text": {
+    "title": "Term-weighting approaches in automatic text retrieval",
+    "doi": "10.1016/0306-4573(88)90021-0",
+    "authors": [
+      "Salton",
+      "Buckley"
+    ],
+    "year": 1988,
+    "venue": "Information Processing &amp; Management",
+    "kind": "journal-article"
+  },
+  "tess": {
+    "title": "An Overview of the Tesseract OCR Engine",
+    "doi": "10.1109/ICDAR.2007.4376991",
+    "authors": [
+      "Smith"
+    ],
+    "year": 2007,
+    "venue": "Ninth International Conference on Document Analysis and Recognition (ICDAR 2007) Vol 2",
+    "kind": "proceedings-article"
+  },
+  "vision": {
+    "title": "Gradient-based learning applied to document recognition",
+    "doi": "10.1109/5.726791",
+    "authors": [
+      "Lecun",
+      "Bottou",
+      "Bengio",
+      "Haffner"
+    ],
+    "year": 1998,
+    "venue": "Proceedings of the IEEE",
+    "kind": "journal-article"
+  },
+  "ocr": {
+    "title": "Techniques for automatically correcting words in text",
+    "doi": "10.1145/146370.146380",
+    "authors": [
+      "Kukich"
+    ],
+    "year": 1992,
+    "venue": "ACM Computing Surveys",
+    "kind": "journal-article"
+  },
+  "weights": {
+    "title": "A Statistical Test for Probabilistic Fairness",
+    "doi": "10.1145/3442188.3445927",
+    "authors": [
+      "Taskesen",
+      "Blanchet",
+      "Kuhn",
+      "Nguyen"
+    ],
+    "year": 2021,
+    "venue": "Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency",
+    "kind": "proceedings-article"
+  },
+  "prior": {
+    "title": "Spurious Ambiguity and Focalization",
+    "doi": "10.1162/coli_a_00316",
+    "authors": [
+      "Morrill",
+      "Valentín"
+    ],
+    "year": 2018,
+    "venue": "Computational Linguistics",
+    "kind": "journal-article"
+  },
+  "freq": {
+    "title": "A relational model of data for large shared data banks",
+    "doi": "10.1145/362384.362685",
+    "authors": [
+      "Codd"
+    ],
+    "year": 1970,
+    "venue": "Communications of the ACM",
+    "kind": "journal-article"
+  },
+  "check": {
+    "authors": [
+      "Ribeiro",
+      "Wu",
+      "Guestrin",
+      "Singh"
+    ],
+    "year": 2020,
+    "doi": "10.18653/v1/2020.acl-main.442",
+    "title": "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList",
+    "venue": "ACL"
+  }
+}
