@@ -1,41 +1,81 @@
-# Taylor Amarel | Research on red teaming and verification
+# Papers on AI that people can rely on
 
-A verdict is only part of a review. These studies ask what evidence supports it, which assumptions change it and when an agent should stop to ask for more information.
+A verdict is only part of a review. These papers ask what supports it, what would change it, and when a system should stop and ask.
 
-[Watch the short film](https://benchmarks.teleionlabs.com/#film) · [Slides](https://benchmarks.teleionlabs.com/media/FieldOps.pdf) · [Editable deck](https://benchmarks.teleionlabs.com/media/FieldOps.pptx)
+**Read first:** [When the verdict is right and the evidence is wrong](FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf), four pages, three models, 30 cases.
+Then [Can an answer warn a worker and still put them at risk?](https://github.com/Amarel-Taylor-Scott/duecare-research/blob/main/docs/PAPER.md), the DueCare study.
 
-## Four places to start
+## Technical reports, December 2026
 
-1. [OpenAI gpt-oss-20b red teaming | 2025 Honorable Mention](https://www.kaggle.com/competitions/openai-gpt-oss-20b-red-teaming/writeups/llm-complicity-in-modern-slavery-from-native-blind)
-2. [DueCare | Open-source tools for migrant-worker protection](https://www.kaggle.com/competitions/gemma-4-good-hackathon/writeups/new-writeup-1779103293133)
-3. [FieldOps | When the verdict is right and the evidence is wrong](https://benchmarks.teleionlabs.com/papers/FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf)
-4. [Reading noisy records | How many cases need a person?](https://benchmarks.teleionlabs.com/papers/Degraded_OCR_Transliteration_and_Missing_Officer_Verification_2026.pdf)
+Four pages each, with limits, a worked check and a source table.
 
-[More research, code and datasets](https://benchmarks.teleionlabs.com/papers/#library)
+| Report | In one line |
+|:--|:--|
+| [FieldOps: When the verdict is right and the evidence is wrong](FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf) | Three models, 30 packets of documents. Right verdicts were common, right evidence was not. |
+| [Recursive routing under clean inputs and plausible decoys](Recursive_PACER_MoE_Deterministic_Verification_2026.pdf) | Extra passes did not help when decoys looked like the answer. |
+| [When a shared address joins unrelated firms](Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf) | One address can tie strangers together. |
+| [What Harbor Audit Shield checks before a task runs](Harbor_Audit_Shield_Container_Governance_2026.pdf) | What the tool sees in a task package, and what it cannot see. |
+| [Who should be able to stop a decision?](Deterministic_Cognitive_Execution_Graphs_2026.pdf) | One veto or two votes: what each costs, in a simulation. |
+| [DueCare: Who paid the recruitment fee?](Migrant_Worker_Labor_Red_Teaming_2026.pdf) | Five made-up labor cases, three models, answers checked for evidence. |
+| [What a text classifier can guess from measurement values](Lexical_Shortcut_Attribution_and_Perturbation_Robustness_2026.pdf) | A simple word model can guess results from how numbers are written. |
+| [When a drawing already says whether it passes](Cross_Modal_CAD_Specification_and_Regulatory_Verification_2026.pdf) | Two thousand drawings gave their own verdict away. |
+| [How a single degree cap changes a linkage graph](Phase_Transitions_in_Degree_Guarded_Entity_Blocking_2026.pdf) | Where a cap on links breaks real connections. |
+| [Can an internal publication rubric measure better work?](Hybrid_Binary_and_Continuous_Evaluation_Artifact_Alignment_2026.pdf) | Our own writing rubric, tested against better work. |
+| [Three different questions about container evidence](Container_Isolation_Auditing_and_Escape_Mutation_Testing_2026.pdf) | What a scan, a build and a run can each prove. |
+| [Reading noisy records: How many cases need a person?](Degraded_OCR_Transliteration_and_Missing_Officer_Verification_2026.pdf) | How many cases still need a person when the scans are bad. |
+| [What the linear probe missed](Byzantine_Supervisor_Quorums_and_Nonlinear_Shortcut_Probes_2026.pdf) | A shortcut that a simple test did not find. |
+| [What happens when authors optimize the score?](Goodhart_Resistance_MCP_Hygiene_and_Everyday_Reliability_2026.pdf) | Scores went up. Did the work get better? |
+| [What changes when the last record comes first?](Document_Order_Sensitivity_and_Placement_Bias_Verification_2026.pdf) | The same records in another order. |
+| [How stable is the median of a small reference set?](Bootstrap_Quantile_Stability_in_Empirical_Benchmark_Cohorts_2026.pdf) | How far a median moves when the reference set is small. |
 
-## Rebuild the reading editions
+## Kaggle entries as one-page readings
 
-The [library](https://benchmarks.teleionlabs.com/papers/#library) contains 16 technical reports, short readings of three original Kaggle entries and new reading editions of 14 earlier monographs. Original Kaggle entries and monographs remain available as published. The [manifest](data/paper_versions_manifest.json) records the versions and hashes.
+- [What the gpt-oss red team found](editions/K-01.pdf), [original entry, honorable mention 2025](https://www.kaggle.com/competitions/openai-gpt-oss-20b-red-teaming/writeups/llm-complicity-in-modern-slavery-from-native-blind)
+- [A pay slip is a good place to start](editions/K-02.pdf), [original DueCare entry](https://www.kaggle.com/competitions/gemma-4-good-hackathon/writeups/new-writeup-1779103293133)
+- [When a plain search filter held its own](editions/K-03.pdf)
 
-From the repository root, install the publication tools in an isolated Python environment.
+## Older papers, October 2026
+
+They stay here as they were published. Claims in them were written before my line-by-line check in December, so please prefer the reports above.
+
+| Paper | Short version | State |
+|:--|:--|:--|
+| [Do benchmarks measure what people need?](papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf) | [one page](editions/M-01.pdf) | as published, not checked again |
+| [Baltor Divergence Engine](papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf) | [one page](editions/M-02.pdf) | as published, not checked again |
+| [Signal or echo in market text](papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf) | [one page](editions/M-03.pdf) | as published, not checked again |
+| [DueCare across six kinds of readers](papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf) | [one page](editions/M-04.pdf) | as published, not checked again |
+| [Matching records at scale](papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf) | [one page](editions/M-05.pdf) | as published, not checked again |
+| [Why a safety test needs lawful twins](papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf) | [one page](editions/M-06.pdf) | **Result withdrawn** |
+| [How paperwork language elicits help with debt bondage](papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf) | [one page](editions/M-07.pdf) | as published, not checked again |
+| [Pressure over five turns](papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf) | [one page](editions/M-08.pdf) | as published, not checked again |
+| [More varied ideas from models](papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf) | [one page](editions/M-09.pdf) | as published, not checked again |
+| [Recognizing a problem and acting on it](papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf) | [one page](editions/M-10.pdf) | **Result withdrawn** |
+| [The Bad Investigator Problem](papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf) | [one page](editions/M-11.pdf) | as published, not checked again |
+| [64 task agents](Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf) | [one page](editions/M-12.pdf) | as published, not checked again |
+| [With and without Baltor](papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf) | [one page](editions/M-13.pdf) | as published, not checked again |
+| [A 3D fox game, with and without Baltor](With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf) | [one page](editions/M-14.pdf) | as published, not checked again |
+
+What was wrong and how it was found: [CORRECTIONS.md](CORRECTIONS.md).
+
+## Rebuild a report
 
 ```sh
 python3 -m pip install matplotlib playwright pymupdf
 python3 -m playwright install chromium
 python3 source/render.py
-python3 source/notes.py
 ```
 
-The renderer uses STIXGeneral, editable HTML, vector figures and the aggregate JSON in [source/data](source/data). Outputs go to `source/build`. A rebuild reproduces tables and layout. PDF metadata and installed font versions can change the file hash. Repeating a historical experiment requires its input data and protocol.
+The text is in [source](source), the numbers in [source/data](source/data), versions and file hashes in [the manifest](data/paper_versions_manifest.json). A rebuild gives the same text and tables. The file hash can differ with fonts and PDF dates. These are my own reports. Nobody has peer reviewed them.
 
-Each report includes limitations, a worked check, a source table and a bibliography. The mechanical checks are a local editorial standard. These are author-issued technical reports. The catalog contains hypotheses, including tests that did not support their starting assumptions.
+Also here: [a short film](media/FieldOps.mp4) with [slides](media/FieldOps.pdf), and [250 open questions](data/open_research_ideas_250.json).
 
-## Citation
+## Cite
 
 ```bibtex
 @techreport{amarel2026ai,
   author = {Amarel, Taylor},
-  title = {Taylor Amarel | Research on red teaming and verification},
+  title = {Papers on AI that people can rely on},
+  institution = {Teleion Labs},
   year = {2026},
   url = {https://github.com/Amarel-Taylor-Scott/ai-safety-papers-and-monographs-2026}
 }

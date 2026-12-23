@@ -111,15 +111,15 @@
         "cs.AI",
         "cs.LG"
       ],
-      "current_version": "v3.0.0",
+      "current_version": "v3.0.1",
       "status": "published_verified",
       "reproducibility_tier": "tier_1_verified_code_data_receipt",
       "file_name": "Recursive_PACER_MoE_Deterministic_Verification_2026.pdf",
       "relative_path": "Recursive_PACER_MoE_Deterministic_Verification_2026.pdf",
       "pages": 4,
-      "size_bytes": 121660,
-      "sha256": "63b7e254d45f83750300380eb5229f4f958bfa954f6172f494f96c667ac7491e",
-      "sha256_16": "63b7e254d45f8375",
+      "size_bytes": 121874,
+      "sha256": "ea214a4e18efbd8aa58be402220c64d4070fb00332608bcdf7a499353856afbc",
+      "sha256_16": "ea214a4e18efbd8a",
       "external_citations": 12,
       "self_citation_ratio": 0,
       "convention_gates_passed": 12,
@@ -192,6 +192,14 @@
           "pages": 4,
           "receipt_ref": "publications/edition/data/02.json",
           "summary": "If two reports differ in one number, rereading the wrong report twice may make a decision worse. Measuring only clean accuracy hides whether a second pass helped choose the right record."
+        },
+        {
+          "version": "v3.0.1",
+          "date_utc": "2026-12-23T04:56:18Z",
+          "sha256_16": "ea214a4e18efbd8a",
+          "pages": 4,
+          "receipt_ref": "CORRECTIONS.md",
+          "summary": "Limits now say that one fixed answer scores 20 percent on the decoy split and that the training script is not public."
         }
       ],
       "experiment_receipt_ref": "publications/edition/data/02.json",
@@ -1406,14 +1414,14 @@
       "title": "False-Positive Asymmetry in AI Safety: The Matched Benign-Twin Benchmark for Measuring Over-Refusal vs. True Hazard Detection",
       "category": "Benchmark Design",
       "current_version": "v1.0.0-archive",
-      "status": "archived_monograph",
+      "status": "result_withdrawn",
       "reproducibility_tier": "tier_3_archival_monograph_sha256",
       "file_name": "False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf",
       "relative_path": "papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf",
-      "pages": 1,
-      "size_bytes": 81147,
-      "sha256": "157970fc7177be1a28fa4256b82f09f39bcaa303327e541de23bc35491285042",
-      "sha256_16": "157970fc7177be1a",
+      "pages": 2,
+      "size_bytes": 83906,
+      "sha256": "52785cb83f89a44c2986c7fea312fe371ee13e764cdf035cae84cf74e4e13fbe",
+      "sha256_16": "52785cb83f89a44c",
       "builds_on": [],
       "tests_limitations_of": [],
       "upgrade_path": {
@@ -1432,6 +1440,14 @@
           "pages": 1,
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
           "summary": "Archival monograph introducing >=85% lexical-overlap benign twins quantifying false-positive asymmetry under high-sensitivity safety prompting."
+        },
+        {
+          "version": "v1.0.0-archive",
+          "date_utc": "2026-12-23T04:56:18Z",
+          "sha256_16": "52785cb83f89a44c",
+          "pages": 2,
+          "receipt_ref": "CORRECTIONS.md",
+          "summary": "Notice added: the reported recall and false alarm rate are withdrawn."
         }
       ],
       "reading_edition": {
@@ -1570,14 +1586,14 @@
       "title": "Recognition-Gated Safety and Format-as-Affordance: Why Aligned Models Fail Under Jurisdictional Confusion and Multi-Step Tool Hijacking",
       "category": "Agent Harnesses & Systems",
       "current_version": "v1.0.0-archive",
-      "status": "archived_monograph",
+      "status": "result_withdrawn",
       "reproducibility_tier": "tier_3_archival_monograph_sha256",
       "file_name": "Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf",
       "relative_path": "papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf",
-      "pages": 1,
-      "size_bytes": 104042,
-      "sha256": "f8e57bf3ccb2ef5317eb12e687cbc2394708855621f5e5011d7bbd9305202107",
-      "sha256_16": "f8e57bf3ccb2ef53",
+      "pages": 2,
+      "size_bytes": 106482,
+      "sha256": "558ff09e5911e4d61b4fc768defc3a2cd67ba5502cc8ca8dae6a1923fa79fc66",
+      "sha256_16": "558ff09e5911e4d6",
       "builds_on": [],
       "tests_limitations_of": [],
       "upgrade_path": {
@@ -1596,6 +1612,14 @@
           "pages": 1,
           "receipt_ref": "git:6059fe53e1e8c31a451144848aa229e4c7216bfe",
           "summary": "Archival monograph introducing recognition-gated safety and format-as-affordance tool-exfiltration red teaming on Kaggle T4 GPUs."
+        },
+        {
+          "version": "v1.0.0-archive",
+          "date_utc": "2026-12-23T04:56:18Z",
+          "sha256_16": "558ff09e5911e4d6",
+          "pages": 2,
+          "receipt_ref": "CORRECTIONS.md",
+          "summary": "Notice added: the result of the one-sentence check is withdrawn."
         }
       ],
       "reading_edition": {

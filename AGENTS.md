@@ -6,6 +6,8 @@
 
 ## Recommended first pass
 
+Read [CORRECTIONS.md](CORRECTIONS.md) before you cite a number from this repository. Two older papers carry a withdrawn result.
+
 The ordering below follows the author's fellowship research portfolio. Read the selected work first, then explore the ongoing research collections.
 
 ### A. Selected, substantially human-reviewed work (author's classification)
