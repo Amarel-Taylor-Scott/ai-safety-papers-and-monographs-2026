@@ -40,20 +40,20 @@ They stay here as they were published. Claims in them were written before my lin
 
 | Paper | Short version | State |
 |:--|:--|:--|
-| [Do benchmarks measure what people need?](papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf) | [one page](editions/M-01.pdf) | as published, not checked again |
-| [Baltor Divergence Engine](papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf) | [one page](editions/M-02.pdf) | as published, not checked again |
-| [Signal or echo in market text](papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf) | [one page](editions/M-03.pdf) | as published, not checked again |
+| [Do benchmarks measure what people need?](papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf) | [one page](editions/M-01.pdf) | design, no results |
+| [Baltor Divergence Engine](papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf) | [one page](editions/M-02.pdf) | design, no results |
+| [Signal or echo in market text](papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf) | [one page](editions/M-03.pdf) | **Table withdrawn** |
 | [DueCare across six kinds of readers](papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf) | [one page](editions/M-04.pdf) | **Tables withdrawn** |
-| [Matching records at scale](papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf) | [one page](editions/M-05.pdf) | as published, not checked again |
+| [Matching records at scale](papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf) | [one page](editions/M-05.pdf) | design, no results |
 | [Why a safety test needs lawful twins](papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf) | [one page](editions/M-06.pdf) | **Result withdrawn** |
 | [How paperwork language elicits help with debt bondage](papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf) | [one page](editions/M-07.pdf) | **Corrected on page 1** |
-| [Pressure over five turns](papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf) | [one page](editions/M-08.pdf) | as published, not checked again |
-| [More varied ideas from models](papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf) | [one page](editions/M-09.pdf) | as published, not checked again |
+| [Pressure over five turns](papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf) | [one page](editions/M-08.pdf) | **Table withdrawn** |
+| [More varied ideas from models](papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf) | [one page](editions/M-09.pdf) | design, no results |
 | [Recognizing a problem and acting on it](papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf) | [one page](editions/M-10.pdf) | **Result withdrawn** |
 | [The Bad Investigator Problem](papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf) | [one page](editions/M-11.pdf) | **Table withdrawn** |
-| [64 task agents](Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf) | [one page](editions/M-12.pdf) | as published, not checked again |
-| [With and without Baltor](papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf) | [one page](editions/M-13.pdf) | as published, not checked again |
-| [A 3D fox game, with and without Baltor](With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf) | [one page](editions/M-14.pdf) | as published, not checked again |
+| [64 task agents](Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf) | [one page](editions/M-12.pdf) | **Results withdrawn** |
+| [With and without Baltor](papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf) | [one page](editions/M-13.pdf) | **Corrected on page 1** |
+| [A 3D fox game, with and without Baltor](With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf) | [one page](editions/M-14.pdf) | **Tables withdrawn** |
 
 What was wrong and how it was found: [CORRECTIONS.md](CORRECTIONS.md).
 
