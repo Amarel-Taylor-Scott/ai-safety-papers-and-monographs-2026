@@ -1,0 +1,67 @@
+{
+ "what": "Hashes of twelve forecasts written on 2026-11-27. The texts stay private until each one is decided.",
+ "first_public_on": "2026-12-24",
+ "how_to_check": "Remove the field sealed_payload_sha256 from the forecast, write it with Python's json.dumps(forecast, sort_keys=True), and take the SHA-256 of the UTF-8 text.",
+ "forecasts": [
+  {
+   "n": 1,
+   "sealed_sha256": "42e027941ddaf84f413bc2a8d9071a9a7346820e65fa0e0dd41d86bed718ec25",
+   "decided_by": "2027-03-31"
+  },
+  {
+   "n": 2,
+   "sealed_sha256": "d44c945d9ab7d1f0541e7383b35038854e8558833155da0c83e0711960340d10",
+   "decided_by": "2027-03-31"
+  },
+  {
+   "n": 3,
+   "sealed_sha256": "cc8fd9dbd0c7dd73bc2d72a2021420e676bf4164b9b4ec45fe15c5b878afa665",
+   "decided_by": "2027-09-21"
+  },
+  {
+   "n": 4,
+   "sealed_sha256": "1f7e6dc09964f1f4ac51bef6baafc7da9bb804a0524661fa7576681a77b0c268",
+   "decided_by": "2027-06-17"
+  },
+  {
+   "n": 5,
+   "sealed_sha256": "73cf33a0808d7c8ec49b110f3611659c3e1f809c2037a98d0434b1f9f0190299",
+   "decided_by": "2027-05-15"
+  },
+  {
+   "n": 6,
+   "sealed_sha256": "ac043f4c5cc6c1d393f69f94a99facd2a566db5c1715f0deea5b62dea688ebd8",
+   "decided_by": "2027-06-30"
+  },
+  {
+   "n": 7,
+   "sealed_sha256": "a9b70fdbb9e7bd2b80402b814b49c0e0a475d9c61e9bf34bf08088feb323288e",
+   "decided_by": "2027-06-30"
+  },
+  {
+   "n": 8,
+   "sealed_sha256": "0793dbf2ede5b1727245f8e7b0aff3d5a15f277a1d4bee344695739709f626a8",
+   "decided_by": "2027-05-31"
+  },
+  {
+   "n": 9,
+   "sealed_sha256": "4805e3d9c26776d1c51a1de95f6de99802a5eed3ea05962806dbd77ca9d3237f",
+   "decided_by": "2027-08-15"
+  },
+  {
+   "n": 10,
+   "sealed_sha256": "06c8b7d08c43ef40141d167e089b6240922bbce2f44a9691abcd8d02ef2f8238",
+   "decided_by": "2027-06-30"
+  },
+  {
+   "n": 11,
+   "sealed_sha256": "6ca28958655a219fb1cd6a08ca96ed5bd7bb52ab08d52fcfacd70d3ff24b5ba6",
+   "decided_by": "2027-08-31"
+  },
+  {
+   "n": 12,
+   "sealed_sha256": "3f5d57fe3efa666f7de0604d83739a5e44d16d01c9671e4192505bad1d79fd4e",
+   "decided_by": "2027-06-30"
+  }
+ ]
+}

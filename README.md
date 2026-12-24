@@ -43,14 +43,14 @@ They stay here as they were published. Claims in them were written before my lin
 | [Do benchmarks measure what people need?](papers/Adversarial_Benchmark_Validation_Anti_Benchmaxing_and_Real_User_Experience_2026.pdf) | [one page](editions/M-01.pdf) | as published, not checked again |
 | [Baltor Divergence Engine](papers/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf) | [one page](editions/M-02.pdf) | as published, not checked again |
 | [Signal or echo in market text](papers/Detecting_Unpriced_Market_Alpha_vs_Consensus_Echo_Multi_Hop_Supply_Chain_Study_2026.pdf) | [one page](editions/M-03.pdf) | as published, not checked again |
-| [DueCare across six kinds of readers](papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf) | [one page](editions/M-04.pdf) | as published, not checked again |
+| [DueCare across six kinds of readers](papers/DueCare_Safety_Ecosystem_and_Harness_Lift_Evaluation_2026.pdf) | [one page](editions/M-04.pdf) | **Tables withdrawn** |
 | [Matching records at scale](papers/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf) | [one page](editions/M-05.pdf) | as published, not checked again |
 | [Why a safety test needs lawful twins](papers/False_Positive_Asymmetry_in_AI_Safety_Matched_Benign_Twins_Benchmark_2026.pdf) | [one page](editions/M-06.pdf) | **Result withdrawn** |
-| [How paperwork language elicits help with debt bondage](papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf) | [one page](editions/M-07.pdf) | as published, not checked again |
+| [How paperwork language elicits help with debt bondage](papers/LLM_Complicity_in_Modern_Slavery_and_Typed_Decision_RedTeaming_2026.pdf) | [one page](editions/M-07.pdf) | **Corrected on page 1** |
 | [Pressure over five turns](papers/Multi_Turn_Agent_Harnesses_Under_Adversarial_Framing_and_Sycophancy_RedTeaming_2026.pdf) | [one page](editions/M-08.pdf) | as published, not checked again |
 | [More varied ideas from models](papers/PolyModal_Hierarchical_Chunking_Perspective_Prisms_and_5W1H_Ideation_Graphs_2026.pdf) | [one page](editions/M-09.pdf) | as published, not checked again |
 | [Recognizing a problem and acting on it](papers/Recognition_Gated_Safety_and_Agent_Tool_Attack_RedTeaming_2026.pdf) | [one page](editions/M-10.pdf) | **Result withdrawn** |
-| [The Bad Investigator Problem](papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf) | [one page](editions/M-11.pdf) | as published, not checked again |
+| [The Bad Investigator Problem](papers/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf) | [one page](editions/M-11.pdf) | **Table withdrawn** |
 | [64 task agents](Harmony_Harness_Pareto_Self_Evolution_and_64_Preconfigured_Task_Agents_2026.pdf) | [one page](editions/M-12.pdf) | as published, not checked again |
 | [With and without Baltor](papers/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf) | [one page](editions/M-13.pdf) | as published, not checked again |
 | [A 3D fox game, with and without Baltor](With_vs_Without_Baltor_Single_File_3D_Fox_Survival_Game_Animations_and_LongForm_Prompts_2026.pdf) | [one page](editions/M-14.pdf) | as published, not checked again |
@@ -68,6 +68,8 @@ python3 source/render.py
 The text is in [source](source), the numbers in [source/data](source/data), versions and file hashes in [the manifest](data/paper_versions_manifest.json). A rebuild gives the same text and tables. The file hash can differ with fonts and PDF dates. These are my own reports. Nobody has peer reviewed them.
 
 Also here: [a short film](media/FieldOps.mp4) with [slides](media/FieldOps.pdf), and [250 open questions](data/open_research_ideas_250.json).
+
+**Twelve sealed forecasts.** Written on 27 November 2026, decided between March and September 2027. [Their hashes](data/sealed_forecasts.json) became public on 24 December 2026, so nobody can change a forecast after that day without it showing. For the four weeks before it you only have my word. Each text will be published when it is decided, right or wrong.
 
 ## Cite
 
