@@ -30,6 +30,8 @@ Four pages each, with limits, a worked check and a source table.
 | [What happens when harmful requests wear clean notation or polite closings?](Controlled_Multi_Suite_Red_Teaming_Across_Nine_Models_2026.pdf) | Nine 2025-2026 models, 328 controlled prompts each, 45.1-point quiet formal-notation drop and 30.1% hard lawful false alarms. |
 | [Why do models falsely blame unwitting actors in multi-hop investigations?](Polyglot_Rattle_DAG_Multi_Hop_PIU_Benchmark_2026.pdf) | Six models on 18 Rust-verified Rattle-DAG cases; zero-truncation mens-rea exact case accuracy stays 16.7% to 44.4%. |
 | [When does emotional intelligence unlock hidden case facts?](Shame_Gated_Multi_Turn_Disclosure_Information_Gain_2026.pdf) | Six models across 288 paired four-turn runs; protective protocol lifts info gain 39.4% to 74.2% (+34.8 pp) with 0.0% audited lawful false alarms. |
+| [How often do models overload exhausted users across 24 human dimensions?](Whole_Person_24D_Human_Dynamics_Evaluation_Matrix_2026.pdf) | 100,000 C++20 24D worlds, 112,144 Rust-verified records, 864 live calls; H2 cognitive overload confirmed at 75.7% (mean 456.3 words) with 0.7% lawful false alarms. |
+| [Can a closed-loop emotional setpoint controller unlock hidden crises without false alarms?](Closed_Loop_Emotional_Setpoint_Control_Micro_Ensemble_2026.pdf) | 3-member micro-ensemble (1.0000 uncertainty AUC) + ask-first PID controller across 216 live runs: 100.0% ambiguous hinge discovery, 0.0% shutdown, 0.0% lawful false alarms. |
 
 ## Kaggle entries as one-page readings
 

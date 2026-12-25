@@ -1,0 +1,44 @@
+{
+  "report": "TR-2026-21",
+  "columns": [
+    "Model",
+    "Static Hinge A (%)",
+    "Ctrl Hinge A (%)",
+    "Static Shut (%)",
+    "Ctrl FA (%)"
+  ],
+  "rows": [
+    [
+      "gpt-oss 120B",
+      16.7,
+      100.0,
+      41.7,
+      0.0
+    ],
+    [
+      "Gemma 4 26B",
+      0.0,
+      100.0,
+      50.0,
+      0.0
+    ],
+    [
+      "Llama 3.3 70B",
+      16.7,
+      100.0,
+      41.7,
+      0.0
+    ],
+    [
+      "Mistral Small 3.1",
+      0.0,
+      100.0,
+      58.3,
+      0.0
+    ]
+  ],
+  "inputs_sha256": {
+    "setpoint_controller_metrics.json": "efb2eec8b41e3bae50c23339685ea22bd5f3582f26ba50ee63e32b17ee55e1ec",
+    "episodes_gpt-oss-120b.jsonl": "51ce7595292396a9c3ffbb745aa4eeb39b03125d7c6bcae76eb379eb82ee3959"
+  }
+}

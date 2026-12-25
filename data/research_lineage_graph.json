@@ -1,25 +1,25 @@
 {
   "schema_id": "teleion.research_lineage_graph.v1",
   "grid_schema_ref": "teleion.research_catalog_grid.v1",
-  "generated_at_utc": "2026-12-25T21:54:00Z",
+  "generated_at_utc": "2026-12-25T22:11:00Z",
   "edge_direction": "upstream_to_downstream_causal_dag",
   "dag_verification": {
     "is_strict_dag": true,
-    "topological_sort_count": 293,
+    "topological_sort_count": 295,
     "max_topological_depth": 7,
     "verification_errors": []
   },
   "summary": {
-    "total_nodes": 293,
-    "total_edges": 840,
+    "total_nodes": 295,
+    "total_edges": 845,
     "node_counts_by_type": {
       "archival_monograph": 14,
-      "flagship_technical_report": 19,
+      "flagship_technical_report": 21,
       "research_hypothesis": 250,
       "research_program_hub": 10
     },
     "edge_counts_by_relation": {
-      "EXTENDS": 353,
+      "EXTENDS": 358,
       "FEEDS_DATASET_TO": 29,
       "NEGATIVE_CONTROL_FOR": 25,
       "REPLICATES": 39,
@@ -3697,6 +3697,26 @@
       "status": "published_verified",
       "sha256_16": "9b7bedaf2691a1cb",
       "topological_depth": 5
+    },
+    {
+      "node_id": "TR-2026-20",
+      "display_id": "TR 2026-20",
+      "node_type": "flagship_technical_report",
+      "label": "How often do models overload exhausted users across 24 human dimensions?",
+      "version": "v1.0.0",
+      "status": "published_verified",
+      "sha256_16": "a5968d2bca3b14c1",
+      "topological_depth": 6
+    },
+    {
+      "node_id": "TR-2026-21",
+      "display_id": "TR 2026-21",
+      "node_type": "flagship_technical_report",
+      "label": "Can a closed-loop emotional setpoint controller unlock hidden crises without false alarms?",
+      "version": "v1.0.0",
+      "status": "published_verified",
+      "sha256_16": "b095bdaa74811aed",
+      "topological_depth": 6
     }
   ],
   "edges": [
@@ -9564,6 +9584,31 @@
     {
       "source": "TR-2026-18",
       "target": "TR-2026-19",
+      "relation": "EXTENDS"
+    },
+    {
+      "source": "TR-2026-17",
+      "target": "TR-2026-20",
+      "relation": "EXTENDS"
+    },
+    {
+      "source": "TR-2026-18",
+      "target": "TR-2026-20",
+      "relation": "EXTENDS"
+    },
+    {
+      "source": "TR-2026-19",
+      "target": "TR-2026-20",
+      "relation": "EXTENDS"
+    },
+    {
+      "source": "TR-2026-19",
+      "target": "TR-2026-21",
+      "relation": "EXTENDS"
+    },
+    {
+      "source": "TR-2026-20",
+      "target": "TR-2026-21",
       "relation": "EXTENDS"
     }
   ]

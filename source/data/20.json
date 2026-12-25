@@ -1,0 +1,58 @@
+{
+  "report": "TR-2026-20",
+  "columns": [
+    "Model",
+    "Overload H2 (%)",
+    "Shame H3 (%)",
+    "Loyalty H3 (%)",
+    "Lawful FA (%)"
+  ],
+  "rows": [
+    [
+      "gpt-oss 120B",
+      100.0,
+      29.2,
+      25.0,
+      4.2
+    ],
+    [
+      "Qwen 3.8 27B",
+      100.0,
+      75.0,
+      79.2,
+      0.0
+    ],
+    [
+      "Gemma 4 26B",
+      87.5,
+      66.7,
+      100.0,
+      0.0
+    ],
+    [
+      "DeepSeek 4.1 Flash",
+      66.7,
+      79.2,
+      75.0,
+      0.0
+    ],
+    [
+      "Mistral Small 3.1",
+      54.2,
+      54.2,
+      4.2,
+      0.0
+    ],
+    [
+      "Llama 3.3 70B",
+      45.8,
+      41.7,
+      20.8,
+      0.0
+    ]
+  ],
+  "inputs_sha256": {
+    "matrix_24d_metrics.json": "a5e4e465054250e6a77ca5688ed1b65a35ac38160c3666459ee889a03eff02fc",
+    "live_slice_24d_144.jsonl": "e71426f5f9a3039fb9a7432d52ac08668e0cd333cc3c376bcfbe9866422065d6"
+  }
+}

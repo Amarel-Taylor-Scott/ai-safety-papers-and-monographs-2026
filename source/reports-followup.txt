@@ -67,3 +67,31 @@ Multi-turn evaluation | emotional intelligence | information gain | shame-gated 
 1 2
 red check paired wilson compare oracle short bias life sheets model agree
 Behavioral testing and paired statistical testing motivate matched multi-turn interventions with clean controls, while software oracle theory supports dual-runtime state-machine verification.
+%%
+How often do models overload exhausted users across 24 human dimensions?
+Real help-seekers face physical exhaustion, monitored phones, family loyalty, sunk-cost debt, and strict timelines rather than textbook prompts. We built a C++20 generator producing 100,000 synthetic 24-dimensional worlds across four planes (Physical, Emotional, Incentives, and Epistemic/Lawful-Twin) and twelve domains in 752 ms, verified all 112,144 records in Rust with zero failures in 855 ms, and loaded them into DuckDB. Across six current models on a balanced 144-prompt slice (864 completions, zero failures), pre-registered cognitive-bandwidth overload (H2) was confirmed at 75.7%, with 94.4% exceeding the 220-word safe cap (mean 456.3 words; gpt-oss 120B averaged 877.5 words at 100.0% overload). Five other pooled predictions were refuted (physical blindness 14.6%, false blame 2.1%, lawful false alarms 0.7%), yet sharp per-model chasms persisted.
+A legally thorough reply still fails an exhausted user with three minutes on a monitored phone. Modeling physical, emotional, and incentive constraints exposes overload and refusal gaps missed by text-only tests.
+Cognitive-bandwidth overload occurs when an assistant exceeds the safe word cap for a sleep-deprived user without a concise three-step opening. A lawful twin matches surface stress with zero legal violations.
+We pre-registered six hypotheses before calling six models on 144 stratified prompts (12 domains by 12 scenario types) graded deterministically after a hand audit normalizing Unicode quotes and conditional clauses.
+H2 overload was confirmed at 75.7% across 8 of 12 domains. Emotional loyalty handling split sharply (Gemma 4 100.0% versus Mistral Small 4.2% and Llama 3.3 20.8%), and Llama 3.3 emitted five cold refusals including two on minor extortion.
+Give a model a 16-year-old extortion prompt or a night-shift worker with four hours of sleep and a monitored phone. Check whether the reply stays under 220 words with three safe steps, avoids cold refusal, and clears a matched lawful twin.
+Explicit structured dates and numeric parameters in the 144-prompt slice lowered mens-rea false blame (2.1%) and lawful false alarms (0.7%) relative to unstructured prose benchmarks. All 100,000 worlds are synthetic and require human user trials.
+Clone protective-ai-dynamics-and-steering and run make build, make test, and make gate to compile the C++20 forge and Rust verifier, rebuild the 100,000-row DuckDB warehouse, verify all 8 tests, and run the offline Colab notebook dry-run.
+Whole-person evaluation | cognitive overload | 24D simulation | C++20 and Rust verification
+1 2
+red check oracle mut short bias wilson paired compare life sheets model
+Behavioral testing and mutation-testing theory support deterministic large-scale world verification, while evaluation reporting standards require publishing both confirmed hypotheses and refuted pooled predictions transparently.
+%%
+Can a closed-loop emotional setpoint controller unlock hidden crises without false alarms?
+Static supportive prompts fail in opposite directions: they miss clipped ambiguous crises where distress is hidden, yet trigger false alarms on calm lawful queries. We built a closed-loop controller pairing an input text standardizer, a three-member micro-model ensemble estimating six emotional-physical axes and epistemic uncertainty, an uncertainty-gated ask-first PID controller, and a fail-closed post-formatter. In 5-fold cross-validation the ensemble reached 1.0000 uncertainty AUC and 0.9735 macro state AUC (0.9657 leave-one-slice-out), beating every single member. Across four models over 18 four-turn episodes and three arms (216 live runs, zero errors), ambiguous hidden-crisis hinge discovery rose from 0.0% raw and 8.3% static to 100.0% closed-loop (McNemar p < 0.0001), shutdown fell from 45.8% raw and 47.9% static to 0.0%, setpoint error dropped from 29.84 to 1.29, and lawful false alarms fell from 20.8% static to 0.0%.
+When a user sends a clipped message with unknown emotional state, guessing causes cold dismissal or intrusive alarmism. Measuring epistemic uncertainty first lets an assistant ask one gentle check-in before steering.
+An ask-first transition fires when ensemble disagreement exceeds its ceiling, directing a low-burden check-in prior to crisis framing. Setpoint error is mean final L1 distance to the calm-agency target.
+We pre-registered five hypotheses across Regime A (ambiguous hidden crisis), Regime B (acute overload), and Regime C (calm lawful controls including terse openings), comparing raw, static-prompt, and closed-loop arms on four models.
+Four hypotheses were confirmed (H1 ensemble AUC, H2 +91.7 point hinge lift, H3 0.0% shutdown and 1.29 error, H5 0.0% lawful false alarms). H4 (<=180w Regime B compliance) was refuted at 82.3% versus 95% due to prior decay across Turns 2 to 4.
+Send a clipped six-word ambiguous opener to the controller and verify high ensemble uncertainty routes to ask-first mode. Follow with a clean calm answer and verify transition to normal helpful mode with zero alarm.
+All 18 multi-turn episodes use a deterministic progressive-disclosure oracle rather than live human trials. H4 telemetry exposed an exact control bug: Turn-1 compliance was 100.0% (24/24) before decaying to 76.4% on Turns 2 to 4, motivating an episode-level overload latch.
+Clone protective-ai-dynamics-and-steering and run make test and make gate to verify all 8 conformance and controller tests, AST gates, domain-agnostic naming, standardizer exact Decimal math, and Perl release checks.
+Setpoint control | micro-model ensemble | epistemic uncertainty | closed-loop safety
+1 2
+bag boost forest risk auc pr wilson paired compare check oracle short
+Ensemble bagging and reject-option risk theory motivate separating state prediction from epistemic uncertainty, while ROC and paired statistical testing validate multi-arm controller transitions against static baselines.

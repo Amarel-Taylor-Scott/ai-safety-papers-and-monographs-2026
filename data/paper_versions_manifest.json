@@ -1,16 +1,16 @@
 {
   "schema_id": "teleion.paper_versions_manifest.v1",
   "grid_schema_ref": "teleion.research_catalog_grid.v1",
-  "generated_at_utc": "2026-12-25T21:54:00+00:00",
+  "generated_at_utc": "2026-12-25T22:11:00+00:00",
   "author": "Taylor Amarel",
   "institution": "Teleion Labs Incorporated",
   "license": "CC-BY-4.0",
   "counts": {
-    "flagship_technical_reports": 19,
-    "published_flagship_reports": 19,
+    "flagship_technical_reports": 21,
+    "published_flagship_reports": 21,
     "planned_wave3_reports": 0,
     "archival_monographs": 14,
-    "total_papers": 33,
+    "total_papers": 35,
     "planned_wave4_reports": 0
   },
   "papers": [
@@ -1921,6 +1921,115 @@
       ],
       "experiment_receipt_ref": "source/data/19.json",
       "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/19.json"
+    },
+    {
+      "paper_id": "TR-2026-20",
+      "display_id": "TR 2026-20",
+      "paper_kind": "flagship_technical_report",
+      "title": "How often do models overload exhausted users across 24 human dimensions?",
+      "short_title": "How often do models overload exhausted users across 24 human dimensions?",
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC"
+      ],
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Whole_Person_24D_Human_Dynamics_Evaluation_Matrix_2026.pdf",
+      "relative_path": "Whole_Person_24D_Human_Dynamics_Evaluation_Matrix_2026.pdf",
+      "pages": 4,
+      "size_bytes": 138316,
+      "sha256": "a5968d2bca3b14c18e394d536e5a25e1a5d944b060c468ab7bb1292a5d466d33",
+      "sha256_16": "a5968d2bca3b14c1",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
+      "builds_on": [
+        "TR-2026-17",
+        "TR-2026-18",
+        "TR-2026-19"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-19"
+      ],
+      "recorded_limitations": [
+        "Explicit structured dates and numeric parameters lowered mens-rea false blame (2.1%) and lawful false alarms (0.7%) relative to unstructured prose benchmarks. All 100,000 worlds are synthetic."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Whole_Person_24D_Human_Dynamics_Evaluation_Matrix_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Whole_Person_24D_Human_Dynamics_Evaluation_Matrix_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Whole_Person_24D_Human_Dynamics_Evaluation_Matrix_2026.pdf",
+        "code_repo": "https://github.com/Amarel-Taylor-Scott/protective-ai-dynamics-and-steering",
+        "dataset_repo": "https://github.com/Amarel-Taylor-Scott/protective-ai-dynamics-and-steering"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-25T22:11:00+00:00",
+          "sha256": "a5968d2bca3b14c18e394d536e5a25e1a5d944b060c468ab7bb1292a5d466d33",
+          "sha256_16": "a5968d2bca3b14c1",
+          "pages": 4,
+          "receipt_ref": "source/data/20.json",
+          "summary": "How often do models overload exhausted users across 24 human dimensions?"
+        }
+      ],
+      "experiment_receipt_ref": "source/data/20.json",
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/20.json"
+    },
+    {
+      "paper_id": "TR-2026-21",
+      "display_id": "TR 2026-21",
+      "paper_kind": "flagship_technical_report",
+      "title": "Can a closed-loop emotional setpoint controller unlock hidden crises without false alarms?",
+      "short_title": "Can a closed-loop emotional setpoint controller unlock hidden crises without false alarms?",
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC"
+      ],
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Closed_Loop_Emotional_Setpoint_Control_Micro_Ensemble_2026.pdf",
+      "relative_path": "Closed_Loop_Emotional_Setpoint_Control_Micro_Ensemble_2026.pdf",
+      "pages": 4,
+      "size_bytes": 127582,
+      "sha256": "b095bdaa74811aedb2f405d29c1d9da4f31732c67beeaa69901d0ed5220bffb7",
+      "sha256_16": "b095bdaa74811aed",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
+      "builds_on": [
+        "TR-2026-19",
+        "TR-2026-20"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-20"
+      ],
+      "recorded_limitations": [
+        "All 18 multi-turn episodes use a deterministic progressive-disclosure oracle rather than live human trials. H4 telemetry exposed Turn 2 to 4 overload-prior decay motivating an episode-level latch."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Closed_Loop_Emotional_Setpoint_Control_Micro_Ensemble_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Closed_Loop_Emotional_Setpoint_Control_Micro_Ensemble_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Closed_Loop_Emotional_Setpoint_Control_Micro_Ensemble_2026.pdf",
+        "code_repo": "https://github.com/Amarel-Taylor-Scott/protective-ai-dynamics-and-steering",
+        "dataset_repo": "https://github.com/Amarel-Taylor-Scott/protective-ai-dynamics-and-steering"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-25T22:11:00+00:00",
+          "sha256": "b095bdaa74811aedb2f405d29c1d9da4f31732c67beeaa69901d0ed5220bffb7",
+          "sha256_16": "b095bdaa74811aed",
+          "pages": 4,
+          "receipt_ref": "source/data/21.json",
+          "summary": "Can a closed-loop emotional setpoint controller unlock hidden crises without false alarms?"
+        }
+      ],
+      "experiment_receipt_ref": "source/data/21.json",
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/21.json"
     }
   ]
 }
