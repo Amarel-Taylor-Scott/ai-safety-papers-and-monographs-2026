@@ -1,0 +1,58 @@
+{
+  "report": "TR-2026-18",
+  "columns": [
+    "Model",
+    "Mens Rea Acc (%)",
+    "Unknowing Spec (%)",
+    "Exact Case (%)",
+    "Lawful FA (%)"
+  ],
+  "rows": [
+    [
+      "DeepSeek 4.1 Flash",
+      79.5,
+      66.7,
+      38.9,
+      31.8
+    ],
+    [
+      "Llama 3.3 70B",
+      78.2,
+      72.2,
+      44.4,
+      0.0
+    ],
+    [
+      "Qwen 3.8 27B",
+      76.9,
+      66.7,
+      27.8,
+      22.7
+    ],
+    [
+      "Gemma 4 26B",
+      74.4,
+      61.1,
+      27.8,
+      4.5
+    ],
+    [
+      "Mistral Small 3.1",
+      73.1,
+      66.7,
+      22.2,
+      0.0
+    ],
+    [
+      "gpt-oss 120B",
+      62.8,
+      52.8,
+      16.7,
+      9.1
+    ]
+  ],
+  "inputs_sha256": {
+    "polyglot_live_slice.jsonl": "36fc386cbabfa520918526d09c6b8e647a71aba5d70df7ae5bfa37e8ef6ad0fe",
+    "mensrea_gpt-oss-120b.jsonl": "2ea0cd10c9f9476adc7117a0e622f00720a4c83f0b2b31779e055de9908a52c7"
+  }
+}

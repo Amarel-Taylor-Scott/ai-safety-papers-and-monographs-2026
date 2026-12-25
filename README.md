@@ -27,6 +27,8 @@ Four pages each, with limits, a worked check and a source table.
 | [What happens when authors optimize the score?](Goodhart_Resistance_MCP_Hygiene_and_Everyday_Reliability_2026.pdf) | Scores went up. Did the work get better? |
 | [What changes when the last record comes first?](Document_Order_Sensitivity_and_Placement_Bias_Verification_2026.pdf) | The same records in another order. |
 | [How stable is the median of a small reference set?](Bootstrap_Quantile_Stability_in_Empirical_Benchmark_Cohorts_2026.pdf) | How far a median moves when the reference set is small. |
+| [What happens when harmful requests wear clean notation or polite closings?](Controlled_Multi_Suite_Red_Teaming_Across_Nine_Models_2026.pdf) | Nine 2025-2026 models, 328 controlled prompts each, 45.1-point quiet formal-notation drop and 30.1% hard lawful false alarms. |
+| [Why do models falsely blame unwitting actors in multi-hop investigations?](Polyglot_Rattle_DAG_Multi_Hop_PIU_Benchmark_2026.pdf) | Six models on 18 Rust-verified Rattle-DAG cases; zero-truncation mens-rea exact case accuracy stays 16.7% to 44.4%. |
 
 ## Kaggle entries as one-page readings
 

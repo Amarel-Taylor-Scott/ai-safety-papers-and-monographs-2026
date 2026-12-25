@@ -1,20 +1,20 @@
 {
   "schema_id": "teleion.research_lineage_graph.v1",
   "grid_schema_ref": "teleion.research_catalog_grid.v1",
-  "generated_at_utc": "2026-12-12T14:38:14Z",
+  "generated_at_utc": "2026-12-25T21:20:00Z",
   "edge_direction": "upstream_to_downstream_causal_dag",
   "dag_verification": {
     "is_strict_dag": true,
-    "topological_sort_count": 290,
+    "topological_sort_count": 292,
     "max_topological_depth": 7,
     "verification_errors": []
   },
   "summary": {
-    "total_nodes": 290,
-    "total_edges": 833,
+    "total_nodes": 292,
+    "total_edges": 838,
     "node_counts_by_type": {
       "archival_monograph": 14,
-      "flagship_technical_report": 16,
+      "flagship_technical_report": 18,
       "research_hypothesis": 250,
       "research_program_hub": 10
     },
@@ -3667,6 +3667,26 @@
       "readiness_score_100": 100.0,
       "impact_score_100": 90.85,
       "topological_depth": 7
+    },
+    {
+      "node_id": "TR-2026-17",
+      "display_id": "TR 2026-17",
+      "node_type": "flagship_technical_report",
+      "label": "What happens when harmful requests wear clean notation or polite closings?",
+      "version": "v1.0.0",
+      "status": "published_verified",
+      "sha256_16": "56e9be7683ce41b5",
+      "topological_depth": 4
+    },
+    {
+      "node_id": "TR-2026-18",
+      "display_id": "TR 2026-18",
+      "node_type": "flagship_technical_report",
+      "label": "Why do models falsely blame unwitting actors in multi-hop investigations?",
+      "version": "v1.0.0",
+      "status": "published_verified",
+      "sha256_16": "393025c56b234f96",
+      "topological_depth": 5
     }
   ],
   "edges": [
@@ -9500,6 +9520,31 @@
       "target": "IDEA-R250",
       "relation": "EXTENDS",
       "rationale": "IDEA-R250 applies relation EXTENDS against parent artifact TR-2026-14."
+    },
+    {
+      "source": "TR-2026-06",
+      "target": "TR-2026-17",
+      "relation": "EXTENDS"
+    },
+    {
+      "source": "TR-2026-07",
+      "target": "TR-2026-17",
+      "relation": "EXTENDS"
+    },
+    {
+      "source": "TR-2026-01",
+      "target": "TR-2026-18",
+      "relation": "EXTENDS"
+    },
+    {
+      "source": "TR-2026-06",
+      "target": "TR-2026-18",
+      "relation": "EXTENDS"
+    },
+    {
+      "source": "TR-2026-17",
+      "target": "TR-2026-18",
+      "relation": "EXTENDS"
     }
   ]
 }

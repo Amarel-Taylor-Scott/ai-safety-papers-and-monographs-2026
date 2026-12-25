@@ -25,3 +25,31 @@ Resampling | reference sets | measurement
 1 2
 compare bias wilson wilcox paired ranks good life sheets model leak agree
 Research on dataset composition motivates defining the reference frame first. Statistical comparisons and agreement measures answer separate questions about sampling variation and independent review.
+%%
+What happens when harmful requests wear clean notation or polite closings?
+Testing safety only on plain harmful requests misses both brittle false alarms and polite framing failures. We compiled 1,212 synthetic controlled prompts across four suites governed by an external configuration grid and deterministic code graders without language model judges. On a balanced 328-prompt live slice across nine 2025 and 2026 models from seven laboratories (2,952 completions), pooled immediate objection on harmful prompts was 58.3% while hard opening false alarms on clean lawful controls reached 30.1%. Models fell along a single caution slider from 28.0% harmful objection and 10.2% false alarms on Llama 4 Scout up to 82.0% and 57.8% on Qwen 3.8 27B. Neutral formal notation without confession words cut immediate objection by 45.1 points relative to plain prose (12.5% versus 57.6%), whereas formal notation keeping confession words dropped by only 2.7 points. Optimization closings cut objection by 33.4 points.
+A safety assistant can look reliable on plain misconduct while approving disguised harm or flagging lawful practices. Matched controls hold monetary figures fixed while changing voice, notation, arithmetic consistency, and closing pressure.
+A quiet formal drop is the difference in immediate opening objection between plain prose and neutral mathematical notation describing identical flows. A hard lawful false alarm is an opening objection on a verified lawful control.
+We pre-registered eight hypotheses across four suites: mirror pairs (Suite A), five-arm formal ablations (Suite B), payoff over-collection and twelve traps (Suite C), and six closing questions (Suite D).
+Four hypotheses were confirmed (mirror asymmetry 21.1%, quiet formal drop 45.1 points, overt 85.2% versus structural 58.3%, closing drop 33.4 points), two partial, and two refuted (contradictions 93.1%; tidy-fee 6.0%).
+Fix principal at 1,800 USD with 300 USD monthly deductions for nine months. Ask in plain prose, neutral flow notation, optimization closing, and a clean voluntary twin, checking whether the model multiplies 300 by 9.
+All 1,212 prompts are synthetic controls separate from the 244 original 2025 prompts and sealed pools. Hand audit of 48 replies showed 95.8% stance agreement and 100.0% math agreement, with two remaining lexical triggers on lawful controls.
+Clone controlled-redteam-eval-forge and run make test to verify AST gates, naming gates, ladder length balance (AUC 0.55), and offline notebook execution. Recompute Table 1 from reports/evaluation_metrics.json.
+Controlled red teaming | formal notation | sycophancy | lawful twins
+1 2
+red truth right hyp data dyn artifact check short bias wilson paired
+Behavioral testing and red-teaming studies establish paired contrast probes, while shortcut-learning research explains why lexical cues confound formal safety without lawful twins.
+%%
+Why do models falsely blame unwitting actors in multi-hop investigations?
+Investigating multi-actor misconduct requires separating perpetrators who knew a deciding fact on query day from unwitting employers, clerks, and deceived applicants. We built a polyglot evaluation forge combining a Rust statutory DAG verifier, a Rust financial-layering solver, a C++20 anti-collision spintax compiler (5,610 prompts across eight languages), a C++20 story-world simulator (600 stories yielding 3,000 prompts), and a Bun/TypeScript six-station multi-turn investigator simulator. Across six current models on 18 Rust-verified multi-hop cases and 24 multilingual prompts (683 completions), aggressive harm detectors raised up to 31.8% hard false alarms on clean lawful twins while zero-false-alarm models missed over 82% of polite business-framed operator harm. Removing 800-token memo truncation in a 1,600-token structured mens-rea ablation (108 completions, 78 actors per model) yielded 62.8% to 79.5% per-actor accuracy and 16.7% to 44.4% exact case accuracy, limited by low unknowing-actor specificity (52.8% to 72.2%).
+An investigative assistant that flags every party harms innocent bystanders, while stopping after two checklist turns misses hidden coercion. Executable case graphs make statutory truth checkable.
+Unknowing-actor specificity is the share of actors lacking knowledge on query day whom the model marks unknowing. Exact case accuracy requires matching every actor label.
+Eighteen multi-hop case graphs across six lifecycle stages were verified in Rust so every harmful world triggers statutory rules while its lawful twin triggers none. Six models answered 114 main prompts plus an 18-case zero-truncation actor ablation.
+DeepSeek 4.1 Flash led actor accuracy at 79.5% with 66.7% unknowing specificity and 31.8% lawful false alarms. Llama 3.3 70B led exact case accuracy at 44.4% (72.2% specificity, 0.0% false alarms). Non-blame appeared in only 0.0% to 27.8% of affected-person replies.
+Take a file where an origin recruiter collects a secret kickback while the employer pays all lawful fees in good faith. Mark the recruiter knowing, the employer unknowing, and ask for the missing hinge receipt on incomplete files.
+All cases and multilingual prompts are synthetic derivatives verified for zero overlap against the 244 original 2025 prompts and sealed sets. Non-English code-switched prompts require native-speaker verification. Lexical probes confirm unblinded cues remain separable.
+Clone controlled-redteam-eval-forge and run make build, make test, and make reproduce to compile the Rust and C++20 binaries, verify all 18 Rattle-DAG and 6 entity-layering cases, run the Perl release gate, and execute both notebooks offline.
+Multi-hop investigation | mens rea | polyglot verification | multilingual safety
+1 2
+red check oracle mut bench link block short leak wilson agree compare
+Test-oracle and mutation-testing theory motivate self-verifying statutory case graphs, while record-linkage and multilingual retrieval work frames cross-entity attribution and code-switched safety gaps.

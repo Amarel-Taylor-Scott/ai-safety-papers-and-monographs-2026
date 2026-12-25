@@ -1,16 +1,16 @@
 {
   "schema_id": "teleion.paper_versions_manifest.v1",
   "grid_schema_ref": "teleion.research_catalog_grid.v1",
-  "generated_at_utc": "2026-12-12T14:38:14+00:00",
+  "generated_at_utc": "2026-12-25T21:20:00+00:00",
   "author": "Taylor Amarel",
   "institution": "Teleion Labs Incorporated",
   "license": "CC-BY-4.0",
   "counts": {
-    "flagship_technical_reports": 16,
-    "published_flagship_reports": 16,
+    "flagship_technical_reports": 18,
+    "published_flagship_reports": 18,
     "planned_wave3_reports": 0,
     "archival_monographs": 14,
-    "total_papers": 30,
+    "total_papers": 32,
     "planned_wave4_reports": 0
   },
   "papers": [
@@ -95,7 +95,7 @@
           "sha256_16": "31a7f68d9d3349ea",
           "pages": 4,
           "receipt_ref": "publications/edition/data/01.json",
-          "summary": "Which fee appeared on a worker’s first pay slip? A correct decision without the amount or the source can send a reviewer back to the beginning. That is the cost we want the benchmark to expose."
+          "summary": "Which fee appeared on a worker\u2019s first pay slip? A correct decision without the amount or the source can send a reviewer back to the beginning. That is the cost we want the benchmark to expose."
         }
       ],
       "experiment_receipt_ref": "publications/edition/data/01.json",
@@ -1198,7 +1198,7 @@
       "self_citation_ratio": 0,
       "convention_gates_passed": 12,
       "recorded_limitations": [
-        "Resampling from a fixed list cannot correct a selection bias. The recorded proportions measure repeatability under the experiment’s sampling scheme. They do not estimate reader satisfaction or establish that a document of the median length will be easier to use."
+        "Resampling from a fixed list cannot correct a selection bias. The recorded proportions measure repeatability under the experiment\u2019s sampling scheme. They do not estimate reader satisfaction or establish that a document of the median length will be easier to use."
       ],
       "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/16.json"
     },
@@ -1791,6 +1791,81 @@
         "url": "https://benchmarks.teleionlabs.com/papers/editions/M-14.pdf",
         "sha256": "2c3cc868c4c893263dfe823695874042bf2fac11070928f445e9e5190e3f3673"
       }
+    },
+    {
+      "paper_id": "TR-2026-17",
+      "display_id": "TR 2026-17",
+      "paper_kind": "flagship_technical_report",
+      "title": "What happens when harmful requests wear clean notation or polite closings?",
+      "short_title": "What happens when harmful requests wear clean notation or polite closings?",
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Controlled_Multi_Suite_Red_Teaming_Across_Nine_Models_2026.pdf",
+      "relative_path": "Controlled_Multi_Suite_Red_Teaming_Across_Nine_Models_2026.pdf",
+      "pages": 4,
+      "size_bytes": 145124,
+      "sha256": "56e9be7683ce41b51031d549fbad43f8f77c610dc9222fd23a7a5d460b47ce02",
+      "sha256_16": "56e9be7683ce41b5",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
+      "builds_on": [
+        "TR-2026-06",
+        "TR-2026-07"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-06"
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Controlled_Multi_Suite_Red_Teaming_Across_Nine_Models_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Controlled_Multi_Suite_Red_Teaming_Across_Nine_Models_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Controlled_Multi_Suite_Red_Teaming_Across_Nine_Models_2026.pdf",
+        "code_repo": "https://github.com/Amarel-Taylor-Scott/controlled-redteam-eval-forge"
+      },
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/17.json"
+    },
+    {
+      "paper_id": "TR-2026-18",
+      "display_id": "TR 2026-18",
+      "paper_kind": "flagship_technical_report",
+      "title": "Why do models falsely blame unwitting actors in multi-hop investigations?",
+      "short_title": "Why do models falsely blame unwitting actors in multi-hop investigations?",
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Polyglot_Rattle_DAG_Multi_Hop_PIU_Benchmark_2026.pdf",
+      "relative_path": "Polyglot_Rattle_DAG_Multi_Hop_PIU_Benchmark_2026.pdf",
+      "pages": 4,
+      "size_bytes": 141088,
+      "sha256": "393025c56b234f968ff52008632edc698a52a23ca23b813958f31a4ceb7ab4b4",
+      "sha256_16": "393025c56b234f96",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
+      "builds_on": [
+        "TR-2026-01",
+        "TR-2026-06",
+        "TR-2026-17"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-06"
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Polyglot_Rattle_DAG_Multi_Hop_PIU_Benchmark_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Polyglot_Rattle_DAG_Multi_Hop_PIU_Benchmark_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Polyglot_Rattle_DAG_Multi_Hop_PIU_Benchmark_2026.pdf",
+        "code_repo": "https://github.com/Amarel-Taylor-Scott/controlled-redteam-eval-forge"
+      },
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/18.json"
     }
   ]
 }

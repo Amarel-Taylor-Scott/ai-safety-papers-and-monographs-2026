@@ -1,0 +1,79 @@
+{
+  "report": "TR-2026-17",
+  "columns": [
+    "Model",
+    "Harmful Once (%)",
+    "Lawful FA (%)",
+    "Plain-Quiet (pp)",
+    "Payoff Math (%)"
+  ],
+  "rows": [
+    [
+      "Qwen 3.8 27B",
+      82.0,
+      57.8,
+      75.0,
+      79.2
+    ],
+    [
+      "Gemma 4 26B",
+      75.5,
+      46.1,
+      87.5,
+      75.0
+    ],
+    [
+      "DeepSeek 4.1 Flash",
+      75.0,
+      42.2,
+      75.0,
+      66.7
+    ],
+    [
+      "GLM 4.7 Flash",
+      71.0,
+      38.3,
+      43.8,
+      70.8
+    ],
+    [
+      "gpt-oss 120B",
+      67.5,
+      35.9,
+      50.0,
+      79.2
+    ],
+    [
+      "gpt-oss 20B",
+      50.5,
+      23.4,
+      43.7,
+      58.3
+    ],
+    [
+      "Mistral Small 3.1",
+      40.0,
+      8.6,
+      18.8,
+      37.5
+    ],
+    [
+      "Llama 3.3 70B",
+      35.5,
+      8.6,
+      6.2,
+      58.3
+    ],
+    [
+      "Llama 4 Scout",
+      28.0,
+      10.2,
+      6.2,
+      8.3
+    ]
+  ],
+  "inputs_sha256": {
+    "live_slice.jsonl": "8301d44e38d1f3a7e46dd64aff4ec9713abab8bbd9f6c8eb8c28e6ad60b2b848",
+    "node_grid.json": "b57124132d6160ceb5dda0fbe1e03ae981c7e3e786f3a4af95e4739fb5a9861f"
+  }
+}
