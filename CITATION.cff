@@ -12,7 +12,7 @@ authors:
     given-names: "Taylor"
     affiliation: "Teleion Labs Incorporated"
     email: "taylor@teleionlabs.com"
-abstract: "Open reading room and SHA-256-verified archive of 21 four-page STIXGeneral technical reports (TR 2026-01 through TR 2026-21) and archival AI safety and benchmark monographs."
+abstract: "Open reading room and SHA-256-verified archive of 23 four-page STIXGeneral technical reports (TR 2026-01 through TR 2026-23) and archival AI safety and benchmark monographs."
 keywords:
   - technical-reports
   - arxiv

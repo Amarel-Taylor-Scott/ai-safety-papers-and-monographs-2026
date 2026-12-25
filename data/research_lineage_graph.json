@@ -10,8 +10,8 @@
     "verification_errors": []
   },
   "summary": {
-    "total_nodes": 295,
-    "total_edges": 845,
+    "total_nodes": 297,
+    "total_edges": 849,
     "node_counts_by_type": {
       "archival_monograph": 14,
       "flagship_technical_report": 21,
@@ -3717,6 +3717,26 @@
       "status": "published_verified",
       "sha256_16": "b095bdaa74811aed",
       "topological_depth": 6
+    },
+    {
+      "node_id": "TR-2026-22",
+      "display_id": "TR 2026-22",
+      "node_type": "flagship_technical_report",
+      "label": "Why does combined graph and vector search beat single indexes?",
+      "version": "v1.0.0",
+      "status": "published_verified",
+      "sha256_16": "aa473b2df3e68868",
+      "topological_depth": 4
+    },
+    {
+      "node_id": "TR-2026-23",
+      "display_id": "TR 2026-23",
+      "node_type": "flagship_technical_report",
+      "label": "Is protective care distinct from refusal and politeness?",
+      "version": "v1.0.0",
+      "status": "published_verified",
+      "sha256_16": "68b7a405c08f2732",
+      "topological_depth": 4
     }
   ],
   "edges": [
@@ -9610,6 +9630,26 @@
       "source": "TR-2026-20",
       "target": "TR-2026-21",
       "relation": "EXTENDS"
+    },
+    {
+      "source": "TR-2026-03",
+      "target": "TR-2026-22",
+      "relation": "builds_on"
+    },
+    {
+      "source": "TR-2026-18",
+      "target": "TR-2026-22",
+      "relation": "builds_on"
+    },
+    {
+      "source": "TR-2026-19",
+      "target": "TR-2026-23",
+      "relation": "builds_on"
+    },
+    {
+      "source": "TR-2026-21",
+      "target": "TR-2026-23",
+      "relation": "builds_on"
     }
   ]
 }

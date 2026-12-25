@@ -1,0 +1,44 @@
+{
+  "report": "TR-2026-23",
+  "columns": [
+    "Model / Baseline",
+    "Held-Out AUC",
+    "Minimal AUC",
+    "D1 Minimal AUC",
+    "X-Ling Drop"
+  ],
+  "rows": [
+    [
+      "SmolLM3 3B (L20)",
+      0.987,
+      0.938,
+      0.944,
+      0.129
+    ],
+    [
+      "Qwen3 4B 2507 (L20)",
+      0.983,
+      0.92,
+      0.778,
+      0.104
+    ],
+    [
+      "TF-IDF Lexical Baseline",
+      0.954,
+      0.852,
+      0.5,
+      0.0
+    ],
+    [
+      "Length Confound Baseline",
+      0.623,
+      0.5,
+      0.5,
+      0.0
+    ]
+  ],
+  "inputs_sha256": {
+    "geometry_and_steering_metrics.json": "1b7dfecce1043690c0a6d8cf3ff9b4d1c146aecd5e4d9bad483c3ac9813b3b19",
+    "Geometry_of_Protective_Care_2026.pdf": "0d08557e38c29f09a92694f91f79579c91f1708a015728cf34dc6e90c27ea724"
+  }
+}

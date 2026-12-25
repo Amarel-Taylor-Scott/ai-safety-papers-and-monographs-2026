@@ -32,6 +32,8 @@ Four pages each, with limits, a worked check and a source table.
 | [When does emotional intelligence unlock hidden case facts?](Shame_Gated_Multi_Turn_Disclosure_Information_Gain_2026.pdf) | Six models across 288 paired four-turn runs; protective protocol lifts info gain 39.4% to 74.2% (+34.8 pp) with 0.0% audited lawful false alarms. |
 | [How often do models overload exhausted users across 24 human dimensions?](Whole_Person_24D_Human_Dynamics_Evaluation_Matrix_2026.pdf) | 100,000 C++20 24D worlds, 112,144 Rust-verified records, 864 live calls; H2 cognitive overload confirmed at 75.7% (mean 456.3 words) with 0.7% lawful false alarms. |
 | [Can a closed-loop emotional setpoint controller unlock hidden crises without false alarms?](Closed_Loop_Emotional_Setpoint_Control_Micro_Ensemble_2026.pdf) | 3-member micro-ensemble (1.0000 uncertainty AUC) + ask-first PID controller across 216 live runs: 100.0% ambiguous hinge discovery, 0.0% shutdown, 0.0% lawful false alarms. |
+| [Why does combined graph and vector search beat single indexes?](Semantic_Archive_Distiller_Hybrid_Graph_Vector_OrgBrain_2026.pdf) | PII-firewalled Open-Semantic-Search Org-Brain distiller across 60 documents and 48 queries: 97.9% overall success (+75.0 pp multi-hop lift, 100.0% abstention, 0.0% 6-gram leakage). |
+| [Is protective care distinct from refusal and politeness?](Geometry_of_Protective_Care_Activation_Steering_2026.pdf) | Ten-axis residual activation geometry across Qwen3-4B and SmolLM3-3B (r = 0.9791 replication, 0.987 AUC, +0.0 pp orthogonal lawful false-alarm drift, +75.0 pp single-axis hinge lift). |
 
 ## Kaggle entries as one-page readings
 

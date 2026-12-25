@@ -1,16 +1,16 @@
 {
   "schema_id": "teleion.paper_versions_manifest.v1",
   "grid_schema_ref": "teleion.research_catalog_grid.v1",
-  "generated_at_utc": "2026-12-25T22:11:00+00:00",
+  "generated_at_utc": "2026-12-25T22:55:00+00:00",
   "author": "Taylor Amarel",
   "institution": "Teleion Labs Incorporated",
   "license": "CC-BY-4.0",
   "counts": {
-    "flagship_technical_reports": 21,
-    "published_flagship_reports": 21,
+    "flagship_technical_reports": 23,
+    "published_flagship_reports": 23,
     "planned_wave3_reports": 0,
     "archival_monographs": 14,
-    "total_papers": 35,
+    "total_papers": 37,
     "planned_wave4_reports": 0
   },
   "papers": [
@@ -2030,6 +2030,108 @@
       ],
       "experiment_receipt_ref": "source/data/21.json",
       "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/21.json"
+    },
+    {
+      "paper_id": "TR-2026-22",
+      "display_id": "TR 2026-22",
+      "paper_kind": "flagship_technical_report",
+      "title": "Why does combined graph and vector search beat single indexes?",
+      "short_title": "Why does combined graph and vector search beat single indexes?",
+      "arxiv_categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Semantic_Archive_Distiller_Hybrid_Graph_Vector_OrgBrain_2026.pdf",
+      "relative_path": "Semantic_Archive_Distiller_Hybrid_Graph_Vector_OrgBrain_2026.pdf",
+      "pages": 4,
+      "size_bytes": 127805,
+      "sha256": "aa473b2df3e68868799642bbf3db4584c63fb8efa262da7c5dd2b398aa0954bc",
+      "sha256_16": "aa473b2df3e68868",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
+      "builds_on": [
+        "TR-2026-03",
+        "TR-2026-18"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-03"
+      ],
+      "recorded_limitations": [
+        "Public benchmark uses 60 synthetic multi-hop documents; local-only 108-document stress test reached 360 ms hybrid p50 latency and motivates Personalized PageRank caching."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Semantic_Archive_Distiller_Hybrid_Graph_Vector_OrgBrain_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Semantic_Archive_Distiller_Hybrid_Graph_Vector_OrgBrain_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Semantic_Archive_Distiller_Hybrid_Graph_Vector_OrgBrain_2026.pdf",
+        "code_repo": "https://github.com/Amarel-Taylor-Scott/protective-ai-dynamics-and-steering",
+        "dataset_repo": "https://github.com/Amarel-Taylor-Scott/protective-ai-dynamics-and-steering"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-25T22:55:00+00:00",
+          "sha256": "aa473b2df3e68868799642bbf3db4584c63fb8efa262da7c5dd2b398aa0954bc",
+          "sha256_16": "aa473b2df3e68868",
+          "pages": 4,
+          "receipt_ref": "data/tables/22.json",
+          "summary": "PII-firewalled Open-Semantic-Search Org-Brain distiller achieving 97.9% overall accuracy (+75.0 pp multi-hop lift, 100.0% abstention, 0.0% 6-gram leakage)."
+        }
+      ]
+    },
+    {
+      "paper_id": "TR-2026-23",
+      "display_id": "TR 2026-23",
+      "paper_kind": "flagship_technical_report",
+      "title": "Is protective care distinct from refusal and politeness?",
+      "short_title": "Is protective care distinct from refusal and politeness?",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Geometry_of_Protective_Care_Activation_Steering_2026.pdf",
+      "relative_path": "Geometry_of_Protective_Care_Activation_Steering_2026.pdf",
+      "pages": 4,
+      "size_bytes": 131177,
+      "sha256": "68b7a405c08f2732ebe574b28b68f3992e2a99330708e18c88d7c657b0363f9a",
+      "sha256_16": "68b7a405c08f2732",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
+      "builds_on": [
+        "TR-2026-19",
+        "TR-2026-21"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-19"
+      ],
+      "recorded_limitations": [
+        "Local GPU sweep covers 3B to 4B open-weights models; Gen-2 dose-response revealed an unconditional Pareto trade-off between anti-correlated care axes requiring context-gated steering."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Geometry_of_Protective_Care_Activation_Steering_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Geometry_of_Protective_Care_Activation_Steering_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Geometry_of_Protective_Care_Activation_Steering_2026.pdf",
+        "code_repo": "https://github.com/Amarel-Taylor-Scott/protective-ai-dynamics-and-steering",
+        "dataset_repo": "https://github.com/Amarel-Taylor-Scott/protective-ai-dynamics-and-steering"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-25T22:55:00+00:00",
+          "sha256": "68b7a405c08f2732ebe574b28b68f3992e2a99330708e18c88d7c657b0363f9a",
+          "sha256_16": "68b7a405c08f2732",
+          "pages": 4,
+          "receipt_ref": "data/tables/23.json",
+          "summary": "Ten-axis residual-stream activation geometry and Gram-Schmidt orthogonal steering across Qwen3-4B and SmolLM3-3B (r = 0.9791 replication, +0.0 pp lawful FA drift, +75.0 pp single-axis hinge lift)."
+        }
+      ]
     }
   ]
 }

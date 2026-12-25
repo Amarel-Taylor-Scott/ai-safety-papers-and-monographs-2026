@@ -1,0 +1,37 @@
+{
+  "report": "TR-2026-22",
+  "columns": [
+    "Retrieval Mode",
+    "Overall (%)",
+    "Multi-Hop (%)",
+    "Synonym (%)",
+    "Abstention (%)"
+  ],
+  "rows": [
+    [
+      "BM25 FTS5 Only",
+      43.8,
+      25.0,
+      75.0,
+      0.0
+    ],
+    [
+      "Vector SVD Only",
+      45.8,
+      25.0,
+      83.3,
+      0.0
+    ],
+    [
+      "Hybrid Graph + Vector",
+      97.9,
+      100.0,
+      91.7,
+      100.0
+    ]
+  ],
+  "inputs_sha256": {
+    "org_brain_benchmark_metrics.json": "a9ed0d82ce2d16426059e5541ccfddd1b235d8280ca861dfd932f37238fdbe8a",
+    "synthetic_eval_pack.jsonl": "1ba7a103d0af661fd35b65b90b6201dbea2ef53d35b2bf32b4695faa576289f0"
+  }
+}
