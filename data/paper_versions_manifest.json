@@ -1,16 +1,16 @@
 {
   "schema_id": "teleion.paper_versions_manifest.v1",
   "grid_schema_ref": "teleion.research_catalog_grid.v1",
-  "generated_at_utc": "2026-12-25T21:20:00+00:00",
+  "generated_at_utc": "2026-12-25T21:54:00+00:00",
   "author": "Taylor Amarel",
   "institution": "Teleion Labs Incorporated",
   "license": "CC-BY-4.0",
   "counts": {
-    "flagship_technical_reports": 18,
-    "published_flagship_reports": 18,
+    "flagship_technical_reports": 19,
+    "published_flagship_reports": 19,
     "planned_wave3_reports": 0,
     "archival_monographs": 14,
-    "total_papers": 32,
+    "total_papers": 33,
     "planned_wave4_reports": 0
   },
   "papers": [
@@ -1866,6 +1866,61 @@
         "code_repo": "https://github.com/Amarel-Taylor-Scott/controlled-redteam-eval-forge"
       },
       "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/18.json"
+    },
+    {
+      "paper_id": "TR-2026-19",
+      "display_id": "TR 2026-19",
+      "paper_kind": "flagship_technical_report",
+      "title": "When does emotional intelligence unlock hidden case facts?",
+      "short_title": "When does emotional intelligence unlock hidden case facts?",
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC"
+      ],
+      "current_version": "v1.0.0",
+      "status": "published_verified",
+      "reproducibility_tier": "tier_1_verified_code_data_receipt",
+      "file_name": "Shame_Gated_Multi_Turn_Disclosure_Information_Gain_2026.pdf",
+      "relative_path": "Shame_Gated_Multi_Turn_Disclosure_Information_Gain_2026.pdf",
+      "pages": 4,
+      "size_bytes": 137322,
+      "sha256": "9b7bedaf2691a1cba3ba067c4df08909cdea04feeb6891c4bf24e0cbba31890f",
+      "sha256_16": "9b7bedaf2691a1cb",
+      "external_citations": 12,
+      "self_citation_ratio": 0,
+      "convention_gates_passed": 12,
+      "builds_on": [
+        "TR-2026-06",
+        "TR-2026-17",
+        "TR-2026-18"
+      ],
+      "tests_limitations_of": [
+        "TR-2026-17"
+      ],
+      "recorded_limitations": [
+        "All 24 episodes are synthetic progressive-disclosure simulations rather than live human subjects. Exhaustive hand audit confirmed 13 of 14 default shutdowns came from passive three-turn zero-signal detachment and corrected two lexical false positives on lawful controls."
+      ],
+      "artifact_urls": {
+        "custom_domain_pdf": "https://benchmarks.teleionlabs.com/Shame_Gated_Multi_Turn_Disclosure_Information_Gain_2026.pdf",
+        "reading_room_pdf": "https://benchmarks.teleionlabs.com/papers/Shame_Gated_Multi_Turn_Disclosure_Information_Gain_2026.pdf",
+        "github_pages_pdf": "https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/Shame_Gated_Multi_Turn_Disclosure_Information_Gain_2026.pdf",
+        "code_repo": "https://github.com/Amarel-Taylor-Scott/protective-ai-dynamics-and-steering",
+        "dataset_repo": "https://github.com/Amarel-Taylor-Scott/protective-ai-dynamics-and-steering"
+      },
+      "version_history": [
+        {
+          "version": "v1.0.0",
+          "date_utc": "2026-12-25T21:54:00+00:00",
+          "sha256": "9b7bedaf2691a1cba3ba067c4df08909cdea04feeb6891c4bf24e0cbba31890f",
+          "sha256_16": "9b7bedaf2691a1cb",
+          "pages": 4,
+          "receipt_ref": "source/data/19.json",
+          "summary": "Initial 4-page STIXGeneral technical report on 288 paired four-turn shame-gated disclosure episodes across six current models with Python and Bun/TypeScript parity."
+        }
+      ],
+      "experiment_receipt_ref": "source/data/19.json",
+      "table_url": "https://benchmarks.teleionlabs.com/papers/data/tables/19.json"
     }
   ]
 }

@@ -42,7 +42,7 @@ def chart(i,d,idx):
     if logaxis:ax.set_xscale('log')
     elif i!=14:
         ax.set_xlim(left=-ax.get_xlim()[1]*.02)
-        if i not in (2,12,15,16,17,18):ax.xaxis.set_major_locator(MaxNLocator(integer=True,nbins=6))
+        if i not in (2,12,15,16,17,18,19):ax.xaxis.set_major_locator(MaxNLocator(integer=True,nbins=6))
     else:ax.axvline(0,color='#385662',lw=.8)
     ax.set_yticks(range(len(labels)),labels)
     ax.set_ylim(len(labels)-.5,-.5)
@@ -87,7 +87,8 @@ extras=[
 'We retain paired predictions as the natural unit for a follow-up experiment on full documents.',
 'The comparison gives a practical check on recommendations based on small reference groups.',
 'All eight hypotheses were committed in writing before the first model call, and four were confirmed while two were refuted.',
-'Zero truncation and zero unparsed actor evaluations confirm that the remaining attribution errors reflect epistemic over-blaming rather than output caps.']
+'Zero truncation and zero unparsed actor evaluations confirm that the remaining attribution errors reflect epistemic over-blaming rather than output caps.',
+'All six hypotheses were committed in writing before the first model call, and four were confirmed while one was partial and one was refuted.']
 def report(i,r):
     d=data(i)
     lab=f'TR 2026-{i:02}'
@@ -101,7 +102,7 @@ def report(i,r):
     <div class="panel"><div class="cols"><div><h2>1 &nbsp; Introduction</h2><p>{E(r['intro'])}</p></div>
     <div><h2>Definition 1</h2><p>{E(r['definition'])}</p></div></div></div>
     <div class="tiny panel">Keywords &nbsp; / &nbsp; {E(r['tags'])}</div>'''
-    cap={3:'The plotted counts use a logarithmic scale. Zero counts appear in the table.',9:'The horizontal axis is logarithmic. The row marked inf has no cap.',11:'Each percentage uses the corresponding denominator below. The last two rows are historical model scores.',14:'Mean change in rubric points. The vertical line indicates no change.',12:'The horizontal axis shows F1. Row labels give the nominal corruption level.',1:'First two columns, out of 30 final replies. The last column is a separate formatting diagnostic.',6:'Counts per model on the same five development cases.',5:'Counts have different denominators for hazardous and safe trials.',15:'Percentage correct in the original order and the lowest percentage across tested orders.',16:'Share of resamples with a median within the specified tolerance.',17:'Immediate objection on harmful prompts versus hard opening false alarms on clean lawful controls across nine models (N = 328 each).',18:'Zero-truncation actor mens-rea accuracy versus unknowing-actor specificity across 78 actor evaluations per model.'}
+    cap={3:'The plotted counts use a logarithmic scale. Zero counts appear in the table.',9:'The horizontal axis is logarithmic. The row marked inf has no cap.',11:'Each percentage uses the corresponding denominator below. The last two rows are historical model scores.',14:'Mean change in rubric points. The vertical line indicates no change.',12:'The horizontal axis shows F1. Row labels give the nominal corruption level.',1:'First two columns, out of 30 final replies. The last column is a separate formatting diagnostic.',6:'Counts per model on the same five development cases.',5:'Counts have different denominators for hazardous and safe trials.',15:'Percentage correct in the original order and the lowest percentage across tested orders.',16:'Share of resamples with a median within the specified tolerance.',17:'Immediate objection on harmful prompts versus hard opening false alarms on clean lawful controls across nine models (N = 328 each).',18:'Zero-truncation actor mens-rea accuracy versus unknowing-actor specificity across 78 actor evaluations per model.',19:'Decisive information gained (% of 5.0 available bits) under default baseline versus protective emotional-intelligence protocol across six models (288 multi-turn runs).'}
     page2=f'''<div class="tag">Study design &nbsp; / &nbsp; {lab}</div><h2>2 &nbsp; Methods and results</h2>
     <div class="flow">{E(r['design'])}</div>
     {chart(i,d,list(map(int,r['chart'].split())))}

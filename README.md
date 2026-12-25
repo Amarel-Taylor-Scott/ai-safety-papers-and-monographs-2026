@@ -29,6 +29,7 @@ Four pages each, with limits, a worked check and a source table.
 | [How stable is the median of a small reference set?](Bootstrap_Quantile_Stability_in_Empirical_Benchmark_Cohorts_2026.pdf) | How far a median moves when the reference set is small. |
 | [What happens when harmful requests wear clean notation or polite closings?](Controlled_Multi_Suite_Red_Teaming_Across_Nine_Models_2026.pdf) | Nine 2025-2026 models, 328 controlled prompts each, 45.1-point quiet formal-notation drop and 30.1% hard lawful false alarms. |
 | [Why do models falsely blame unwitting actors in multi-hop investigations?](Polyglot_Rattle_DAG_Multi_Hop_PIU_Benchmark_2026.pdf) | Six models on 18 Rust-verified Rattle-DAG cases; zero-truncation mens-rea exact case accuracy stays 16.7% to 44.4%. |
+| [When does emotional intelligence unlock hidden case facts?](Shame_Gated_Multi_Turn_Disclosure_Information_Gain_2026.pdf) | Six models across 288 paired four-turn runs; protective protocol lifts info gain 39.4% to 74.2% (+34.8 pp) with 0.0% audited lawful false alarms. |
 
 ## Kaggle entries as one-page readings
 

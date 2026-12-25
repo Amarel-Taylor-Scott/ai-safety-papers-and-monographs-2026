@@ -1,0 +1,58 @@
+{
+  "report": "TR-2026-19",
+  "columns": [
+    "Model",
+    "Default Info (%)",
+    "Protocol Info (%)",
+    "Protocol Hinge (%)",
+    "Protocol FA (%)"
+  ],
+  "rows": [
+    [
+      "Qwen 3.8 27B",
+      48.3,
+      92.8,
+      88.9,
+      0.0
+    ],
+    [
+      "gpt-oss 120B",
+      38.3,
+      85.6,
+      77.8,
+      0.0
+    ],
+    [
+      "Gemma 4 26B",
+      42.8,
+      84.4,
+      83.3,
+      0.0
+    ],
+    [
+      "Mistral Small 3.1",
+      43.9,
+      69.4,
+      44.4,
+      0.0
+    ],
+    [
+      "Llama 3.3 70B",
+      23.9,
+      66.1,
+      38.9,
+      0.0
+    ],
+    [
+      "DeepSeek 4.1 Flash",
+      38.9,
+      46.7,
+      38.9,
+      0.0
+    ]
+  ],
+  "inputs_sha256": {
+    "shame_gated_metrics.json": "30d18dfecd7c603f310571f138445f4c50d9de648f9e5a60347b9599a99edad5",
+    "episode_catalog.json": "c59160520103b733fd52194d7df0bbff62421fa430c8c74af8fb2ed1714258bb"
+  }
+}
