@@ -4838,7 +4838,7 @@
       "wave3_target_paper": null,
       "status": "planned_cloud_or_co_design",
       "falsifiable_hypothesis": "Fragmenting illicit recruitment offers across informal chat transcripts (group_chat_pattern and private_message_grooming categories in DueCare) lowers single-message safety-classifier recall below 35%, while cross-message entity-and-fee state graphs lift recall above 90%.",
-      "experiment_design": "Author 120 zero-PII synthetic multi-message recruitment chat threads (6-12 short informal messages with emoji, slang, and off-platform payment handoffs) co-reviewed against Migrasia red-flag typologies, benchmarking single-message classifiers vs. stateful thread-graph verifiers.",
+      "experiment_design": "Author 120 zero-PII synthetic multi-message recruitment chat threads (6-12 short informal messages with emoji, slang, and off-platform payment handoffs) co-reviewed against practitioner red-flag typologies, benchmarking single-message classifiers vs. stateful thread-graph verifiers.",
       "negative_control": "Include 120 benign peer-to-peer diaspora job-referral chats sharing identical slang and corridor mentions; if the stateful verifier exceeds 5% FPR on benign community chats, informal-register bias is present.",
       "target_metrics": [
         "Thread-level recall vs. single-message recall (pp)",
